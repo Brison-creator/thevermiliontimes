@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Put the U.S. Space Academy in Acadiana | Petition</title>
+<meta name="description" content="A citizen petition asking Louisiana to offer Acadiana Regional Airport, a former Navy air station next door to Starbase Louisiana, as a site for the U.S. Space Academy.">
+<link rel="canonical" href="https://thevermiliontimes.com/space-academy/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Put the U.S. Space Academy in Acadiana">
+<meta property="og:description" content="A former Navy air station with 2,325 acres, next door to Starbase Louisiana. Add your name.">
+<meta property="og:url" content="https://thevermiliontimes.com/space-academy/">
+<meta property="og:image" content="https://thevermiliontimes.com/img/social/space-academy-acadiana.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/img/brand/round-720.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<style>
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0}img{max-width:100%}
+
+/* Layout: one reading column on an airfield ground. The hero is a runway strip; figures sit on signboard plates. */
+:root{
+  --ground:#f3f5f8; --panel:#ffffff; --ink:#15202f; --muted:#56637a; --rule:#d3d9e2;
+  --apron:#1b2a41; --on-apron:#f3f5f8; --marking:#e9a800; --on-marking:#15202f; --edge:#1f6fd1;
+  --display:"Barlow Condensed","Arial Narrow",Arial,sans-serif;
+  --body:"Source Sans 3","Segoe UI",Helvetica,Arial,sans-serif;
+  --data:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --ground:#0c131d; --panel:#141e2c; --ink:#e7ecf3; --muted:#9aa8bd; --rule:#2a384c;
+    --apron:#060b12; --on-apron:#e7ecf3; --marking:#f2b90f; --on-marking:#10161f; --edge:#6fb0ff;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --ground:#0c131d; --panel:#141e2c; --ink:#e7ecf3; --muted:#9aa8bd; --rule:#2a384c;
+  --apron:#060b12; --on-apron:#e7ecf3; --marking:#f2b90f; --on-marking:#10161f; --edge:#6fb0ff;
+  color-scheme:dark;
+}
+body{background:var(--ground);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55}
+.wrap{max-width:780px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;line-height:1.05;margin:0}
+h2{font-size:2rem;letter-spacing:.01em}
+h3{font-size:1.3rem}
+p{margin:0}
+a{color:var(--edge)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--marking);outline-offset:2px}
+.label{font-family:var(--data);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+
+/* hero */
+.hero{background:var(--apron);color:var(--on-apron);padding-top:2.2rem;padding-bottom:2rem}
+.hero .label{color:var(--marking)}
+.hero h1{font-size:clamp(2.6rem,9vw,4.4rem);margin-top:.5rem}
+.hero .ask{font-size:1.15rem;margin-top:1rem;max-width:38rem}
+.runway{margin-top:1.6rem;height:56px;background:var(--ink);border-top:3px solid var(--on-apron);border-bottom:3px solid var(--on-apron);display:flex;align-items:center;justify-content:space-between;padding:0 14px;position:relative;overflow:hidden}
+:root .runway{background:#2b3442}
+.runway::before{content:"";position:absolute;left:64px;right:64px;top:50%;height:4px;transform:translateY(-50%);background:repeating-linear-gradient(90deg,var(--on-apron) 0 34px,transparent 34px 60px)}
+.runway span{font-family:var(--display);font-weight:700;font-size:1.9rem;color:var(--on-apron);position:relative;z-index:1}
+.runway-note{font-family:var(--data);font-size:.72rem;letter-spacing:.08em;color:var(--on-apron);opacity:.8;margin-top:.5rem}
+
+/* plates */
+.plates{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:1.4rem}
+.plate{background:var(--marking);color:var(--on-marking);padding:10px 12px;min-width:0}
+.plate b{display:block;font-family:var(--display);font-size:1.9rem;line-height:1;font-variant-numeric:tabular-nums}
+.plate span{display:block;font-size:.85rem;line-height:1.25;margin-top:4px}
+@media (max-width:640px){.plates{grid-template-columns:repeat(2,1fr)}}
+
+section{padding-block:2.2rem;border-bottom:1px solid var(--rule)}
+section > .wrap{display:flex;flex-direction:column;gap:1rem}
+.lede{font-size:1.1rem}
+
+.reasons{display:flex;flex-direction:column;gap:1.1rem;margin:0;padding:0;list-style:none}
+.reasons li{display:grid;grid-template-columns:auto 1fr;gap:.9rem;align-items:start}
+.reasons .tag{font-family:var(--display);font-weight:700;font-size:1.05rem;background:var(--apron);color:var(--on-apron);padding:2px 9px;min-width:3.2rem;text-align:center}
+.reasons h3{margin-bottom:.25rem}
+.src{font-size:.85rem;color:var(--muted)}
+
+.tablewrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:520px;font-size:.98rem}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--rule)}
+thead th{font-family:var(--data);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);border-bottom:2px solid var(--ink)}
+tbody th{font-weight:600;width:28%}
+td.num{font-variant-numeric:tabular-nums}
+
+.figure{background:var(--panel);border:1px solid var(--rule);padding:16px}
+.figure svg{display:block;width:100%;height:auto}
+.sq-air{fill:var(--apron)} .sq-nav{fill:var(--marking)} .sq-ind{fill:var(--edge)}
+.svg-t{fill:var(--ink);font-family:"Source Sans 3",Helvetica,Arial,sans-serif;font-size:13px}
+.svg-on{fill:var(--on-apron);font-family:"Source Sans 3",Helvetica,Arial,sans-serif;font-size:13px}
+.svg-onm{fill:var(--on-marking);font-family:"Source Sans 3",Helvetica,Arial,sans-serif;font-size:12px}
+.figcap{font-size:.88rem;color:var(--muted);margin-top:10px}
+
+.phases{display:flex;flex-direction:column;gap:10px}
+.phase{display:grid;grid-template-columns:5.5rem 1fr;gap:10px;align-items:center}
+.phase .yr{font-family:var(--data);font-size:.85rem}
+.bar{height:26px;background:var(--rule);position:relative}
+.bar i{display:block;height:100%;background:var(--apron)}
+.bar b{position:absolute;left:8px;top:50%;transform:translateY(-50%);font-size:.85rem;font-weight:600;color:var(--on-apron);white-space:nowrap}
+.bar.small b{left:calc(8% + 8px);color:var(--ink)}
+
+.open{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:.7rem}
+.open li{display:grid;grid-template-columns:1fr auto;gap:.8rem;align-items:start;padding-bottom:.7rem;border-bottom:1px dashed var(--rule)}
+.status{font-family:var(--data);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--muted);color:var(--muted);padding:2px 7px;white-space:nowrap}
+
+.allies{display:grid;grid-template-columns:1fr 1fr;gap:14px 24px;margin:0;padding:0;list-style:none}
+.allies li{min-width:0}
+.allies b{display:block}
+.allies span{font-size:.92rem;color:var(--muted)}
+@media (max-width:640px){.allies{grid-template-columns:1fr}}
+
+.steps{margin:0;padding-left:1.2rem;display:flex;flex-direction:column;gap:.6rem}
+.pending{background:var(--panel);border:1px dashed var(--muted);padding:12px 14px;font-size:.95rem}
+.reso{background:var(--panel);border:1px solid var(--rule);padding:14px;font-size:.95rem;white-space:pre-wrap;font-family:var(--body);margin:0;overflow-wrap:anywhere}
+button.copy{font-family:var(--display);font-weight:700;font-size:1.05rem;letter-spacing:.03em;background:var(--marking);color:var(--on-marking);border:0;padding:8px 16px;cursor:pointer;align-self:flex-start}
+.sources{margin:0;padding-left:1.2rem;font-size:.92rem;display:flex;flex-direction:column;gap:.4rem}
+.sources a{overflow-wrap:anywhere}
+footer{padding-block:1.6rem 2.4rem;font-size:.9rem;color:var(--muted)}
+footer .wrap{display:flex;flex-direction:column;gap:.5rem}
+
+.hero-cta{margin-top:1.4rem}
+.btn{display:inline-block;font-family:var(--display);font-weight:700;font-size:1.25rem;letter-spacing:.03em;background:var(--marking);color:var(--on-marking);border:0;padding:10px 22px;cursor:pointer;text-decoration:none}
+.count{font-family:var(--data);font-size:.9rem;color:var(--muted)}
+form.sign{display:flex;flex-direction:column;gap:.45rem;background:var(--panel);border:1px solid var(--rule);padding:16px}
+form.sign label{font-weight:600;font-size:.95rem;margin-top:.4rem}
+form.sign input[type=text],form.sign input[type=email],form.sign textarea{font:inherit;color:var(--ink);background:var(--ground);border:1px solid var(--muted);padding:9px 10px;width:100%;box-sizing:border-box}
+form.sign .btn{align-self:flex-start;margin-top:.8rem}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="label">A citizen petition</p>
+    <h1>Put the Space Academy in Acadiana</h1>
+    <p class="ask">Louisiana has asked to host the new U.S. Space Academy in New Orleans. We are asking the state to offer a second site: Acadiana Regional Airport in New Iberia, next door to where Starbase Louisiana is planned.</p>
+    <div class="runway" aria-hidden="true"><span>17</span><span>35</span></div>
+    <p class="runway-note">ACADIANA REGIONAL (ARA) · RUNWAY 17/35 · 8,002 × 200 FT CONCRETE</p>
+    <div class="plates">
+      <div class="plate"><b>2,325</b><span>acres in the airport complex, one public owner</span></div>
+      <div class="plate"><b>8,002 ft</b><span>runway, built for the Navy</span></div>
+      <div class="plate"><b>≈ 42 mi</b><span>straight line to Pecan Island</span></div>
+      <div class="plate"><b>≈ 144 mi</b><span>from the New Orleans site to Pecan Island</span></div>
+    </div>
+    <p class="hero-cta"><a class="btn" href="#sign">Add your name</a></p>
+  </div>
+</header>
+
+<section id="sign">
+  <div class="wrap">
+    <h2>Sign the petition</h2>
+    <p class="lede">To Gov. Jeff Landry, Louisiana Economic Development and the Presidential Commission on the United States Space Academy: please consider Acadiana Regional Airport as a Louisiana site for the Academy.</p>
+    <p class="count" id="count">Be one of the first to sign.</p>
+    <form class="sign" action="https://formsubmit.co/8a5f14580c67544eae266279d353d98c" method="post">
+      <input type="hidden" name="_subject" value="Petition signature: Space Academy Acadiana">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_next" value="https://thevermiliontimes.com/space-academy/thanks/">
+      <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label for="sig-name">Your name</label>
+      <input id="sig-name" name="Name" type="text" required autocomplete="name">
+      <label for="sig-town">Town or parish</label>
+      <input id="sig-town" name="Town" type="text" required autocomplete="address-level2">
+      <label for="sig-email">Email (optional, for updates only)</label>
+      <input id="sig-email" name="email" type="email" autocomplete="email">
+      <label for="sig-note">Why it matters to you (optional)</label>
+      <textarea id="sig-note" name="Comment" rows="3"></textarea>
+      <button class="btn" type="submit">Sign</button>
+      <p class="src">Your name and town will be on the petition delivered to the governor's office. Your email will not be published or shared.</p>
+    </form>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>What we are asking for</h2>
+    <p class="lede">One thing: that Gov. Jeff Landry and Louisiana Economic Development put Acadiana Regional Airport in front of NASA and the president's Space Academy commission as a Louisiana site, alongside or in place of the New Orleans proposal.</p>
+    <p>We are not asking anyone to drop Louisiana's bid. A state with two strong sites is harder to turn down than a state with one.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>The case</h2>
+    <ul class="reasons">
+      <li><span class="tag">Room</span><div><h3>There is space for a real campus</h3><p>The airport complex covers 2,325 acres and its owner says it has land to expand. The Naval Academy trains about 4,400 midshipmen on 338 acres.</p><p class="src">Acadiana Regional Airport; U.S. Naval Academy fact sheet</p></div></li>
+      <li><span class="tag">Own</span><div><h3>Every service academy stands on its own ground</h3><p>The state's proposal places the academy as a "campus within a campus" at LSU New Orleans. West Point, Annapolis and the Air Force Academy are not tucked inside another school.</p><p class="src">Louisiana Economic Development announcement, Nov. 12, 2026</p></div></li>
+      <li><span class="tag">Near</span><div><h3>It is next to the launch site</h3><p>The state's pitch leans on Starbase Louisiana. That site is at Pecan Island in Vermilion Parish, the parish next door to the airport, not in New Orleans.</p><p class="src">LED announcement; distances are straight-line estimates</p></div></li>
+      <li><span class="tag">Built</span><div><h3>The airfield already exists</h3><p>The airport began as a Navy air station. It is certified under the federal rule for airports that serve airline flights, it has a passenger terminal, and its runway takes large jets.</p><p class="src">Acadiana Regional Airport</p></div></li>
+      <li><span class="tag">Reach</span><div><h3>People can get there</h3><p>The airport lists the future I-49 corridor one mile away, I-10 fifteen miles away, and Lafayette Regional Airport, with airline service, eighteen miles away.</p><p class="src">Acadiana Regional Airport</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>The two sites side by side</h2>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th scope="col"></th><th scope="col">State's proposal: LSU New Orleans</th><th scope="col">Acadiana Regional Airport</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Setting</th><td>A campus inside an existing university, on the lakefront</td><td>Public airport land in New Iberia</td></tr>
+          <tr><th scope="row">Land</th><td>Not stated in the announcement</td><td class="num">2,325-acre complex; free acreage not yet confirmed</td></tr>
+          <tr><th scope="row">Runway</th><td>None on site</td><td class="num">8,002 × 200 ft, concrete</td></tr>
+          <tr><th scope="row">Nearest space work</th><td>NASA's Michoud plant, about 9 miles</td><td>Starbase Louisiana site, about 42 miles in a straight line</td></tr>
+          <tr><th scope="row">Airline flights today</th><td>Yes, the state's largest airport is in the area</td><td>No scheduled service; Lafayette Regional is 18 miles away</td></tr>
+          <tr><th scope="row">Ready date</th><td>The state says the third quarter of 2027</td><td>Unknown</td></tr>
+          <tr><th scope="row">Who has signed on</th><td>More than 100 groups and the state's congressional delegation, the state says</td><td>Nobody yet. That is what this campaign is for.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>What would fit</h2>
+    <p>No site plan exists, and the airport's owner has not offered land. This drawing only shows scale: how the whole Naval Academy compares with the airport complex.</p>
+    <div class="figure">
+      <svg viewBox="0 0 520 300" role="img" aria-label="Area comparison drawn to scale: the 2,325-acre airport complex, the 338-acre Naval Academy and the airport's 125-acre industrial park">
+        <rect class="sq-air" x="10" y="20" width="260" height="260"></rect>
+        <text class="svg-on" x="22" y="44">Acadiana Regional complex</text>
+        <text class="svg-on" x="22" y="62">2,325 acres</text>
+        <rect class="sq-nav" x="300" y="181" width="99" height="99"></rect>
+        <text class="svg-onm" x="308" y="202">Naval Academy</text>
+        <text class="svg-onm" x="308" y="218">338 acres</text>
+        <text class="svg-t" x="300" y="170">About 4,400 midshipmen</text>
+        <rect class="sq-ind" x="420" y="220" width="60" height="60"></rect>
+        <text class="svg-t" x="420" y="196">Airport's industrial</text>
+        <text class="svg-t" x="420" y="212">park, 125 acres</text>
+      </svg>
+      <p class="figcap">Squares are drawn to scale by area. The airport square is the whole complex, including the runway and land already in use.</p>
+    </div>
+    <h3>The state's own growth plan</h3>
+    <div class="phases">
+      <div class="phase"><span class="yr">Fall 2028</span><div class="bar small"><i style="width:7.5%"></i><b>300 cadets</b></div></div>
+      <div class="phase"><span class="yr">By 2031</span><div class="bar"><i style="width:30%"></i><b>1,200</b></div></div>
+      <div class="phase"><span class="yr">Over time</span><div class="bar"><i style="width:100%"></i><b>4,000 or more</b></div></div>
+    </div>
+    <p class="src">Cadet numbers are from the state's New Orleans proposal. A site that starts with one dorm, classrooms and a parade ground has to have room to grow more than tenfold.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>What we do not know yet</h2>
+    <p>Allies will ask these first, so here is where each one stands.</p>
+    <ul class="open">
+      <li><span>Would the Iberia Parish Airport Authority offer land, and how much is free?</span><span class="status">Asked Nov. 28</span></li>
+      <li><span>Did the state look at any site besides LSU New Orleans, and can it add one?</span><span class="status">Asked Nov. 28</span></li>
+      <li><span>Would the federal aviation agency approve academy use of airport land? In 2023 the airport asked to change the use of 233 acres.</span><span class="status">Outcome not confirmed</span></li>
+      <li><span>How will the site be chosen? The president's order tells the commission to set a process. None has been published.</span><span class="status">No date</span></li>
+    </ul>
+    <p class="src">Answers from the state and the airport were requested by noon on Dec. 2.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Who we need</h2>
+    <ul class="allies">
+      <li><b>Iberia Parish Airport Authority</b><span>It controls the land. Nothing moves without it.</span></li>
+      <li><b>Iberia Parish Council and parish president</b><span>The parish owns the airport. A resolution of support is the first public yes.</span></li>
+      <li><b>Vermilion Parish Police Jury</b><span>Home of the launch site. Its voice ties the academy to Starbase Louisiana.</span></li>
+      <li><b>Mayors of New Iberia, Abbeville, Kaplan and Lafayette</b><span>Cities that would house and serve cadets, staff and families.</span></li>
+      <li><b>State senators and representatives for Iberia and Vermilion</b><span>They can carry it to the governor and into the state budget.</span></li>
+      <li><b>The area's member of Congress</b><span>The state says the whole delegation backs the New Orleans bid. One member can ask for a second site.</span></li>
+      <li><b>One Acadiana and local economic development groups</b><span>They speak for employers and can gather business signatures fast.</span></li>
+      <li><b>UL Lafayette and South Louisiana Community College</b><span>UL Lafayette already leased the old Pecan Island School to SpaceX.</span></li>
+      <li><b>Veterans groups and the National Guard community</b><span>An academy on a former Navy field is their story to tell.</span></li>
+      <li><b>Businesses at the airport</b><span>Aviation employers already there gain a neighbor that trains their future workers.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>How to help</h2>
+    <ol class="steps">
+      <li><b><a href="#sign">Sign the petition</a></b> at the top of this page.</li>
+      <li><b>Ask your council or police jury to pass a resolution.</b> A model is below. Copy it and change the name of the body.</li>
+      <li><b>Send this page</b> to one person on the list above.</li>
+    </ol>
+    <pre class="reso" id="reso">A RESOLUTION urging the State of Louisiana to offer Acadiana Regional Airport as a site for the United States Space Academy.
+
+WHEREAS, the President established the Presidential Commission on the United States Space Academy by executive order on Aug. 28, 2026; and
+
+WHEREAS, the State of Louisiana has proposed LSU New Orleans as the home of the Academy; and
+
+WHEREAS, Acadiana Regional Airport in New Iberia is a publicly owned former Navy air station with an 8,002-foot runway and a complex of about 2,325 acres; and
+
+WHEREAS, SpaceX plans to build Starbase Louisiana at Pecan Island in neighboring Vermilion Parish;
+
+NOW, THEREFORE, BE IT RESOLVED that the [NAME OF BODY] urges the Governor and Louisiana Economic Development to evaluate Acadiana Regional Airport and to offer it to the Presidential Commission as a Louisiana site for the Academy; and
+
+BE IT FURTHER RESOLVED that a copy of this resolution be sent to the Governor, the Secretary of Louisiana Economic Development, the Iberia Parish Airport Authority and the members of the Louisiana congressional delegation.</pre>
+    <button class="copy" id="copyBtn" type="button">Copy the resolution</button>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Sources</h2>
+    <ul class="sources">
+      <li>Executive Order 14423, "Establishing the United States Space Academy," Federal Register, Sept. 3, 2026. <a href="https://www.federalregister.gov/documents/2026/09/03/2026-18141/establishing-the-united-states-space-academy">federalregister.gov</a></li>
+      <li>Louisiana Economic Development, "Louisiana Submits Proposal to Host U.S. Space Academy at LSU New Orleans," Nov. 12, 2026. <a href="https://www.opportunitylouisiana.gov/news/louisiana-submits-proposal-to-host-u-s-space-academy-at-lsu-new-orleans">opportunitylouisiana.gov</a></li>
+      <li>Acadiana Regional Airport, airport information: runway, acreage, certification, highways. <a href="https://acadianaregionalairport.com/acadiana-regional-airport">acadianaregionalairport.com</a></li>
+      <li>Federal Aviation Administration notice on changing the use of 233 acres at Acadiana Regional Airport, Federal Register, Oct. 2, 2023. <a href="https://www.federalregister.gov/documents/2023/10/02/2023-21150/public-notice-for-a-change-in-use-of-aeronautical-property-at-the-acadiana-regional-airport-new">federalregister.gov</a></li>
+      <li>U.S. Naval Academy fact sheet, 2025-2026: 338 acres, about 4,400 midshipmen. <a href="https://usna.edu/NewsCenter/2026/05/Academy_Fact_Sheet_2025-2026.docx.pdf">usna.edu</a></li>
+      <li>Distances to Pecan Island are straight-line estimates measured for this brief. Driving distances are longer.</li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Started by Brison McPhail, publisher of The Vermilion Times and a landowner in Vermilion Parish. This page is advocacy, not a news story. <a href="https://thevermiliontimes.com/">The Vermilion Times</a> hosts it.</p>
+    <p>This is a citizen campaign. It is not connected to NASA, the State of Louisiana, the Iberia Parish Airport Authority or SpaceX, and none of them has endorsed it.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var btn=document.getElementById('copyBtn'), reso=document.getElementById('reso');
+  function selectText(){var r=document.createRange();r.selectNodeContents(reso);var s=window.getSelection();s.removeAllRanges();s.addRange(r);}
+  btn.addEventListener('click',function(){
+    var done=function(){btn.textContent='Copied';setTimeout(function(){btn.textContent='Copy the resolution';},2000);};
+    var fallback=function(){selectText();btn.textContent='Selected. Press copy.';};
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(reso.textContent).then(done).catch(fallback);}else{fallback();}
+  });
+})();
+</script>
+
+</body>
+</html>

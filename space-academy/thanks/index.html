@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thank you | Space Academy Acadiana</title>
+<meta name="description" content="A citizen petition asking Louisiana to offer Acadiana Regional Airport, a former Navy air station next door to Starbase Louisiana, as a site for the U.S. Space Academy.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Put the U.S. Space Academy in Acadiana">
+<meta property="og:description" content="A former Navy air station with 2,325 acres, next door to Starbase Louisiana. Add your name.">
+<meta property="og:url" content="https://thevermiliontimes.com/space-academy/">
+<meta property="og:image" content="https://thevermiliontimes.com/img/social/space-academy-acadiana.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/img/brand/round-720.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<style>
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0}img{max-width:100%}
+
+/* Layout: one reading column on an airfield ground. The hero is a runway strip; figures sit on signboard plates. */
+:root{
+  --ground:#f3f5f8; --panel:#ffffff; --ink:#15202f; --muted:#56637a; --rule:#d3d9e2;
+  --apron:#1b2a41; --on-apron:#f3f5f8; --marking:#e9a800; --on-marking:#15202f; --edge:#1f6fd1;
+  --display:"Barlow Condensed","Arial Narrow",Arial,sans-serif;
+  --body:"Source Sans 3","Segoe UI",Helvetica,Arial,sans-serif;
+  --data:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --ground:#0c131d; --panel:#141e2c; --ink:#e7ecf3; --muted:#9aa8bd; --rule:#2a384c;
+    --apron:#060b12; --on-apron:#e7ecf3; --marking:#f2b90f; --on-marking:#10161f; --edge:#6fb0ff;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --ground:#0c131d; --panel:#141e2c; --ink:#e7ecf3; --muted:#9aa8bd; --rule:#2a384c;
+  --apron:#060b12; --on-apron:#e7ecf3; --marking:#f2b90f; --on-marking:#10161f; --edge:#6fb0ff;
+  color-scheme:dark;
+}
+body{background:var(--ground);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55}
+.wrap{max-width:780px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;line-height:1.05;margin:0}
+h2{font-size:2rem;letter-spacing:.01em}
+h3{font-size:1.3rem}
+p{margin:0}
+a{color:var(--edge)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--marking);outline-offset:2px}
+.label{font-family:var(--data);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+
+/* hero */
+.hero{background:var(--apron);color:var(--on-apron);padding-top:2.2rem;padding-bottom:2rem}
+.hero .label{color:var(--marking)}
+.hero h1{font-size:clamp(2.6rem,9vw,4.4rem);margin-top:.5rem}
+.hero .ask{font-size:1.15rem;margin-top:1rem;max-width:38rem}
+.runway{margin-top:1.6rem;height:56px;background:var(--ink);border-top:3px solid var(--on-apron);border-bottom:3px solid var(--on-apron);display:flex;align-items:center;justify-content:space-between;padding:0 14px;position:relative;overflow:hidden}
+:root .runway{background:#2b3442}
+.runway::before{content:"";position:absolute;left:64px;right:64px;top:50%;height:4px;transform:translateY(-50%);background:repeating-linear-gradient(90deg,var(--on-apron) 0 34px,transparent 34px 60px)}
+.runway span{font-family:var(--display);font-weight:700;font-size:1.9rem;color:var(--on-apron);position:relative;z-index:1}
+.runway-note{font-family:var(--data);font-size:.72rem;letter-spacing:.08em;color:var(--on-apron);opacity:.8;margin-top:.5rem}
+
+/* plates */
+.plates{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:1.4rem}
+.plate{background:var(--marking);color:var(--on-marking);padding:10px 12px;min-width:0}
+.plate b{display:block;font-family:var(--display);font-size:1.9rem;line-height:1;font-variant-numeric:tabular-nums}
+.plate span{display:block;font-size:.85rem;line-height:1.25;margin-top:4px}
+@media (max-width:640px){.plates{grid-template-columns:repeat(2,1fr)}}
+
+section{padding-block:2.2rem;border-bottom:1px solid var(--rule)}
+section > .wrap{display:flex;flex-direction:column;gap:1rem}
+.lede{font-size:1.1rem}
+
+.reasons{display:flex;flex-direction:column;gap:1.1rem;margin:0;padding:0;list-style:none}
+.reasons li{display:grid;grid-template-columns:auto 1fr;gap:.9rem;align-items:start}
+.reasons .tag{font-family:var(--display);font-weight:700;font-size:1.05rem;background:var(--apron);color:var(--on-apron);padding:2px 9px;min-width:3.2rem;text-align:center}
+.reasons h3{margin-bottom:.25rem}
+.src{font-size:.85rem;color:var(--muted)}
+
+.tablewrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:520px;font-size:.98rem}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--rule)}
+thead th{font-family:var(--data);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);border-bottom:2px solid var(--ink)}
+tbody th{font-weight:600;width:28%}
+td.num{font-variant-numeric:tabular-nums}
+
+.figure{background:var(--panel);border:1px solid var(--rule);padding:16px}
+.figure svg{display:block;width:100%;height:auto}
+.sq-air{fill:var(--apron)} .sq-nav{fill:var(--marking)} .sq-ind{fill:var(--edge)}
+.svg-t{fill:var(--ink);font-family:"Source Sans 3",Helvetica,Arial,sans-serif;font-size:13px}
+.svg-on{fill:var(--on-apron);font-family:"Source Sans 3",Helvetica,Arial,sans-serif;font-size:13px}
+.svg-onm{fill:var(--on-marking);font-family:"Source Sans 3",Helvetica,Arial,sans-serif;font-size:12px}
+.figcap{font-size:.88rem;color:var(--muted);margin-top:10px}
+
+.phases{display:flex;flex-direction:column;gap:10px}
+.phase{display:grid;grid-template-columns:5.5rem 1fr;gap:10px;align-items:center}
+.phase .yr{font-family:var(--data);font-size:.85rem}
+.bar{height:26px;background:var(--rule);position:relative}
+.bar i{display:block;height:100%;background:var(--apron)}
+.bar b{position:absolute;left:8px;top:50%;transform:translateY(-50%);font-size:.85rem;font-weight:600;color:var(--on-apron);white-space:nowrap}
+.bar.small b{left:calc(8% + 8px);color:var(--ink)}
+
+.open{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:.7rem}
+.open li{display:grid;grid-template-columns:1fr auto;gap:.8rem;align-items:start;padding-bottom:.7rem;border-bottom:1px dashed var(--rule)}
+.status{font-family:var(--data);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--muted);color:var(--muted);padding:2px 7px;white-space:nowrap}
+
+.allies{display:grid;grid-template-columns:1fr 1fr;gap:14px 24px;margin:0;padding:0;list-style:none}
+.allies li{min-width:0}
+.allies b{display:block}
+.allies span{font-size:.92rem;color:var(--muted)}
+@media (max-width:640px){.allies{grid-template-columns:1fr}}
+
+.steps{margin:0;padding-left:1.2rem;display:flex;flex-direction:column;gap:.6rem}
+.pending{background:var(--panel);border:1px dashed var(--muted);padding:12px 14px;font-size:.95rem}
+.reso{background:var(--panel);border:1px solid var(--rule);padding:14px;font-size:.95rem;white-space:pre-wrap;font-family:var(--body);margin:0;overflow-wrap:anywhere}
+button.copy{font-family:var(--display);font-weight:700;font-size:1.05rem;letter-spacing:.03em;background:var(--marking);color:var(--on-marking);border:0;padding:8px 16px;cursor:pointer;align-self:flex-start}
+.sources{margin:0;padding-left:1.2rem;font-size:.92rem;display:flex;flex-direction:column;gap:.4rem}
+.sources a{overflow-wrap:anywhere}
+footer{padding-block:1.6rem 2.4rem;font-size:.9rem;color:var(--muted)}
+footer .wrap{display:flex;flex-direction:column;gap:.5rem}
+
+.hero-cta{margin-top:1.4rem}
+.btn{display:inline-block;font-family:var(--display);font-weight:700;font-size:1.25rem;letter-spacing:.03em;background:var(--marking);color:var(--on-marking);border:0;padding:10px 22px;cursor:pointer;text-decoration:none}
+.count{font-family:var(--data);font-size:.9rem;color:var(--muted)}
+form.sign{display:flex;flex-direction:column;gap:.45rem;background:var(--panel);border:1px solid var(--rule);padding:16px}
+form.sign label{font-weight:600;font-size:.95rem;margin-top:.4rem}
+form.sign input[type=text],form.sign input[type=email],form.sign textarea{font:inherit;color:var(--ink);background:var(--ground);border:1px solid var(--muted);padding:9px 10px;width:100%;box-sizing:border-box}
+form.sign .btn{align-self:flex-start;margin-top:.8rem}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap"><p class="label">Space Academy Acadiana</p><h1>Thank you. Your name is on it.</h1><p class="ask">The next thing that helps most is one more signature. Send this page to one person who should sign.</p><p class="hero-cta"><a class="btn" href="/space-academy/">Back to the petition</a></p></div></header>
+</body>
+</html>
