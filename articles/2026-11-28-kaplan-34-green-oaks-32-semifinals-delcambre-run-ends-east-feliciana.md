@@ -4,13 +4,14 @@ deck: "The Pirates are one win from the Superdome and go to No. 1 Jena next. Del
 section: sports
 date: 2026-11-28
 time: 00:10
+updated: 2026-11-28
 image: /img/photos/football-on-ground-leaves-dsw4.jpg
 image_alt: A worn leather football with white laces and stripes rests on grass scattered with fallen autumn leaves
 image_caption: "File photo."
 image_credit: "Photo: Dsw4 / Wikimedia Commons (public domain)"
 image_source: https://commons.wikimedia.org/wiki/File:Football_on_ground.jpg
 sources:
-- Louisiana High School Athletic Association, 2026 football playoff brackets, Division III Non-Select, checked late Nov. 27, 2026 | https://www.lhsaaonline.org/MainBracket32.aspx?s=1&y=2026&d=III&select=0
+- Louisiana High School Athletic Association, 2026 football playoff brackets, Division III Non-Select, checked Nov. 27 and Nov. 28, 2026 | https://www.lhsaaonline.org/MainBracket32.aspx?s=1&y=2026&d=III&select=0
 - LHSAA, 2026 football playoff brackets, Division IV Non-Select, checked late Nov. 27, 2026 | https://www.lhsaaonline.org/MainBracket32.aspx?s=1&y=2026&d=IV&select=0
 ---
 Kaplan is going to the state semifinals. It took everything the Pirates had.
@@ -21,7 +22,7 @@ Kaplan is going to the state semifinals. It took everything the Pirates had.
 
 It was nothing like last week, when Kaplan beat Vidalia 56-6. Green Oaks, from Shreveport, had already knocked out No. 5 Marksville and came within two points of doing it again.
 
-**Next:** the top seed. Kaplan goes to **No. 1 Jena** for the semifinals. Jena beat No. 8 Church Point 34-23 on Friday. The LHSAA lists the semifinals for Dec. 3 and 4. It had not posted a day or time for Kaplan's game as of late Friday.
+**Next:** the top seed. Kaplan goes to **No. 1 Jena** for the semifinals. Jena beat No. 8 Church Point 34-23 on Friday. The game is **Friday, Dec. 4, at 7 p.m. in Jena**, according to the LHSAA bracket, which posted the time Saturday.
 
 The winner plays for the state championship at the Caesars Superdome in New Orleans, Dec. 10 to 12.
 
@@ -36,8 +37,6 @@ It ends one of the best stories of the playoffs. Delcambre was seeded 25th, went
 - **First round:** bye
 - **Second round:** Kaplan 56, Vidalia 6
 - **Quarterfinals:** Kaplan 34, Green Oaks 32
-- **Semifinals:** at No. 1 Jena, Dec. 3 or 4
-
-We will post the day and time as soon as the LHSAA does.
+- **Semifinals:** at No. 1 Jena, Friday, Dec. 4, 7 p.m.
 
 Were you at one of the games? Send your photos to news@thevermiliontimes.com and tell us who took them.
