@@ -21,7 +21,7 @@ rows = ''.join(
     f'<td>{html.escape(s["town"])}</td><td class="num">{nice(s["date"])}</td></tr>'
     for i, s in enumerate(signers, 1))
 table = (f'<div class="tablewrap"><table class="signers"><thead><tr><th scope="col">No.</th><th scope="col">Name</th>'
-         f'<th scope="col">City and parish</th><th scope="col">Date signed</th></tr></thead><tbody>{rows}</tbody></table></div>'
+         f'<th scope="col">Town and parish</th><th scope="col">Date signed</th></tr></thead><tbody>{rows}</tbody></table></div>'
          if signers else '<p class="src">No signatures have been recorded yet.</p>')
 n = len(signers)
 count = ('Be one of the first to sign.' if n == 0 else
