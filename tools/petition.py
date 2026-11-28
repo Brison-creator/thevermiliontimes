@@ -21,7 +21,7 @@ rows = ''.join(
     f'<td>{html.escape(s["town"])}</td><td class="num">{nice(s["date"])}</td></tr>'
     for i, s in enumerate(signers, 1))
 table = (f'<div class="tablewrap"><table class="signers"><thead><tr><th scope="col">No.</th><th scope="col">Name</th>'
-         f'<th scope="col">Town or parish</th><th scope="col">Date signed</th></tr></thead><tbody>{rows}</tbody></table></div>'
+         f'<th scope="col">City and parish</th><th scope="col">Date signed</th></tr></thead><tbody>{rows}</tbody></table></div>'
          if signers else '<p class="src">No signatures have been recorded yet.</p>')
 n = len(signers)
 count = ('Be one of the first to sign.' if n == 0 else
@@ -29,13 +29,9 @@ count = ('Be one of the first to sign.' if n == 0 else
 block = f'''<!--SIGNERS-START-->
 <section id="signers">
   <div class="wrap">
-    <h2>The petition and its signers</h2>
-    <div class="petition-text">
-      <p class="petition-to">To the Governor of Louisiana, the Secretary of Louisiana Economic Development, and the Presidential Commission on the United States Space Academy</p>
-      <p>We, the undersigned, respectfully petition the State of Louisiana to evaluate Acadiana Regional Airport in New Iberia, and to offer it to the Presidential Commission as a Louisiana site for the United States Space Academy.</p>
-    </div>
+    <h2>Signers</h2>
     {table}
-    <p class="src">Signers are listed in the order they signed. The list is updated by hand, usually within a day. This is a petition of support. It is not a legal filing.</p>
+    <p class="src">Signers are listed in the order they signed. The list is updated by hand, usually within a day.</p>
   </div>
 </section>
 <!--SIGNERS-END-->'''

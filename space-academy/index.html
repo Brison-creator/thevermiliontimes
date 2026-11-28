@@ -125,6 +125,11 @@ form.sign{display:flex;flex-direction:column;gap:.45rem;background:var(--panel);
 form.sign label{font-weight:600;font-size:.95rem;margin-top:.4rem}
 form.sign input[type=text],form.sign input[type=email],form.sign textarea{font:inherit;color:var(--ink);background:var(--ground);border:1px solid var(--muted);padding:9px 10px;width:100%;box-sizing:border-box}
 form.sign .btn{align-self:flex-start;margin-top:.8rem}
+form.sign .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+form.sign .row2 > div{display:flex;flex-direction:column;gap:.45rem;min-width:0}
+@media (max-width:560px){form.sign .row2{grid-template-columns:1fr}}
+form.sign label.attest{font-weight:400;display:flex;gap:.6rem;align-items:flex-start}
+form.sign label.attest input{margin-top:.3rem}
 .petition-text{background:var(--panel);border:1px solid var(--ink);padding:16px;display:flex;flex-direction:column;gap:.7rem}
 .petition-to{font-family:var(--data);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}
 table.signers{min-width:0}
@@ -152,25 +157,42 @@ table.signers td.num{white-space:nowrap}
 
 <section id="sign">
   <div class="wrap">
-    <h2>Sign the petition</h2>
-    <p class="lede">To Gov. Jeff Landry, Louisiana Economic Development and the Presidential Commission on the United States Space Academy: please consider Acadiana Regional Airport as a Louisiana site for the Academy.</p>
+    <h2>The petition</h2>
+    <div class="petition-text">
+      <p class="petition-to">To the Honorable Jeff Landry, Governor of Louisiana; the Secretary of Louisiana Economic Development; and the Presidential Commission on the United States Space Academy</p>
+      <p><b>WHEREAS</b> the President established the Presidential Commission on the United States Space Academy by Executive Order 14423 on August 28, 2026, and directed it to set the process for selecting the Academy's permanent location;</p>
+      <p><b>WHEREAS</b> the State of Louisiana has proposed LSU New Orleans as the Academy's home;</p>
+      <p><b>WHEREAS</b> Acadiana Regional Airport in New Iberia is a publicly owned former Navy air station with an 8,002-foot runway, federal certification for airline service, and a complex of about 2,325 acres;</p>
+      <p><b>WHEREAS</b> SpaceX plans to build Starbase Louisiana at Pecan Island in neighboring Vermilion Parish, a project the State cites in its own proposal;</p>
+      <p><b>WHEREAS</b> every existing federal service academy stands on its own grounds;</p>
+      <p><b>NOW, THEREFORE,</b> we, the undersigned, respectfully petition the Governor and Louisiana Economic Development to evaluate Acadiana Regional Airport and to offer it to the Presidential Commission as a Louisiana site for the United States Space Academy.</p>
+    </div>
+    <h3>Sign it</h3>
     <p class="count" id="count">1 person has signed.</p>
     <form class="sign" action="https://formsubmit.co/8a5f14580c67544eae266279d353d98c" method="post">
       <input type="hidden" name="_subject" value="Petition signature: Space Academy Acadiana">
       <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
       <input type="hidden" name="_next" value="https://thevermiliontimes.com/space-academy/thanks/">
       <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <label for="sig-name">Your name</label>
+      <label for="sig-name">Full legal name</label>
       <input id="sig-name" name="Name" type="text" required autocomplete="name">
-      <label for="sig-town">Town or parish</label>
-      <input id="sig-town" name="Town" type="text" required autocomplete="address-level2">
-      <label for="sig-email">Email (optional, for updates only)</label>
-      <input id="sig-email" name="email" type="email" autocomplete="email">
+      <label for="sig-street">Street address</label>
+      <input id="sig-street" name="Street address" type="text" required autocomplete="street-address">
+      <div class="row2">
+        <div><label for="sig-city">City or town</label><input id="sig-city" name="City" type="text" required autocomplete="address-level2"></div>
+        <div><label for="sig-parish">Parish (or state, if outside Louisiana)</label><input id="sig-parish" name="Parish" type="text" required></div>
+      </div>
+      <div class="row2">
+        <div><label for="sig-zip">ZIP code</label><input id="sig-zip" name="ZIP" type="text" inputmode="numeric" pattern="[0-9]{5}" required autocomplete="postal-code"></div>
+        <div><label for="sig-email">Email</label><input id="sig-email" name="email" type="email" required autocomplete="email"></div>
+      </div>
       <label for="sig-note">Why it matters to you (optional)</label>
       <textarea id="sig-note" name="Comment" rows="3"></textarea>
-      <button class="btn" type="submit">Sign</button>
-      <p class="src">Your name and town will appear on the public list of signers on this page and on the petition delivered to the governor's office. Your email and comment will not be published or shared.</p>
-      <p class="src">Trouble with the form? Email your name and town to news@thevermiliontimes.com with the subject "Sign the petition" and we will add you.</p>
+      <label class="attest" for="sig-attest"><input id="sig-attest" name="Attestation" type="checkbox" value="I am 18 or older and this is my real name and address" required> I am 18 or older, and this is my real name and address.</label>
+      <button class="btn" type="submit">Sign the petition</button>
+      <p class="src">Your name, city and parish will appear on the public list of signers and on the petition delivered to the Governor's Office, Louisiana Economic Development and the Commission. Your street address is delivered with the petition so officials can see signers are real residents; it is never shown on this page. Your email and comment are not published or shared.</p>
+      <p class="src">Signing on paper? <a href="/space-academy/petition.pdf">Download the petition with signature sheets (PDF)</a>, collect signatures, and send a scan or photo of each sheet to news@thevermiliontimes.com.</p>
     </form>
   </div>
 </section>
@@ -178,13 +200,9 @@ table.signers td.num{white-space:nowrap}
 <!--SIGNERS-START-->
 <section id="signers">
   <div class="wrap">
-    <h2>The petition and its signers</h2>
-    <div class="petition-text">
-      <p class="petition-to">To the Governor of Louisiana, the Secretary of Louisiana Economic Development, and the Presidential Commission on the United States Space Academy</p>
-      <p>We, the undersigned, respectfully petition the State of Louisiana to evaluate Acadiana Regional Airport in New Iberia, and to offer it to the Presidential Commission as a Louisiana site for the United States Space Academy.</p>
-    </div>
-    <div class="tablewrap"><table class="signers"><thead><tr><th scope="col">No.</th><th scope="col">Name</th><th scope="col">Town or parish</th><th scope="col">Date signed</th></tr></thead><tbody><tr><td class="num">1</td><td>Brison McPhail</td><td>Vermilion Parish (landowner)</td><td class="num">Nov. 28, 2026</td></tr></tbody></table></div>
-    <p class="src">Signers are listed in the order they signed. The list is updated by hand, usually within a day. This is a petition of support. It is not a legal filing.</p>
+    <h2>Signers</h2>
+    <div class="tablewrap"><table class="signers"><thead><tr><th scope="col">No.</th><th scope="col">Name</th><th scope="col">City and parish</th><th scope="col">Date signed</th></tr></thead><tbody><tr><td class="num">1</td><td>Brison McPhail</td><td>Vermilion Parish (landowner)</td><td class="num">Nov. 28, 2026</td></tr></tbody></table></div>
+    <p class="src">Signers are listed in the order they signed. The list is updated by hand, usually within a day.</p>
   </div>
 </section>
 <!--SIGNERS-END-->
