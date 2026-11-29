@@ -31,7 +31,7 @@ block = f'''<!--SIGNERS-START-->
   <div class="wrap">
     <h2>Signers</h2>
     {table}
-    <p class="src">Signers are listed in the order they signed. The list is updated by hand, usually within a day.</p>
+    <p class="src">Signers are listed in the order they signed. <a href="/space-academy/signers.csv">Download the full list as a spreadsheet file</a>.</p>
   </div>
 </section>
 <!--SIGNERS-END-->'''
@@ -41,4 +41,11 @@ s = re.sub(r'<!--SIGNERS-START-->.*?<!--SIGNERS-END-->', lambda m: block, s, fla
 s, k = re.subn(r'(<p class="count" id="count">).*?(</p>)', lambda m: m.group(1) + count + m.group(2), s, flags=re.S)
 assert k == 1, 'count line missing'
 io.open(PAGE, 'w', encoding='utf-8').write(s)
+# the same list as a spreadsheet file anyone can download
+import csv
+with io.open(R + 'space-academy/signers.csv', 'w', encoding='utf-8', newline='') as f:
+    w = csv.writer(f)
+    w.writerow(['No.', 'Name', 'Town and parish', 'Date signed'])
+    for i, s_ in enumerate(signers, 1):
+        w.writerow([i, s_['name'], s_['town'], s_['date']])
 print(n, 'signers written')
