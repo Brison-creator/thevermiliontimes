@@ -1,9 +1,10 @@
 ---
-title: "The Abbeville Walmart's Property Tax Bill Is About $191,000 a Year. SpaceX's Promised Payment Equals 130 of Them"
-deck: "We asked the Assessor what the parish's most familiar big store is taxed. He sent six pages of records. Here they are, and here is how the numbers stack up against SpaceX's $25 million a year."
+title: "SpaceX's Deal Is Like 130 Walmarts Paying Property Tax on Pecan Island Marsh. The Assessor's Records Show the Math"
+deck: "The Abbeville Walmart is taxed about $191,000 a year, records from the Assessor show. SpaceX has agreed to pay at least $25 million a year on coastal land in a parish the state expects to keep losing ground."
 section: government
 date: 2026-11-30
 time: 17:55
+updated: 2026-11-30
 image: /img/photos/walmart-assessor-tax-estimate-record.jpg
 image_alt: A page from the Vermilion Parish Assessor's records headed 2027 Estimated Real Property Taxes for Wal-Mart Real Estate Business Trust at 3005 Vet Memorial Drive, showing a total assessed value of 1,105,180 and a total tax of $96,935.33
 image_caption: "Part of the Assessor's estimate for the Walmart Supercenter's land and building. All six pages are below."
@@ -12,6 +13,9 @@ image_source: https://thevermiliontimes.com/docs/2026-11-30-vermilion-assessor-w
 sources:
 - Vermilion Parish Assessor Gabe Marceaux, email to The Vermilion Times, Nov. 30, 2026, answering our Nov. 26 media request
 - Vermilion Parish Assessor's Office, 2027 real property information, estimated real property taxes, personal property report and estimated personal property taxes for the Walmart Supercenter, 3005 Veterans Memorial Drive, Abbeville, printed Nov. 30, 2026 (six pages) | https://thevermiliontimes.com/docs/2026-11-30-vermilion-assessor-walmart-records.pdf
+- Coastal Protection and Restoration Authority, 2017 Coastal Master Plan, Vermilion Parish fact sheet | https://coastal.la.gov/wp-content/uploads/2017/04/Vermilion.pdf
+- Coastal Protection and Restoration Authority, 2023 Coastal Master Plan, Attachment F3, parish fact sheets, Vermilion Parish | https://coastal.la.gov/wp-content/uploads/2023/07/F3_ParishFactSheets_Apr2023_v5.pdf
+- Louisiana Department of Energy and Natural Resources, Coastal Use Permit application P20260831, as reported in The Vermilion Times, Nov. 12, 2026 | https://thevermiliontimes.com/news/spacex-permit-coastal-infrastructure-improvement-project-freshwater-bayou/
 - Louisiana Economic Development, announcement of SpaceX's Starbase Louisiana and its payments to local taxing bodies, as reported in The Vermilion Times, Nov. 26, 2026 | https://thevermiliontimes.com/news/parish-budget-up-35-percent-what-spacex-25-million-would-mean/
 ---
 Everybody in Vermilion Parish knows the Walmart on Veterans Memorial Drive. So we used it as a yardstick.
@@ -41,6 +45,20 @@ SpaceX's deal with the state calls for $20 million up front and at least $25 mil
 - Marceaux gave us the parish-wide totals too. All property in Vermilion Parish has a taxable assessed value of $403,589,846, and all taxing bodies together levy **$37,666,503.33** in property tax for the year.
 - So the Walmart is about half of one percent of all the property tax in the parish.
 - And SpaceX's $25 million would equal about **66%** of everything every taxing body in the parish levies in property tax now.
+
+Put another way: to collect that much money the usual way, the parish would need 130 more stores the size of the Supercenter on its tax rolls.
+
+## On marsh the state expects to keep losing
+
+The Walmart sits on 22 acres of high ground on a busy highway in Abbeville. The SpaceX site is a different kind of land.
+
+- **Where it is.** SpaceX is planning Starbase Louisiana on a tract of roughly 125,000 acres in the Pecan Island area, The Center Square has reported. Pecan Island sits on a narrow ridge between White Lake and the Gulf, with marsh on both sides.
+- **What the company's own permit says.** SpaceX's application for a state coastal permit describes digging and filling that would touch [nearly 888 acres of wetlands and water bottoms](/news/spacex-permit-coastal-infrastructure-improvement-project-freshwater-bayou/). It also proposes using dredged material to build new marsh nearby.
+- **What the state says is happening to that coast.** The state's coastal agency projected in its 2017 master plan that, with no further protection or restoration, Vermilion Parish could lose another 186 square miles over 50 years. That is 17% of the parish's land. Its 2023 plan says the parish "faces increased wetland loss" and that, with no further action, 100-year flood depths around Pecan Island and Intracoastal City would rise to 16 feet or more over the next 50 years.
+
+So the comparison is this: the yearly payment of 130 Supercenters, coming from coastal marsh in a parish the state expects to keep losing land.
+
+**What we do not have yet** is the other half of that picture: what the SpaceX land is assessed at and taxed today. We have asked the Assessor for those records and will publish them when they come.
 
 ## What the store is worth on the books
 
@@ -106,4 +124,4 @@ Our earlier story on [the parish budget and the SpaceX payments](/news/parish-bu
 
 ## Thank you
 
-Assessor Marceaux answered every question we asked, in two business days over a holiday week, and sent the records without being pushed. We have asked him one follow-up, which tax year the parish-wide totals cover, and will add his answer here.
+Assessor Marceaux answered every question we asked, in two business days over a holiday week, and sent the records without being pushed. We have asked him two follow-ups: which tax year the parish-wide totals cover, and what the SpaceX site is assessed at today. We will add his answers here.
