@@ -194,7 +194,12 @@ def inline_figures(body):
     def rep(m):
         parts=[x.strip() for x in m.group(1).split('|')]
         src,alt,cap=(parts+['',''])[:3]
-        return (f'<figure class="map-embed"><img src="{html.escape(src)}" alt="{html.escape(alt)}" loading="lazy" decoding="async" style="width:100%;height:auto;display:block;border:1px solid var(--rule)">'
+        img=f'<img src="{html.escape(src)}" alt="{html.escape(alt)}" loading="lazy" decoding="async" style="width:100%;height:auto;display:block;border:1px solid var(--rule)">'
+        if src.startswith('/img/docs/'):
+            # source documents: tap to open the full-size page
+            img=f'<a href="{html.escape(src)}" title="Open the full-size page">{img}</a>'
+            cap=(cap+' Tap to enlarge.').strip()
+        return (f'<figure class="map-embed">{img}'
                 f'<figcaption>{html.escape(cap)}</figcaption></figure>')
     return _re.sub(r'<p(?: class="dropcap")?>\[\[img:(.*?)\]\]</p>',rep,body)
 
