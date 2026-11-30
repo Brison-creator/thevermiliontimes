@@ -290,6 +290,7 @@ Brison, Nov. 30, 2026: "I want you to use the documents they send in the stories
 - Say in the story when we asked, when they answered and what they sent. A record page may be the lead image and the Facebook card photo (`--fit whole`).
 - Before publishing a document, read every page. Black out a private person's home address, personal phone, personal email, account numbers or signatures of private citizens. Business mailing addresses and officials' office contacts can stay. Never publish an email's headers or anyone's personal address.
 - First used: the Assessor's six pages on the Abbeville Walmart (Nov. 30, 2026).
+- Brison repeated it the same day: "In all stories if we get docs I want them on the story." Treat it as a rule for every story, not a preference.
 
 ## Photos must make sense (publisher's rule)
 - A story's picture must show its actual subject: the right agency's vehicle, the right kind of event, the right place. Never borrow a photo from another topic (a river for a Police Jury story, a college stadium for high school scores, Texas for a Louisiana site story).
