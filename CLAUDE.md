@@ -281,6 +281,16 @@ Brison, Nov. 21, 2026: "From here on out each image needs to be good no [aerial]
 - **Brison is not in Vermilion Parish (Nov. 12, 2026): never give him in-person "go get this" jobs** (photos, events, interviews, calls, meetings). Instead: email a full media request to the organization or office, and ask them for photos they own and can let us publish with credit (event photos, rehearsal shots, official photos). Event photos from the organization itself are the first choice for local events. Tips from readers and a future Gueydan/parish correspondent fill the rest. In run summaries, list what was requested by email, not errands for Brison.
 - Log each inquiry in `data/inquiries.txt` as `date | organization | topic | story URL` (no email addresses in the repo) and commit it.
 
+## Show the documents sources send (publisher's rule, Nov. 30, 2026)
+
+Brison, Nov. 30, 2026: "I want you to use the documents they send in the stories because that shows the efforts."
+
+- When an office answers a request with records (tax roll printouts, maps, notices, letters, minutes), put the records IN the story: save page images to `img/docs/<name>.jpg` (about 1200 px wide, blank space trimmed), embed them with `[[img: /img/docs/file.jpg | alt | caption]]`, and save the full file to `docs/YYYY-MM-DD-office-topic.pdf` with a "Download all pages" link. Credit each as "Record: <office>". `docs/` and `img/docs/` are hand-kept folders that build.py does not touch.
+- The same goes for public documents we find ourselves (a town's meeting notice, an agenda page): show the page, not only a link.
+- Say in the story when we asked, when they answered and what they sent. A record page may be the lead image and the Facebook card photo (`--fit whole`).
+- Before publishing a document, read every page. Black out a private person's home address, personal phone, personal email, account numbers or signatures of private citizens. Business mailing addresses and officials' office contacts can stay. Never publish an email's headers or anyone's personal address.
+- First used: the Assessor's six pages on the Abbeville Walmart (Nov. 30, 2026).
+
 ## Photos must make sense (publisher's rule)
 - A story's picture must show its actual subject: the right agency's vehicle, the right kind of event, the right place. Never borrow a photo from another topic (a river for a Police Jury story, a college stadium for high school scores, Texas for a Louisiana site story).
 - Order of choice: (1) Brison's own photo of the scene; (2) a free-license or public-domain photo of that exact subject, captioned "File photo:" with credit; (3) the section engraving (`image: cut`, with `illustration:` to pick courthouse, ballot box, badge, football field, rocket, etc.).

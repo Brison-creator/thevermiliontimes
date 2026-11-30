@@ -21,6 +21,8 @@ Mayor Jude Reese called a special meeting of the Board of Aldermen for last Tues
 - "To adopt a resolution accepting the resignation of Bradley Vincent as aldermen effective January 1, 2027."
 - To proclaim a special election, with two possible sets of dates in 2027.
 
+[[img: /img/docs/gueydan-special-meeting-notice-2026-11-24.jpg | Town of Gueydan letterhead notice dated November 23, 2026, signed by Mayor Jude Reese, calling a special meeting for November 24 to accept the resignation of Bradley Vincent as alderman effective January 1, 2027, and to proclaim a special election | The town's notice of the Nov. 24 special meeting. Record: Town of Gueydan.]]
+
 Vincent is not on the current board. He is one of the five people elected to the next one.
 
 ## How the new board was chosen
