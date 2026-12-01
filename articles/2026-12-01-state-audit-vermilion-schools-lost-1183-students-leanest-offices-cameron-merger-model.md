@@ -3,6 +3,7 @@ title: "State Audit: Vermilion Parish Schools Lost 1,183 Students in Four Years 
 deck: "The Legislative Auditor's new report on how to pay for teacher raises also tests folding Cameron Parish's school office into Vermilion's. Nobody has proposed that, and the auditor's own math says it would not cover the raises."
 section: louisiana
 date: 2026-12-01
+updated: 2026-12-01
 time: 06:40
 image: /img/photos/lla-exhibit-9-vermilion-enrollment.jpg
 image_alt: A table from a Louisiana Legislative Auditor report listing the school districts that lost the fewest and the most students from 2021-22 through 2025-26, with Vermilion Parish shown going from 8,899 students to 7,716, a loss of 1,183, or 13.3 percent
@@ -103,7 +104,7 @@ By our math from the auditor's figures, Vermilion's schools took in about $2,160
 
 [[img: /img/docs/lla-school-report-2026-p21-revenue.jpg | Page 21 of the Legislative Auditor's report, a table of school districts with the lowest and highest general fund revenue per student, with Vermilion Parish fourth lowest at 9,931 dollars and Cameron Parish second highest at 27,503 dollars | Page 21: the lowest and highest revenue per student. Record: Louisiana Legislative Auditor.]]
 
-That is worth remembering as the parish waits to learn how SpaceX's payments will be divided. On a regular property tax bill here, schools get about [44 cents of every dollar](/news/abbeville-walmart-property-tax-191000-assessor-records-spacex-25-million/). The state has not said how the SpaceX money will be split.
+That is worth remembering as SpaceX's payments start to arrive. On a regular property tax bill here, schools get about [44 cents of every dollar](/news/abbeville-walmart-property-tax-191000-assessor-records-spacex-25-million/). Of SpaceX's money, the School Board gets 39.06%, records posted by the Sheriff's Office show: $7.8 million of the $20 million paid Nov. 24, and $9.8 million of the $25 million due Dec. 31. [Here is the full split.](/news/first-20-million-from-spacex-already-paid-sheriff-records-show-who-got-it/)
 
 [[img: /img/docs/lla-school-report-2026-p25-mfp.jpg | Page 25 of the Legislative Auditor's report, a table of the school districts most and least dependent on the state's share of the MFP, with Vermilion Parish at 77.2 percent state and Cameron Parish at 14.2 percent | Page 25: who depends most on state money. Record: Louisiana Legislative Auditor.]]
 

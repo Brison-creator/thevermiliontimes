@@ -58,7 +58,7 @@ The Walmart sits on 22 acres of high ground on a busy highway in Abbeville. The 
 
 So the comparison is this: the yearly payment of 130 Supercenters, coming from coastal marsh in a parish the state expects to keep losing land.
 
-**What we do not have yet** is the other half of that picture: what the SpaceX land is assessed at and taxed today. We have asked the Assessor for those records and will publish them when they come.
+**The other half of that picture** came Dec. 1, in records posted by the Sheriff's Office. The five parcels SpaceX leases cover 118,861 assessed acres, carry an assessed value of $852,311 and would owe $83,498.55 a year in property tax, according to the Assessor's 2026 parcel reports, which are marked uncertified. That is less than half of what this one store is taxed. [The records, and who gets SpaceX's money, are here.](/news/first-20-million-from-spacex-already-paid-sheriff-records-show-who-got-it/)
 
 ## What the store is worth on the books
 
@@ -124,4 +124,4 @@ Our earlier story on [the parish budget and the SpaceX payments](/news/parish-bu
 
 ## Thank you
 
-Assessor Marceaux answered every question we asked, in two business days over a holiday week, and sent the records without being pushed. We asked him two follow-ups. He answered the first the same evening: the parish-wide totals are for 2026, and he offered to send the store's 2026 printouts as well. We said yes and will add them here. The second, what the SpaceX site is assessed at today, is still out. We will publish that answer when it comes.
+Assessor Marceaux answered every question we asked, in two business days over a holiday week, and sent the records without being pushed. We asked him two follow-ups. He answered the first the same evening: the parish-wide totals are for 2026, and he offered to send the store's 2026 printouts as well. We said yes and will add them here. The second, what the SpaceX site is assessed at today, was answered Dec. 1 by records the Sheriff's Office posted: [$852,311 in assessed value, and $83,498.55 a year in tax](/news/first-20-million-from-spacex-already-paid-sheriff-records-show-who-got-it/).

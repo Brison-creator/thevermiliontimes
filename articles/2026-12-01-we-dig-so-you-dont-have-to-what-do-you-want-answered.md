@@ -3,6 +3,7 @@ title: "We Dig So You Don't Have To. What Do You Want Answered?"
 deck: "The Vermilion Times asks for public records on your behalf and prints what comes back. Tell us what to go after next."
 section: opinion
 date: 2026-12-01
+updated: 2026-12-01
 time: 10:02
 image: /img/photos/brison-mcphail-publisher-2026-watermark.jpg
 image_alt: Brison McPhail, in a backward black cap and a gray and black jacket, sits on a stone curb, with The Vermilion Times name across the bottom of the picture
@@ -29,8 +30,8 @@ The Vermilion Times digs. We ask public officials for their records, and we file
 
 ## What we are asking for right now
 
-- How SpaceX's $25 million a year will be divided among the schools, the sheriff, the roads and the drainage districts. We have asked the state and the Sheriff's Office.
-- What the land at the SpaceX site pays in property tax today. We have asked the Assessor.
+- How SpaceX's $25 million a year will be divided among the schools, the sheriff, the roads and the drainage districts. We have asked the state and the Sheriff's Office. **Answered the same day:** [here is who gets it](/news/first-20-million-from-spacex-already-paid-sheriff-records-show-who-got-it/).
+- What the land at the SpaceX site pays in property tax today. We have asked the Assessor. **Answered the same day:** it would owe $83,498.55 a year.
 - The city's records on the special sales tax it set up for Lowe's in 2008. We have asked the City Clerk.
 
 ## So tell us what you want answered

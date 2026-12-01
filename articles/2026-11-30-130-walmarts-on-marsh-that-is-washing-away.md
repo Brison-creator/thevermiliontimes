@@ -3,6 +3,7 @@ title: "130 Walmarts, on Marsh That Is Washing Away"
 deck: "That is what SpaceX has agreed to pay this parish every year. A note from the publisher on the math and the land it comes from."
 section: opinion
 date: 2026-11-30
+updated: 2026-12-01
 time: 18:20
 image: /img/photos/130-walmarts-marsh-illustration.jpg
 image_alt: A painted illustration of a coastal marsh at sunset with white egrets in the grass and, behind a strip of water, a large block of identical blue-fronted big-box stores in neat rows with open marsh around them
@@ -48,6 +49,8 @@ And every year there is less of it. That part is not my opinion. The state's coa
 So: 130 Walmarts, from ground that has been slipping into the Gulf.
 
 Schools get 44 cents of every property tax dollar the Walmart pays. I do not know how the SpaceX money will be split. The state has not said, and it should. But if the schools, the sheriff, the roads and the drainage districts see anything like their usual shares, it changes what this parish can afford.
+
+*Editor's note, Dec. 1: The split is now public. Records posted by the Sheriff's Office show the Police Jury gets 43.96%, the School Board 39.06% and the Sheriff 9.72%. [Read the story.](/news/first-20-million-from-spacex-already-paid-sheriff-records-show-who-got-it/)*
 
 ## What I am not saying
 

@@ -3,6 +3,7 @@ title: "The Parish Budget Jumped 35% This Year, to $43.6 Million. Here's How Spa
 deck: The Police Jury planned to spend $11.4 million more in 2026 than in 2025, its own records show. All the property tax it collects in a year comes to less than $6 million.
 section: government
 date: 2026-11-26
+updated: 2026-12-01
 time: 13:30
 image: /img/photos/budget-title-graphic.jpg
 image_alt: A title graphic reading Vermilion Parish Budget: Revenue, Expenses, Priorities, over an evening street scene with a white columned building, and a calculator, pen and charts in the foreground
@@ -60,5 +61,5 @@ Two cautions. That money is shared among all of the parish's taxing bodies, incl
 ## What we don't know yet
 
 - **The 2027 budget.** Jurors were scheduled to adopt it Nov. 18. The parish has not posted the minutes or the total.
-- **The split.** How much of SpaceX's payments goes to each taxing body.
+- **The split.** How much of SpaceX's payments goes to each taxing body. **Update, Dec. 1:** Now we know. The Police Jury gets 43.96%, the School Board 39.06% and the Sheriff 9.72%, records posted by the Sheriff's Office show. [Here is the full split.](/news/first-20-million-from-spacex-already-paid-sheriff-records-show-who-got-it/)
 - **The reason for this year's jump.** The detailed budget is a public record. We will report what it shows when we have it.
