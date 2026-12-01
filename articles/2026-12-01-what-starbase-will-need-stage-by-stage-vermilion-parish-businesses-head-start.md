@@ -3,6 +3,7 @@ title: "11 Million Cubic Yards of Dirt, a 15-Mile Road, 3,000 Jobs: What the Rec
 deck: "We went back through SpaceX's permit application, its job postings and the state's own pages and listed what the project will need at each stage. If you own a truck, a shop or a trade in Vermilion Parish, this is your head start."
 section: business
 date: 2026-12-01
+updated: 2026-12-01
 time: 08:11
 image: /img/photos/workers-hard-hats-17th-street-canal-usace-2024.jpg
 image_alt: Seen from above, two workers in white hard hats and reflective safety vests stand on a steel work platform, one pointing at a handheld meter the other is holding
@@ -23,6 +24,7 @@ sources:
 - South Louisiana Community College, Welding program | https://www.solacc.edu/academics/programs-offered/welding/index
 - Vermilion Parish Sales Tax Department, New Business Checklist, as posted by the City of Abbeville | https://cityofabbeville.net/wp-content/uploads/2023/09/2022-VERMILION-PARISH-SALES-TAX-PACKET.pdf
 - University of Louisiana at Lafayette, Louisiana Small Business Development Center | https://louisiana.edu/directory/louisiana-small-business-development-center
+- National Waterways Foundation, cargo capacity comparison (one barge, 1,750 tons, equals about 70 trucks) | https://www.nationalwaterwaysfoundation.org/
 - Federal Motor Carrier Safety Administration, commercial driver's license classes and entry-level driver training | https://www.fmcsa.dot.gov/registration/commercial-drivers-license
 - Transportation Security Administration, Transportation Worker Identification Credential (TWIC) | https://www.tsa.gov/twic
 ---
@@ -59,6 +61,8 @@ What that takes, in the application's own figures:
 - **125,000 cubic yards of concrete**
 
 For scale: a tandem dump truck holds about 14 cubic yards. By our math, the sand and stone alone would be more than 200,000 truckloads if every yard came by road. The application does not say how much will come by truck and how much by barge.
+
+Expect a lot of it by water. A reader made the point, and he is right: barge is the cheap way to move sand and rock. One river barge carries about as much as 70 trucks, according to the National Waterways Foundation, and the docks are part of this same permit. That shifts work toward tugboats, barges and deckhands, and toward the short haul from the dock to the job.
 
 Work like that takes:
 
