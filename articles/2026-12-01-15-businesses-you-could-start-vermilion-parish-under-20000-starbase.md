@@ -4,11 +4,11 @@ deck: "If Starbase gets built, thousands of workers will need lunch, clean cloth
 section: business
 date: 2026-12-01
 time: 08:00
-image: /img/photos/worker-grinding-17th-street-canal-usace-2024.jpg
-image_alt: A construction worker in a yellow hard hat, face shield and safety vest uses a metal grinder that throws a shower of sparks inside a large steel pipe
-image_caption: "File photo: A worker grinds steel during repairs at the 17th Street Canal pump station in New Orleans in March 2024."
-image_credit: "Photo: U.S. Army Corps of Engineers, New Orleans District (public domain)"
-image_source: https://commons.wikimedia.org/wiki/File:USACE_continues_repairs_at_17th_Street_Canal_PCCP,_6_March_2024_-_1.jpg
+image: /img/photos/tamale-stand-crescent-city-farmers-market-2019-infrogmation.jpg
+image_alt: Two women work under a red tent at a homemade tamale stand at a farmers market, with slow cookers on the table and a chalkboard listing peanut butter buckeyes, heavenly hash and vanilla fudge
+image_caption: "File photo: Vendors at a homemade tamale and candy stand at the Crescent City Farmers Market in Old Jefferson, La., in 2019."
+image_credit: "Photo: Infrogmation of New Orleans, CC BY-SA 4.0"
+image_source: https://commons.wikimedia.org/wiki/File:Tamale_vendor,_Crescent_City_Farmers_Market_Old_Jefferson_Louisiana,_13Feb_2019_02.jpg
 sources:
 - Vermilion Parish Sales Tax Department, New Business Checklist and registration form, as posted by the City of Abbeville | https://cityofabbeville.net/wp-content/uploads/2023/09/2022-VERMILION-PARISH-SALES-TAX-PACKET.pdf
 - Louisiana Revised Statutes 40:4.9, low-risk foods prepared in the home for sale | https://legis.la.gov/legis/Law.aspx?d=98431
