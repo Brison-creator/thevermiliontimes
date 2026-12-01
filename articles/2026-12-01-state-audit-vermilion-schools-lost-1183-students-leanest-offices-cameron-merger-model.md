@@ -3,7 +3,7 @@ title: "State Audit: Vermilion Parish Schools Lost 1,183 Students in Four Years 
 deck: "The Legislative Auditor's new report on how to pay for teacher raises also tests folding Cameron Parish's school office into Vermilion's. Nobody has proposed that, and the auditor's own math says it would not cover the raises."
 section: louisiana
 date: 2026-12-01
-time: 07:20
+time: 06:40
 image: /img/photos/lla-exhibit-9-vermilion-enrollment.jpg
 image_alt: A table from a Louisiana Legislative Auditor report listing the school districts that lost the fewest and the most students from 2021-22 through 2025-26, with Vermilion Parish shown going from 8,899 students to 7,716, a loss of 1,183, or 13.3 percent
 image_caption: "Exhibit 9 of the Legislative Auditor's report. The table continues on the next page. The full pages are below."
