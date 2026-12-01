@@ -15,7 +15,9 @@ sources:
 - Louisiana Legislative Auditor, the same report on the auditor's website | https://app.lla.state.la.us/publicreports.nsf/0/8dabcd7262785e5486258eba0060c518/$file/0000c309a.pdf
 - Vermilion Parish Assessor's Office records on where the Abbeville Walmart's property tax goes, as reported in The Vermilion Times, Nov. 30, 2026 | https://thevermiliontimes.com/news/abbeville-walmart-property-tax-191000-assessor-records-spacex-25-million/
 ---
-Vermilion Parish's public schools have 1,183 fewer students than they did four years ago.
+**Update, Dec. 1, 5 p.m.:** Readers told us where the students went, and state records back them up. The auditor's count leaves out Vermilion Charter Academy, which opened in 2024 and had 2,484 students this fall. [Read the follow-up, with the state's new letter grades.](/news/where-did-vermilion-students-go-charter-academy-2484-state-grades-district-a-charter-b/)
+
+Vermilion Parish's school district has 1,183 fewer students than it did four years ago.
 
 That is a drop of 13.3%, one of the ten steepest in Louisiana. It comes from a report the Louisiana Legislative Auditor sent to the Legislature last week. We read all 68 pages. The ones that mention Vermilion are printed below.
 
@@ -33,7 +35,7 @@ The auditor used the state Department of Education's Feb. 1 head counts.
 
 Most of the loss came in a single year. Between the 2024 and 2025 counts, the district was down 784 students.
 
-**The report does not say why.** It gives no reason for any one district.
+**The report does not say why.** It gives no reason for any one district. But it does not count charter schools that answer to the state, and [one of those opened here in August 2024](/news/where-did-vermilion-students-go-charter-academy-2484-state-grades-district-a-charter-b/).
 
 Vermilion is not alone. The state's traditional school districts lost more than 35,000 students in the same four years, a drop of 5.6%. Only four districts in Louisiana did not lose students. But Vermilion's drop is steeper than its neighbors':
 
@@ -126,7 +128,7 @@ Lawmakers set up a task force this year to study the school funding formula and 
 
 ## What we do not know
 
-- **Why Vermilion lost so many students,** and why most of the loss came in one year.
+- **How many of the students who left went to the charter,** and how many left public school altogether. [What the records show so far.](/news/where-did-vermilion-students-go-charter-academy-2484-state-grades-district-a-charter-b/)
 - **What the school system thinks of the Cameron pairing.** We have not been able to put these numbers to the Vermilion Parish School Board or the superintendent's office yet. We will, and we will report what they say.
 
 If you work in the schools, or you moved your children out of them, we would like to hear from you: news@thevermiliontimes.com.
