@@ -4,14 +4,14 @@ deck: "The Abbeville Walmart is taxed about $191,000 a year, records from the As
 section: government
 date: 2026-11-30
 time: 17:55
-updated: 2026-11-30
+updated: 2026-12-01
 image: /img/photos/walmart-assessor-tax-estimate-record.jpg
 image_alt: A page from the Vermilion Parish Assessor's records headed 2027 Estimated Real Property Taxes for Wal-Mart Real Estate Business Trust at 3005 Vet Memorial Drive, showing a total assessed value of 1,105,180 and a total tax of $96,935.33
 image_caption: "Part of the Assessor's estimate for the Walmart Supercenter's land and building. All six pages are below."
 image_credit: "Record: Vermilion Parish Assessor's Office"
 image_source: https://thevermiliontimes.com/docs/2026-11-30-vermilion-assessor-walmart-records.pdf
 sources:
-- Vermilion Parish Assessor Gabe Marceaux, email to The Vermilion Times, Nov. 30, 2026, answering our Nov. 26 media request
+- Vermilion Parish Assessor Gabe Marceaux, emails to The Vermilion Times, Nov. 30, 2026, answering our Nov. 26 media request and a follow-up
 - Vermilion Parish Assessor's Office, 2027 real property information, estimated real property taxes, personal property report and estimated personal property taxes for the Walmart Supercenter, 3005 Veterans Memorial Drive, Abbeville, printed Nov. 30, 2026 (six pages) | https://thevermiliontimes.com/docs/2026-11-30-vermilion-assessor-walmart-records.pdf
 - Coastal Protection and Restoration Authority, 2017 Coastal Master Plan, Vermilion Parish fact sheet | https://coastal.la.gov/wp-content/uploads/2017/04/Vermilion.pdf
 - Coastal Protection and Restoration Authority, 2023 Coastal Master Plan, Attachment F3, parish fact sheets, Vermilion Parish | https://coastal.la.gov/wp-content/uploads/2023/07/F3_ParishFactSheets_Apr2023_v5.pdf
@@ -42,7 +42,7 @@ He also wrote that Walmart has no other assessed locations in the parish.
 SpaceX's deal with the state calls for $20 million up front and at least $25 million a year for 25 years to local taxing bodies, according to Louisiana Economic Development.
 
 - $25 million a year is about **130 times** the Walmart's yearly property tax.
-- Marceaux gave us the parish-wide totals too. All property in Vermilion Parish has a taxable assessed value of $403,589,846, and all taxing bodies together levy **$37,666,503.33** in property tax for the year.
+- Marceaux gave us the parish-wide totals too. All property in Vermilion Parish has a taxable assessed value of $403,589,846, and all taxing bodies together levy **$37,666,503.33** in property tax for the year. Those totals are for 2026, he told us Monday evening.
 - So the Walmart is about half of one percent of all the property tax in the parish.
 - And SpaceX's $25 million would equal about **66%** of everything every taxing body in the parish levies in property tax now.
 
@@ -124,4 +124,4 @@ Our earlier story on [the parish budget and the SpaceX payments](/news/parish-bu
 
 ## Thank you
 
-Assessor Marceaux answered every question we asked, in two business days over a holiday week, and sent the records without being pushed. We have asked him two follow-ups: which tax year the parish-wide totals cover, and what the SpaceX site is assessed at today. We will add his answers here.
+Assessor Marceaux answered every question we asked, in two business days over a holiday week, and sent the records without being pushed. We asked him two follow-ups. He answered the first the same evening: the parish-wide totals are for 2026, and he offered to send the store's 2026 printouts as well. We said yes and will add them here. The second, what the SpaceX site is assessed at today, is still out. We will publish that answer when it comes.

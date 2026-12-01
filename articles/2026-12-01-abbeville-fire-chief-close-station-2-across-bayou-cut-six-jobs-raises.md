@@ -3,7 +3,7 @@ title: "Abbeville's Fire Chief Wants to Close the Station Across the Bayou and C
 deck: "Chief Doris Langlinais Jr. told the City Council that Abbeville has the lowest starting firefighter pay in Acadiana and more stations than a city its size can staff, the council's own minutes show. No vote has been taken."
 section: safety
 date: 2026-12-01
-time: 06:25
+time: 05:58
 image: /img/photos/abbeville-minutes-fire-station-recommendation.jpg
 image_alt: A paragraph from the Abbeville City Council's committee minutes of Nov. 17, 2026, in which Fire Chief Doris Langlinais Jr. recommends closing station number 2 across the bayou and consolidating it with the Main Fire Station
 image_caption: "From the minutes of the Abbeville City Council's Nov. 17 committee meeting. Both pages are below."
@@ -13,12 +13,16 @@ sources:
 - City of Abbeville, minutes of the City Council committee meeting of Nov. 17, 2026 (draft, up for approval Dec. 1), pages 5 and 6 of the Dec. 1, 2026 council agenda packet | https://thevermiliontimes.com/docs/2026-11-17-abbeville-committee-minutes-fire-stations.pdf
 - City of Abbeville, agenda packet for the regular City Council meeting of Dec. 1, 2026, including minutes of the Nov. 3 and Nov. 17 meetings | https://abbevillela.portal.civicclerk.com/
 - City of Abbeville, agendas for the committee meeting and regular City Council meeting of Dec. 1, 2026 | https://abbevillela.portal.civicclerk.com/
+- Cristian LeJeune, media and communications coordinator, City of Abbeville, email to The Vermilion Times, Nov. 30, 2026, answering our Nov. 25 media request
+- City of Abbeville, recording of the Nov. 17, 2026 Public Safety Committee meeting | https://www.youtube.com/live/xbHPf0CocM4
 ---
 Abbeville's fire chief has asked the City Council to close one of the city's four fire stations.
 
 Chief Doris Langlinais Jr. made the case at a council committee meeting on Nov. 17. The details are in the minutes of that meeting, which the city posted Monday in the packet for tonight's council meeting. The council has not voted on it.
 
-The Vermilion Times asked the city about that meeting last week. The answers were in the city's own record. Both pages are printed below.
+The Vermilion Times asked the city about that meeting on Nov. 25. Cristian LeJeune, the city's media and communications coordinator, answered Monday afternoon. "Yes, the potential closure of a fire station was discussed," he wrote. He said it would have to go before the full City Council for a vote "before any action is taken," and that it does not appear to be on tonight's agenda.
+
+For the details, LeJeune pointed us to the city's [recording of the meeting](https://www.youtube.com/live/xbHPf0CocM4). The minutes of that meeting came out the same day. Both pages are printed below.
 
 ## What the chief proposed
 
@@ -61,7 +65,7 @@ He also pointed to history. Station 2 was closed for two years after the 2016 fl
 
 ## What happens next
 
-Nothing in the minutes shows a vote, and closing a station is not on tonight's agenda as an item for action.
+Nothing in the minutes shows a vote, and closing a station is not on tonight's agenda as an item for action. The city says a closure cannot happen without a vote of the full council.
 
 But the money is. At a committee meeting at **5 p.m. today**, the council is set to hear the amended 2026 budget and the proposed 2027 budget. The regular meeting follows at **5:30 p.m.** at City Hall, 101 N. State St. The fire chief is on the agenda for a report.
 
@@ -69,7 +73,7 @@ The minutes are a draft until the council approves them, which is also on tonigh
 
 ## What we still want
 
-The minutes say the chief gave each council member a four-page packet: his reasons, Station 2's response numbers, a map of the stations and a comparison of starting pay around Acadiana. We have asked the city for it and will publish it when we get it.
+The minutes say the chief gave each council member a four-page packet: his reasons, Station 2's response numbers, a map of the stations and a comparison of starting pay around Acadiana. When we asked the city last week for any report or memo from the chief, it pointed us to the meeting video. Now that the minutes describe the packet, we have asked for it by name and will publish it when we get it. The city has also offered a photo of the station.
 
 If you live on the west side and have something to say about this, we want to hear it: news@thevermiliontimes.com.
 

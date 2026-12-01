@@ -3,7 +3,7 @@ title: "Gueydan Board Accepted the Alderman-Elect's Resignation in Four Minutes.
 deck: "The town's minutes show the board picked the fall election dates over the spring ones, and give a date that does not match its own notice. Tonight the board takes final votes on two budgets."
 section: government
 date: 2026-12-01
-time: 06:40
+time: 05:50
 image: /img/photos/gueydan-city-hall.jpg
 image_alt: Gueydan City Hall, a cream-colored building with a red tile roof and 1936 on its front, with flags flying on the front lawn under live oaks
 image_caption: "Gueydan City Hall on Main Street."
@@ -62,7 +62,7 @@ The board meets again tonight, Tuesday, Dec. 1, at City Hall, 600 Main St.
 On the agenda:
 
 - **Adopt both budgets.** These are the final votes.
-- **Ratify four more transfers into the General Fund** made in November. Three came from the Utility Fund, for payroll and bills, and one of $8,413.28 came from sales tax for health insurance. Two of the Utility Fund transfers are listed at $40,000 and $6,500. The third is printed on the agenda as "$ 29,00.00," which could be read two ways.
+- **Ratify four more transfers into the General Fund** made in November. Three came from the Utility Fund, for payroll and bills, and one of $8,413.28 came from sales tax for health insurance. Two of the Utility Fund transfers are listed at $40,000 and $6,500. The third is printed on the agenda as "$ 29,00.00," which could be read two ways. We have asked the clerk for the correct amount.
 - **Ask the state for money** under two grant programs, the Local Government Assistance Program and the Community Water Enrichment Fund.
 - **Adopt a service agreement with the Police Jury** for 2027.
 - **Renew liquor licenses** for 2027 and set next year's meeting dates and holidays.
