@@ -23,6 +23,8 @@ sources:
 - South Louisiana Community College, Welding program | https://www.solacc.edu/academics/programs-offered/welding/index
 - Vermilion Parish Sales Tax Department, New Business Checklist, as posted by the City of Abbeville | https://cityofabbeville.net/wp-content/uploads/2023/09/2022-VERMILION-PARISH-SALES-TAX-PACKET.pdf
 - University of Louisiana at Lafayette, Louisiana Small Business Development Center | https://louisiana.edu/directory/louisiana-small-business-development-center
+- Federal Motor Carrier Safety Administration, commercial driver's license classes and entry-level driver training | https://www.fmcsa.dot.gov/registration/commercial-drivers-license
+- Transportation Security Administration, Transportation Worker Identification Credential (TWIC) | https://www.tsa.gov/twic
 ---
 People keep asking what Starbase will mean for somebody who does not work for SpaceX.
 
@@ -111,13 +113,14 @@ The state estimates another 8,100 jobs at local contractors and vendors on top o
 - **Child care, clinics and pharmacies.**
 - **Insurance, bookkeeping and legal help** for all the new small companies.
 
-## Five things you can do this month
+## Six things you can do this month
 
 1. **Get in the supplier lists.** SpaceX takes sign-ups at spacex.com/supplier. The state's directory, Source Louisiana, is at louisiana.supplierone.co. Both are free. [Our earlier story walks through them.](/news/spacex-taking-resumes-starbase-louisiana-email-supplier-signup/)
 2. **Check your license.** The state contractors board requires a license for commercial jobs of $50,000 or more, and for electrical, mechanical and plumbing jobs of $10,000 or more. Getting one takes time. Start now.
 3. **Get the training.** South Louisiana Community College's Abbeville Campus, 1115 Clover St., is one of the campuses the college lists for its welding diploma. Call 337-893-4984.
-4. **Apply for the state's contractor program.** The state runs a six-month course that gets small companies ready to bid on big-project work. It says applications for the 2027 class open in January.
-5. **Get your paperwork straight.** Big companies do not buy from businesses that are not registered and insured. The parish Sales Tax Department, 223 S. Jefferson St. in Abbeville, has a checklist for new businesses. Call 337-898-5732. The Small Business Development Center at UL Lafayette will help you for free; start at lsbdc.org.
+4. **Get the cards the work will ask for.** A dump truck or rig rated over 26,000 pounds takes a commercial driver's license, and federal rules require training at a registered school before you can test. Workers who need to move on their own inside secure docks and port facilities need a federal TWIC card, which takes a background check. Neither one is quick.
+5. **Apply for the state's contractor program.** The state runs a six-month course that gets small companies ready to bid on big-project work. It says applications for the 2027 class open in January.
+6. **Get your paperwork straight.** Register the business, carry insurance and be ready to prove both. The big contractors will ask. The parish Sales Tax Department, 223 S. Jefferson St. in Abbeville, has a checklist for new businesses. Call 337-898-5732. The Small Business Development Center at UL Lafayette will help you for free; start at lsbdc.org.
 
 ## What we do not know
 
