@@ -2,6 +2,12 @@
 """Make a Facebook card (1080x1350 PNG) for a story: photo on top, headline under it
 (Brison, Nov. 21, 2026), nameplate in the bottom bar.
 
+House look (Brison, Dec. 1, 2026): the bottom bar carries the paper's wordmark logo
+(img/brand/horizontal-white.png), and a faint mosquito-and-cane watermark
+(img/brand/mosquito-cane-transparent.png) sits in the white text panel. The watermark
+never goes on the photo itself: most card photos belong to someone else, and records
+must stay clean. Pass --no-mark to leave the watermark off.
+
     python3 tools/fb_card.py --slug <story-slug> --kicker "Starbase Louisiana" \
         --headline "..." --deck "..." --photo img/photos/x.jpg --credit "Photo: ..." 
 
@@ -17,6 +23,7 @@ ap.add_argument('--credit', default='')
 ap.add_argument('--date', default='')
 ap.add_argument('--pos', default='center 40%', help='CSS background-position for the photo crop, e.g. "center 20%"')
 ap.add_argument('--fit', default='cover', choices=['cover', 'whole'], help="'whole' shows the entire image uncropped across the top (for title graphics); 'cover' crops to fill")
+ap.add_argument('--no-mark', action='store_true', help='leave the faint mosquito-and-cane watermark off the text panel')
 a = ap.parse_args()
 if '/img/cuts/' in a.photo or a.photo.startswith('img/cuts'):
     raise SystemExit('No engravings on Facebook cards (Brison, Nov. 14). Find a real licensed photo first.')
@@ -25,6 +32,8 @@ if 'aerial' in a.photo.lower():
 e = lambda s: html.escape(s, quote=True)
 date = a.date or datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-6))).strftime('%A, %B %-d, %Y')
 photo = 'file://' + os.path.abspath(os.path.join(ROOT, a.photo.lstrip('/')))
+brand = lambda n: 'file://' + os.path.join(ROOT, 'img', 'brand', n)
+mark_html = '' if a.no_mark else f'<img class="mark" src="{brand("mosquito-cane-transparent.png")}">'
 photo_html = f'<img class="whole" src="{photo}">' if a.fit == 'whole' else '<div class="photo"></div>'
 hlen = len(a.headline)
 hsize = 78 if hlen < 45 else 68 if hlen < 70 else 60 if hlen < 95 else 52 if hlen < 125 else 46
@@ -38,12 +47,13 @@ body{{width:1080px;height:1350px;background:#fff;font-family:Georgia,'Times New 
 .whole{{display:block;width:100%;height:auto}}
 {extra_css}
 .cred{{font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;font-size:16px;color:#666;padding:8px 56px 0;text-align:right;min-height:26px}}
-.text{{padding:14px 56px 34px}}
+.text{{padding:14px 56px 34px;position:relative;z-index:1}}
+.mark{{position:absolute;right:26px;bottom:6px;width:300px;opacity:.11;z-index:0}}
 .kick{{font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;font-size:24px;font-weight:bold;letter-spacing:5px;text-transform:uppercase;color:#b5121b;margin:0 0 14px}}
 .hed{{font-size:{hsize}px;line-height:1.05;font-weight:bold;letter-spacing:-1px}}
 .deck{{font-size:30px;line-height:1.35;color:#333;margin-top:18px;font-style:italic}}
 .foot{{position:absolute;left:0;right:0;bottom:0;height:96px;background:#111;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 56px}}
-.foot b{{font-family:Georgia,'Times New Roman',serif;font-size:44px;letter-spacing:-0.5px}}.foot b span{{color:#ff5b62}}
+.foot img{{height:58px;display:block}}
 .foot i{{font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;font-style:normal;font-size:22px;color:#ddd;letter-spacing:1px}}
 </style></head><body><div class="wrap">
 {photo_html}
@@ -53,7 +63,8 @@ body{{width:1080px;height:1350px;background:#fff;font-family:Georgia,'Times New 
 <div class="hed">{e(a.headline)}</div>
 <div class="deck">{e(a.deck)}</div>
 </div>
-</div><div class="foot"><b>The <span>Vermilion</span> Times</b><i>thevermiliontimes.com</i></div></body></html>"""
+{mark_html}
+</div><div class="foot"><img src="{brand('horizontal-white.png')}" alt="The Vermilion Times"><i>thevermiliontimes.com</i></div></body></html>"""
 os.makedirs(os.path.join(ROOT, 'img', 'social'), exist_ok=True)
 out = os.path.join(ROOT, 'img', 'social', a.slug + '.png')
 with tempfile.NamedTemporaryFile('w', suffix='.html', delete=False) as f:

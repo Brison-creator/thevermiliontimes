@@ -236,6 +236,12 @@ slow day; zero if nothing can be verified).
 - Pick what matters most to Vermilion Parish readers: Louisiana officials and agencies (Governor, Legislature, LDH, DOTD, LED, courts), the Louisiana delegation in Congress (Cassidy, Kennedy, Higgins), disasters and big public-safety events in the state, federal actions that hit the Gulf Coast (energy, fisheries, FEMA, flood insurance, Social Security, health), and major national news.
 - Same standards as local news: work from the primary record (official statements, agency briefings, transcripts, filings, Federal Register) and attribute every fact; use other outlets only as tips and never rewrite their stories. Real licensed photos only (official government portraits and agency photos are public domain; Wikimedia Commons CC0/CC BY/CC BY-SA). Run tools/originality.py and also check overlap against any outlet article you used as a tip.
 
+## Card look (publisher, Dec. 1, 2026)
+- Every Facebook card carries the paper's wordmark logo in the bottom bar and a faint mosquito-and-cane watermark in the white text panel. `tools/fb_card.py` does both by default; `--no-mark` leaves the watermark off.
+- The watermark never goes on the photo itself. Most card photos belong to someone else, and public records must stay clean. It may go on the publisher's own photos when he asks.
+- Brand files: `img/brand/mosquito-cane-transparent.png` (bug and cane only), `img/brand/seal-transparent.png` (round seal), `img/brand/horizontal-white.png` (the name in white for dark backgrounds). The seal copies came from the Facebook profile picture and are small; replace them if the publisher sends the original art.
+- Totals on cards: when a story's headline number is a total, the card must show the total, not one line of it (the Walmart card showed $96,935 and readers asked where $191,000 came from).
+
 ## Photo quality and card layout (publisher's rule, Nov. 21, 2026)
 Brison, Nov. 21, 2026: "From here on out each image needs to be good no [aerial] photos ... the image at the top and the headline under the image."
 - **No aerial photos.** Not as a story's lead image and not on a Facebook card: no drone shots, no shots from planes, no satellite or map imagery as the picture. (Maps and diagrams may still appear inside a story as graphics when they explain something; they are not the lead image.) `tools/fb_card.py` refuses a photo whose filename contains "aerial".
