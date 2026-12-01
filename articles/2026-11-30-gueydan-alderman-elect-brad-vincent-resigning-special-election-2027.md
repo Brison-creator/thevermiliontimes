@@ -4,6 +4,7 @@ deck: "The mayor called a special meeting last week to accept Bradley Vincent's 
 section: government
 date: 2026-11-30
 time: 16:15
+updated: 2026-12-01
 image: /img/photos/gueydan-city-hall.jpg
 image_alt: Gueydan City Hall, a cream-colored building with a red tile roof and 1936 on its front, with flags flying on the front lawn under live oaks
 image_caption: "Gueydan City Hall on Main Street."
@@ -14,6 +15,8 @@ sources:
 - Louisiana Revised Statutes 33:383, municipal elections, terms of office and vacancies | https://legis.la.gov/Legis/Law.aspx?d=90382
 - Town of Gueydan, agendas and minutes page, checked Nov. 30, 2026 | https://gueydan.org/resource-center/agendas/
 ---
+**Update, Dec. 1:** The town has posted the minutes. The board accepted the resignation and set the special election for fall 2027. [Read the update.](/news/gueydan-board-accepts-vincent-resignation-special-election-october-2027/)
+
 Gueydan will have five new aldermen on Jan. 1. Town records show one of them is stepping down before he ever takes the seat.
 
 Mayor Jude Reese called a special meeting of the Board of Aldermen for last Tuesday, Nov. 24, at 6 p.m. at City Hall. The notice, which the town has now posted on its website, lists two items:
