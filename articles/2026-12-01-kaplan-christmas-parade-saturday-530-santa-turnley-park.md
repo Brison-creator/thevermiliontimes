@@ -4,11 +4,11 @@ deck: "The parade is called Rocking Around the Christmas Tree. The forecast is w
 section: local
 date: 2026-12-01
 time: 07:18
-image: /img/photos/santa-fire-truck-denham-springs-parade-2012-metcalf.jpg
-image_alt: A man dressed as Santa Claus, in a red suit with a long white beard, waves from the bucket of a white fire truck under a dark blue evening sky
-image_caption: "File photo: Santa waves from a fire truck at the Christmas parade in Denham Springs in 2012. Kaplan's parade is Saturday."
+image: /img/photos/christmas-parade-truck-garland-denham-springs-2012-metcalf.jpg
+image_alt: A restored teal and white 1950s Chevrolet pickup draped in red garland rolls down a street in a Christmas parade, with families lining both sides and brick storefronts behind
+image_caption: "File photo: a pickup dressed in garland rolls in the Christmas parade in Denham Springs in 2012. Kaplan's parade is Saturday."
 image_credit: "Photo: William J. Metcalf Jr., CC BY 2.0"
-image_source: https://commons.wikimedia.org/wiki/File:Denham_Springs_Christmas_-_Hiel_Santa.jpg
+image_source: https://commons.wikimedia.org/wiki/File:Denham_Springs_Christmas_Parade-24.jpg
 sources:
 - Parade date, time and Santa visit as sent to The Vermilion Times, Dec. 1, 2026
 - Vermilion Parish Tourist Commission, venue listing for Turnley Park, 119 N. Irving Ave., Kaplan | https://mostcajun.com/venue/turnley-park
