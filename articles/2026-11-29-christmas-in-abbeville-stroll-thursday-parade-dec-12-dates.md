@@ -4,6 +4,7 @@ deck: "Six events are on the city's calendar between now and Christmas, most of 
 section: local
 date: 2026-11-29
 time: 15:55
+updated: 2026-12-01
 image: /img/photos/faith-st-mary-magdalen.jpg
 image_alt: The red-brick St. Mary Magdalen Catholic Church in downtown Abbeville, its tall steeple against a deep blue sky, with the church sign and flower beds in front
 image_caption: "File photo: St. Mary Magdalen Catholic Church in downtown Abbeville, which holds its Christmas concert Dec. 23."
@@ -73,4 +74,6 @@ Abbeville City Hall will be closed Christmas Eve and Christmas Day and reopens M
 
 ## Kaplan, Erath, Gueydan, Delcambre, Maurice
 
-This list covers only what the City of Abbeville has posted. If your town, church, school or club has a parade, a tree lighting or a Christmas program coming up, send the date, time and place to news@thevermiliontimes.com and we will add it.
+**Kaplan:** the [Christmas parade is Saturday, Dec. 5, at 5:30 p.m.](/news/kaplan-christmas-parade-saturday-530-santa-turnley-park/), with Santa at Turnley Park right after.
+
+The rest of this list covers only what the City of Abbeville has posted. If your town, church, school or club has a parade, a tree lighting or a Christmas program coming up, send the date, time and place to news@thevermiliontimes.com and we will add it.
