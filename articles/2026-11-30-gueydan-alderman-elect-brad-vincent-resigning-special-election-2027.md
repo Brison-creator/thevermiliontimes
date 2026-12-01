@@ -15,7 +15,7 @@ sources:
 - Louisiana Revised Statutes 33:383, municipal elections, terms of office and vacancies | https://legis.la.gov/Legis/Law.aspx?d=90382
 - Town of Gueydan, agendas and minutes page, checked Nov. 30, 2026 | https://gueydan.org/resource-center/agendas/
 ---
-**Update, Dec. 1:** The town has posted the minutes. The board accepted the resignation and set the special election for fall 2027. [Read the update.](/news/gueydan-board-accepts-vincent-resignation-special-election-october-2027/)
+**Update, Dec. 1:** The town has posted the minutes. The board accepted the resignation and set the special election for Oct. 9 and Nov. 20, 2027. The town clerk says the board will appoint someone to the seat on Jan. 5, and that Mr. Vincent gave no reason. [Read the update.](/news/gueydan-board-accepts-vincent-resignation-special-election-october-2027/)
 
 Gueydan will have five new aldermen on Jan. 1. Town records show one of them is stepping down before he ever takes the seat.
 
