@@ -236,13 +236,6 @@ slow day; zero if nothing can be verified).
 - Pick what matters most to Vermilion Parish readers: Louisiana officials and agencies (Governor, Legislature, LDH, DOTD, LED, courts), the Louisiana delegation in Congress (Cassidy, Kennedy, Higgins), disasters and big public-safety events in the state, federal actions that hit the Gulf Coast (energy, fisheries, FEMA, flood insurance, Social Security, health), and major national news.
 - Same standards as local news: work from the primary record (official statements, agency briefings, transcripts, filings, Federal Register) and attribute every fact; use other outlets only as tips and never rewrite their stories. Real licensed photos only (official government portraits and agency photos are public domain; Wikimedia Commons CC0/CC BY/CC BY-SA). Run tools/originality.py and also check overlap against any outlet article you used as a tip.
 
-## Standing approval for stories (publisher, Nov. 20, 2026; ends Nov. 30, 2026)
-- Brison, Nov. 20: "Run good stories don't ask everytime for the next 10 days you have auto approval." Through **Nov. 30, 2026**, publish verified stories and post them to The Vermilion Times Facebook Page without stopping to ask him first, and do not end a run with questions that hold a story up. Report what ran afterward.
-- This does not loosen any rule in this file: verified facts only, real licensed photos, the originality check, the police rules, and the disclosure and on-record-only rules for anything touching RV parks, Rocket Farm or the publisher all still apply.
-- Not covered, still needs his yes each time: any ad spend or boost; posts to the NOHM, Rocket Farm or Jet Heat and Air pages; anything he has already declined.
-- If the app shows an approval prompt for a post and it goes unanswered or is declined, do not retry it in a loop; record the story as not posted and tell him.
-- After Nov. 30, go back to the normal rules and remove this section.
-
 ## Photo quality and card layout (publisher's rule, Nov. 21, 2026)
 Brison, Nov. 21, 2026: "From here on out each image needs to be good no [aerial] photos ... the image at the top and the headline under the image."
 - **No aerial photos.** Not as a story's lead image and not on a Facebook card: no drone shots, no shots from planes, no satellite or map imagery as the picture. (Maps and diagrams may still appear inside a story as graphics when they explain something; they are not the lead image.) `tools/fb_card.py` refuses a photo whose filename contains "aerial".
