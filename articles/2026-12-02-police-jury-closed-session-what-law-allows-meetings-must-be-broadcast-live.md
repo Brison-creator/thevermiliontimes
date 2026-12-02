@@ -18,6 +18,8 @@ sources:
 - U.S. Census Bureau, American Community Survey 2024 five-year estimate, total population, Vermilion Parish, via Census Reporter | https://censusreporter.org/profiles/05000US22113-vermilion-parish-la/
 - The Vermilion Times, "Residents Sue to Void Parish's SpaceX Tax Deal Over Open Meetings Law," Oct. 30, 2026 | https://thevermiliontimes.com/news/residents-sue-to-void-spacex-tax-deal/
 ---
+**Update, 8:45 a.m.:** We emailed the four juror addresses listed on the Police Jury's website to ask where tonight's meetings can be watched. All four came back as undeliverable. Details are below.
+
 After we reported that a Police Jury committee may go into closed session tonight over the SpaceX tax deal lawsuit, a reader asked on our Facebook page why jurors get to meet behind closed doors at all.
 
 It is a fair question. We read the law. Here is what it says.
@@ -70,7 +72,19 @@ The jury's website posts its agendas and minutes. We did not find a link there t
 
 The lawsuit itself raises this. It says the jury's July 15 and Aug. 19 meetings were not streamed, according to WWNO's reporting on the filing. The jury has asked the court to dismiss the suit.
 
-We have sent the question to the jury's office and to the juror email addresses published on its website: where can tonight's meetings be watched, and where are recordings kept? We will report the answer. If you find the broadcast tonight, or cannot, tell us: news@thevermiliontimes.com.
+## We tried to ask. Every email came back
+
+We wanted to put one question to the jury: where can the public watch tonight's meetings?
+
+- **The jurors.** The jury's website lists email addresses for four jurors. We wrote to all four at 8:31 a.m. Wednesday. All four messages came back within seconds marked "Address not found."
+- **The general inbox.** The website gives one address for all other email to jurors and departments. A message we sent there on Nov. 17 was blocked.
+- **The other ten jurors.** The website lists no email for them, only home addresses and phone numbers.
+
+[[img: /img/docs/vppj-juror-email-bounce-2026-12-02.jpg | An automated reply reading Address not found. Your message wasn't delivered to a vppj.org juror address because the address couldn't be found, or is unable to receive mail. The response from the remote server was 550 5.1.1, recipient address rejected, undeliverable address | One of the four automated replies we received Wednesday morning. Each said the same thing about a different juror address.]]
+
+The jury's office phone, as listed on its website, is 337-898-4300.
+
+If you are a juror or work for the parish and can tell us where people can watch, write to news@thevermiliontimes.com and we will print it. If you find the broadcast tonight, or cannot, tell us too.
 
 ## If you want to be in the room
 
