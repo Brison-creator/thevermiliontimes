@@ -4,11 +4,12 @@ deck: "Warren Buffett died Tuesday at 96 after giving away more than $60 billion
 section: opinion
 date: 2026-12-01
 time: 21:42
-image: /img/photos/warren-buffett-1965-paskach-world-herald-durham.jpg
-image_alt: A black-and-white photograph of a man in glasses, a suit and a dark tie sitting at a desk and holding open a copy of The Wall Street Journal
-image_caption: "Warren Buffett in 1965. He died Tuesday at 96."
-image_source: https://durhammuseum.org/photo-archive/
-image_credit: "Photo: Robert Paskach / Omaha World-Herald Collection, The Durham Museum"
+updated: 2026-12-02
+image: /img/photos/warren-buffett-2005-ku-visit-hirschey.jpg
+image_alt: Warren Buffett, a white-haired man in glasses, a navy suit and a patterned tie, smiles as he looks to his left
+image_caption: "Warren Buffett in 2005. He died Tuesday at 96."
+image_credit: "Photo: Mark Hirschey, via Wikimedia Commons (CC BY-SA 2.0)"
+image_source: https://commons.wikimedia.org/wiki/File:Warren_Buffett_KU_Visit.jpg
 sources:
 - Berkshire Hathaway Inc., "Berkshire Hathaway Announces the Passing of Warren E. Buffett, its Chairman Emeritus," Dec. 1, 2026 | https://www.berkshirehathaway.com/news/dec0126.pdf
 - Berkshire Hathaway Inc., news release of June 27, 2025, in which Mr. Buffett said the foundations had received shares worth about $60 billion when given | https://www.berkshirehathaway.com/news/jun2725.pdf
