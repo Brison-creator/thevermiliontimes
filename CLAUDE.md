@@ -242,6 +242,10 @@ slow day; zero if nothing can be verified).
 ## Cartoon on the fax-or-mail story (publisher, Dec. 2, 2026)
 - Brison asked for a "Stone Age joke" image on the story about Open Meetings complaints being taken only by fax or mail. It runs an original cartoon drawn in-house (`img/photos/open-meetings-complaint-stone-age-fax-illustration.jpg`), captioned "A cartoon, not a photo" and credited "Illustration: The Vermilion Times, made with AI", with the Attorney General's FAQ entry kept in the body as the record. This is a one-story exception at his direction, not a change to the no-AI-images rule for news. Never draw a real person as a cartoon.
 
+## One post per subject (publisher, Dec. 2, 2026)
+- Brison, on seeing three posts in an hour about the Police Jury's closed session, dead emails and the fax-only complaint rule: "You have 3 post on the same subject make it one badass one." When several stories land on one subject in the same day, do not post each one. Make one strong card that sums up the findings and link the stories in the caption. Post the new one first, then delete the older ones.
+- He also called the plain document cards "layed out ugly": a short record floating over a white gap is not acceptable. If a record is short, enlarge and center it or use a bold text card instead.
+
 ## Card look (publisher, Dec. 1, 2026)
 - Every Facebook card carries the paper's wordmark logo in the bottom bar and a faint mosquito-and-cane watermark in the white text panel. `tools/fb_card.py` does both by default; `--no-mark` leaves the watermark off.
 - The watermark never goes on the photo itself. Most card photos belong to someone else, and public records must stay clean. It may go on the publisher's own photos when he asks.
