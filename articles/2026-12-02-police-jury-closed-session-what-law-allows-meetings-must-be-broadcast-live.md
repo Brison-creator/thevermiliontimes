@@ -70,7 +70,7 @@ The jury's website posts its agendas and minutes. We did not find a link there t
 
 The lawsuit itself raises this. It says the jury's July 15 and Aug. 19 meetings were not streamed, according to WWNO's reporting on the filing. The jury has asked the court to dismiss the suit.
 
-We have not been able to put the question to the jury's office. A message we sent to its published email address on Nov. 17 was blocked, and we have found no other address. If you find the broadcast tonight, or cannot, tell us: news@thevermiliontimes.com.
+We have sent the question to the jury's office and to the juror email addresses published on its website: where can tonight's meetings be watched, and where are recordings kept? We will report the answer. If you find the broadcast tonight, or cannot, tell us: news@thevermiliontimes.com.
 
 ## If you want to be in the room
 
