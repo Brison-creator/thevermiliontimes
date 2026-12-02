@@ -1,67 +1,70 @@
 ---
-title: "Developer Says It Is Building Hotels in Vermilion Parish for Starbase Workers. A Local Agent Puts It at Nearly 500 Rooms"
-deck: "Pitts West Investments lists a Vermilion Parish hotel portfolio on its website. The details, one hotel in Kaplan and three in Abbeville starting in January, come from a real estate agent's post. The Times has asked the developer to confirm them."
+title: "Developer Confirms Hotels for Starbase Workers: One Site in Kaplan, One in Abbeville, Groundbreaking Hoped for Early 2027"
+deck: "Pitts West Investments says it is closing on two sites and will start with an ECHO Suites extended-stay hotel. It has not filed plans with either city yet. The rest, its founder says, depends on what the community needs."
 section: business
 date: 2026-12-02
 time: 08:13
-image: /img/photos/pitts-west-website-starbase-housing-vermilion-parish.jpg
-image_alt: "A screenshot of the Pitts West Investments website. Over a rendering of a launch site beside the water, white text reads: Vermilion Parish. Starbase Housing. Pitts West is building a 4-hotel portfolio of diversified asset classes to support the cities and workforce for Starbase."
-image_caption: "The developer's own website, as it appeared Wednesday morning. The picture behind the words is a rendering, not a photo."
-image_credit: "Screenshot: Pitts West Investments website"
-image_source: https://www.pittswestinvestments.com/hospitality
+updated: 2026-12-02
+image: /img/photos/echo-suites-rendering-pitts-west.jpg
+image_alt: An architect's rendering of a four-story hotel at dusk with a green-lit corner tower and the words ECHO Suites on its side, with cars parked in front and flags flying by the entrance
+image_caption: "A typical ECHO Suites hotel, in a rendering the developer sent us. It is not a design for a particular site in Vermilion Parish."
+image_credit: "Rendering: courtesy of Pitts West Investments"
 disclosure: "Disclosure: Brison McPhail, publisher of The Vermilion Times, also owns Rocket Farm, an RV park in development in Kaplan."
 sources:
+- Rob Pitts, founder, Pitts West Investments, email to The Vermilion Times, Dec. 2, 2026
 - Pitts West Investments, "Hospitality" page, checked Dec. 2, 2026 | https://www.pittswestinvestments.com/hospitality
 - Pitts West Investments, "Projects" page, checked Dec. 2, 2026 | https://www.pittswestinvestments.com/project
 - Pitts West Investments, "About" page, checked Dec. 2, 2026 | https://www.pittswestinvestments.com/about
 - Wyndham Hotels & Resorts, ECHO Suites Extended Stay by Wyndham development page (franchise fast facts as of Sept. 30, 2026) | https://development.wyndhamhotels.com/brand/echo-suites-extended-stay-by-wyndham/
 - Richie Guillory, public Facebook post, Dec. 2, 2026
 ---
-A developer with projects in Idaho, Montana and Wyoming says on its own website that it is building hotels in Vermilion Parish to house the people Starbase Louisiana will bring.
+**Update, 11:50 a.m. Wednesday:** The developer answered our questions in writing. He confirmed two sites, one in Kaplan and one in Abbeville, and a hoped-for groundbreaking in early 2027. He did not confirm four hotels or 496 rooms. This story has been rewritten with his answers.
 
-The company is Pitts West Investments. Its website lists a project called "Starbase Housing" under the words "Vermilion Parish." It describes a portfolio of hotels "to support the cities and workforce for Starbase."
+A developer who builds extended-stay hotels says he is closing on land in Kaplan and in Abbeville and hopes to break ground early next year on housing for the workers Starbase Louisiana will bring.
 
-That much is from the company. The details below are not, and the Times has not confirmed them.
+Rob Pitts, founder of Pitts West Investments, answered The Vermilion Times' questions by email Wednesday morning.
 
-## What a local agent says
+## What he confirmed
 
-Richie Guillory, who posts videos about the real estate market in Kaplan and Abbeville, wrote on Facebook on Wednesday morning that Pitts West is proposing four ECHO Suites by Wyndham extended-stay hotels:
+- **Two sites.** "We are working towards closing on two sites. One in Kaplan, one in Abbeville," Pitts wrote.
+- **The first hotel is an ECHO Suites.** That is Wyndham's extended-stay brand. "The rest of our hotels will be a response to what the community needs," he wrote.
+- **Groundbreaking.** He hopes to break ground "on either one or two hotels" in the first three months of 2027.
+- **Nothing is filed yet.** The company is finishing its review of the sites, he wrote, and will then submit site plans and construction documents. He said he has met with both cities and found them welcoming.
+- **Jobs.** Each hotel usually means 15 to 30 jobs, he wrote.
+- **Cost.** He does not have a full figure yet.
 
-- **Kaplan:** one hotel, 124 rooms
-- **Abbeville:** three hotels, 372 rooms
+## What he did not confirm
 
-That would be 496 rooms in all.
+A local real estate agent, Richie Guillory, posted Wednesday morning that the plan was four ECHO Suites, one in Kaplan and three in Abbeville, with 496 rooms and the first rooms open in early 2028.
 
-He wrote that the developer is aiming to start construction in January 2027 and have the first rooms open in early 2028. He also wrote that the plans are preliminary and could change.
+Pitts did not confirm four hotels, three in Abbeville, or a room count. His own website says four hotels on one page and five on another. What he described to us is two sites and one or two hotels to start.
 
-## What checks out, and what does not yet
+For scale: Wyndham says a typical ECHO Suites has 124 rooms on four floors.
 
-- **The developer and the parish.** Confirmed by the company's website.
-- **The number of hotels.** The company's own pages do not agree. Its hospitality page says four hotels. Its projects page says five.
-- **The brand.** Pitts West says on its site that it has partnered with Wyndham to build six ECHO Suites hotels in Utah, Washington and Oregon. Its Vermilion Parish listing does not name a brand.
-- **The room count.** It fits the brand. Wyndham says a typical ECHO Suites hotel has 124 rooms.
-- **The sites, the start date and the opening date.** The Times has not seen a permit application, a site plan or a land sale for any of these hotels.
+## Who the rooms are for
 
-We have sent the company our questions and will add its answers here.
+"The rooms are for anybody and everybody," Pitts wrote. He expects most guests to be long-stay workers.
 
-## What an ECHO Suites is
+"In this case SpaceX broadly would be the client, but it will likely mostly be their contracted workforce," he wrote. He did not say he has an agreement with SpaceX. He said contractors can contact him now to reserve rooms.
 
-According to Wyndham's page for hotel developers:
+Every room has a full kitchen, he wrote, and the hotels have laundry on site.
 
-- It is built new every time. Existing hotels cannot be converted.
-- The standard building is four stories with 124 rooms on about 1.8 acres.
-- It is made for guests who stay a week or longer. Rooms have a kitchenette and a full-size refrigerator.
-- Wyndham names construction and utility crews on long projects among the guests it expects.
-- 23 were open nationwide as of Sept. 30.
+## More than hotels
+
+Pitts wrote that the company is looking at more land for other kinds of business that growth would need: "grocery stores, equipment rental, lay down yards, food and restaurants."
+
+"We view this as a serious commitment to the area and want to be the largest provider of services," he wrote.
+
+Later, he wrote, the company wants to build something for the tourists a launch site would draw.
 
 ## Who Pitts West is
 
-The company's website lists apartment and hotel projects in Idaho, Montana and Wyoming. It says its founder is Rob Pitts and that it looks for "emerging and growing markets."
+The company's website lists apartment and hotel projects in Idaho, Montana and Wyoming, and says it has partnered with Wyndham on six ECHO Suites in Utah, Washington and Oregon. Pitts wrote that most of his partners are from Louisiana.
 
-## Why it matters here
+[[img: /img/photos/pitts-west-website-starbase-housing-vermilion-parish.jpg | A screenshot of the Pitts West Investments website listing a project called Starbase Housing under the words Vermilion Parish, described as a group of four hotels for the area's cities and workers | The company's website on Wednesday morning. The picture behind the words is a rendering, not a photo. Screenshot: Pitts West Investments website.]]
 
-Where Starbase workers will sleep is one of the first questions the parish has to answer. Kaplan and Abbeville are the nearest cities to the Pecan Island site.
+## What comes next
 
-A hotel that size needs land, utilities and city approval. If these go forward, they would come before the councils in Kaplan and Abbeville, and the Times will report it when they do.
+A hotel this size needs land, utilities and city approval. Once the company files its site plans, they would come before officials in Kaplan and Abbeville. The Times will report it when they do.
 
 *Know something about these sites? Email news@thevermiliontimes.com.*
