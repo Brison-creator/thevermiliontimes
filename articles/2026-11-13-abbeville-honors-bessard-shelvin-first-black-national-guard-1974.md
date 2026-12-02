@@ -11,7 +11,8 @@ image_credit: "Photo: City of Abbeville"
 image_source: https://cityofabbeville.net/
 sources:
 - City of Abbeville, proclamation by Mayor Anita R. Levy recognizing Marion J. Bessard Jr. and Donald Ray Shelvin, Nov. 11, 2026 (provided to The Vermilion Times by the city)
-- City of Abbeville, Media & Communications Office, email to The Vermilion Times with a statement from Councilman Terry Broussard, Nov. 13, 2026
+- City of Abbeville, Media & Communications Office, email to The Vermilion Times with a statement from Councilwoman Terry Broussard, Nov. 13, 2026
+updated: 2026-12-02
 ---
 Fifty-two years after they signed up together, two Abbeville men have been honored by their hometown for opening the door for others.
 
@@ -31,7 +32,7 @@ The mayor and council recognized both men "for their military service, their pio
 
 ## "Trailblazers"
 
-The recognition was spearheaded by **Councilman Terry Broussard**, who represents District D. The city says he gathered the history of the two men's service and brought it to light.
+The recognition was spearheaded by **Councilwoman Terry Broussard**, who represents District D. The city says she gathered the history of the two men's service and brought it to light.
 
 "These two men are trailblazers who answered the call to serve our country while helping pave the way for future generations of African Americans in military service," Broussard said in a statement provided by the city.
 
@@ -40,3 +41,5 @@ The recognition was spearheaded by **Councilman Terry Broussard**, who represent
 The proclamation closes by thanking the two veterans for their service "to our state and nation, and for the legacy they have established for our community and future generations."
 
 Do you know a Vermilion Parish veteran whose story should be told? Send it to news@thevermiliontimes.com.
+
+*Correction: An earlier version of this story called Terry Broussard a councilman. She is a councilwoman, as the city's own letters show.*
