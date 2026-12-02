@@ -9,7 +9,7 @@ image: /img/photos/echo-suites-rendering-pitts-west.jpg
 image_alt: An architect's rendering of a four-story hotel at dusk with a green-lit corner tower and the words ECHO Suites on its side, with cars parked in front and flags flying by the entrance
 image_caption: "A typical ECHO Suites hotel, in a rendering the developer sent us. It is not a design for a particular site in Vermilion Parish."
 image_credit: "Rendering: courtesy of Pitts West Investments"
-disclosure: "Disclosure: Brison McPhail, publisher of The Vermilion Times, also owns Rocket Farm, an RV park in development in Kaplan."
+disclosure: "Disclosure: Brison McPhail, publisher of The Vermilion Times, also owns Rocket Farm, an RV park in development in Kaplan. After this story was reported, he contacted Pitts West Investments, as a landowner, about a possible business relationship."
 sources:
 - Rob Pitts, founder, Pitts West Investments, email to The Vermilion Times, Dec. 2, 2026
 - Pitts West Investments, "Hospitality" page, checked Dec. 2, 2026 | https://www.pittswestinvestments.com/hospitality
