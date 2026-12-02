@@ -5,7 +5,7 @@ section: government
 date: 2026-12-02
 time: 08:40
 image: /img/photos/open-meetings-complaint-stone-age-fax-illustration.jpg
-image_alt: "A cartoon set on a Louisiana bayou with cypress trees and Spanish moss. A bearded caveman in a spotted fur tunic, holding a stone hammer, feeds a stone tablet marked Complaint into a fax machine carved from rock, with a crawfish sitting on top. A pelican flies overhead with a tablet marked Mail in its bill, and an alligator watches from the water. A stone sign reads: Louisiana Open Meetings Complaints. Fax or mail only. No email, no online form."
+image_alt: "A cartoon set on a Louisiana bayou with cypress trees and Spanish moss. A wide-eyed, open-mouthed caveman draped in moss, wearing a spotted fur tunic and an alligator-tooth necklace and holding a stone hammer, feeds a stone tablet marked Complaint into a fax machine carved from rock, with a crawfish sitting on top. A pelican flies overhead with a tablet marked Mail in its bill, and an alligator watches from the water. A stone sign reads: Louisiana Open Meetings Complaints. Fax or mail only. No email, no online form."
 image_caption: "A cartoon, not a photo. The fax number on it is real."
 image_credit: "Illustration: The Vermilion Times, made with AI"
 sources:
