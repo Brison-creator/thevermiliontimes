@@ -7,7 +7,10 @@ time: 19:30
 sources:
 - WWNO / Gulf States Newsroom, "'Behind closed doors': The secret SpaceX deal and the lawsuit challenging it," Oct. 26, 2026 | https://www.wwno.org/politics/2026-10-26/behind-closed-doors-the-secret-spacex-deal-and-the-lawsuit-challenging-it
 - Acadiana News First, "SpaceX deal reportedly in the works for land owned by Vermilion Parish schools," Oct. 28, 2026 | https://www.acadiananewsfirst.com/2026/10/28/spacex-deal-reportedly-works-land-owned-by-vermilion-parish-schools/
+updated: 2026-12-02
 ---
+**Update, Dec. 2:** The Police Jury and the Industrial Development Board have each asked the court to dismiss the suit, and the board voted again on the deal Nov. 19. [Our Dec. 2 story has the details](/news/police-jury-development-board-ask-judge-dismiss-spacex-suit-closed-session-tonight/).
+
 Three Vermilion Parish residents and a newly formed citizens' group have gone to court to undo the parish's tax agreement with SpaceX, arguing that public officials approved it out of public view.
 
 Filed Oct. 26 in the 15th Judicial District Court, the case targets two bodies: the Police Jury and the parish's Industrial Development Board, WWNO and the Gulf States Newsroom reported. Bringing the case are the Vermilion Citizens Coalition and residents Cheryl Choate of Pecan Island, Rebecca C. Young and Dr. Robert J. Young III.
