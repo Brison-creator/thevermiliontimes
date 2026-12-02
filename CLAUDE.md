@@ -242,6 +242,9 @@ slow day; zero if nothing can be verified).
 ## Cartoon on the fax-or-mail story (publisher, Dec. 2, 2026)
 - Brison asked for a "Stone Age joke" image on the story about Open Meetings complaints being taken only by fax or mail. It runs an original cartoon drawn in-house (`img/photos/open-meetings-complaint-stone-age-fax-illustration.jpg`), captioned "A cartoon, not a photo" and credited "Illustration: The Vermilion Times, made with AI", with the Attorney General's FAQ entry kept in the body as the record. This is a one-story exception at his direction, not a change to the no-AI-images rule for news. Never draw a real person as a cartoon.
 
+## Rice mill photos (publisher, Dec. 2, 2026)
+- Brison sent two photos and said he took both: `abbeville-rice-mill-no-3-louisiana-state-rice-milling-mcphail.jpg` (the brick building painted "Louisiana State Rice Milling Co., Mill No. 3" at the old Riviana mill in Abbeville; credit "Photo: Brison McPhail / The Vermilion Times"; date taken not given, so caption it "File photo") and a second of a concrete elevator with a row of silos, which is NOT in the repo: he has not confirmed that it shows the same mill or when it was taken. Both files arrived at phone-screenshot size. If anyone claims either photo, take it down the same day and tell him.
+
 ## One post per subject (publisher, Dec. 2, 2026)
 - Brison, on seeing three posts in an hour about the Police Jury's closed session, dead emails and the fax-only complaint rule: "You have 3 post on the same subject make it one badass one." When several stories land on one subject in the same day, do not post each one. Make one strong card that sums up the findings and link the stories in the caption. Post the new one first, then delete the older ones.
 - He also called the plain document cards "layed out ugly": a short record floating over a white gap is not acceptable. If a record is short, enlarge and center it or use a bold text card instead.
