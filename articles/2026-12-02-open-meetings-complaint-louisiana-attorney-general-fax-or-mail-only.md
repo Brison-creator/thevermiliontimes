@@ -4,11 +4,10 @@ deck: "The Attorney General's office, which must act on complaints, lists no ema
 section: government
 date: 2026-12-02
 time: 08:40
-image: /img/photos/louisiana-ag-faq-open-meetings-complaint-fax-mail.jpg
-image_alt: "A question and answer from the Louisiana Attorney General's website. The question: How can I make an Open Meetings Law complaint? The answer: You may submit an Open Meetings Law complaint to the LADOJ by fax to 225-326-6098 or by mail to Louisiana Attorney General's Office, ATTN: Civil Division, P.O. Box 94005, Baton Rouge, LA 70804. Complaints must be signed and in writing."
-image_caption: "From the Attorney General's frequently asked questions page, as it appeared Wednesday."
-image_credit: "Record: Louisiana Attorney General's Office"
-image_source: https://ag.louisiana.gov/FAQ
+image: /img/photos/open-meetings-complaint-stone-age-fax-illustration.jpg
+image_alt: "A cartoon. A bearded caveman in a spotted fur tunic, holding a stone hammer, feeds a stone tablet marked Complaint into a fax machine carved from rock. A pterodactyl flies overhead carrying a tablet marked Mail. A stone sign reads: Open Meetings Complaints. Fax or mail only. No email, no online form."
+image_caption: "A cartoon, not a photo. The fax number on it is real."
+image_credit: "Illustration: The Vermilion Times, made with AI"
 sources:
 - Louisiana Attorney General's Office, Frequently Asked Questions, checked Dec. 2, 2026 | https://ag.louisiana.gov/FAQ
 - Louisiana Revised Statutes 42:25, Enforcement | https://legis.la.gov/Legis/Law.aspx?d=99198
@@ -24,6 +23,8 @@ Getting it there takes a fax machine or a stamp.
 The office's own question-and-answer page puts it this way: an Open Meetings Law complaint may be submitted "by fax to 225-326-6098 or by mail."
 
 The page lists no email address for these complaints and no online form.
+
+[[img: /img/photos/louisiana-ag-faq-open-meetings-complaint-fax-mail.jpg | A question and answer from the Louisiana Attorney General's website. The question: How can I make an Open Meetings Law complaint? The answer says a complaint may be submitted by fax to 225-326-6098 or by mail to the Civil Division in Baton Rouge, and must be signed and in writing | The Attorney General's own instructions, as they appeared Wednesday. Record: Louisiana Attorney General's Office.]]
 
 The same page tells people who owe the state money that they can pay online.
 

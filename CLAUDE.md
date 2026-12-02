@@ -239,6 +239,9 @@ slow day; zero if nothing can be verified).
 - Pick what matters most to Vermilion Parish readers: Louisiana officials and agencies (Governor, Legislature, LDH, DOTD, LED, courts), the Louisiana delegation in Congress (Cassidy, Kennedy, Higgins), disasters and big public-safety events in the state, federal actions that hit the Gulf Coast (energy, fisheries, FEMA, flood insurance, Social Security, health), and major national news.
 - Same standards as local news: work from the primary record (official statements, agency briefings, transcripts, filings, Federal Register) and attribute every fact; use other outlets only as tips and never rewrite their stories. Real licensed photos only (official government portraits and agency photos are public domain; Wikimedia Commons CC0/CC BY/CC BY-SA). Run tools/originality.py and also check overlap against any outlet article you used as a tip.
 
+## Cartoon on the fax-or-mail story (publisher, Dec. 2, 2026)
+- Brison asked for a "Stone Age joke" image on the story about Open Meetings complaints being taken only by fax or mail. It runs an original cartoon drawn in-house (`img/photos/open-meetings-complaint-stone-age-fax-illustration.jpg`), captioned "A cartoon, not a photo" and credited "Illustration: The Vermilion Times, made with AI", with the Attorney General's FAQ entry kept in the body as the record. This is a one-story exception at his direction, not a change to the no-AI-images rule for news. Never draw a real person as a cartoon.
+
 ## Card look (publisher, Dec. 1, 2026)
 - Every Facebook card carries the paper's wordmark logo in the bottom bar and a faint mosquito-and-cane watermark in the white text panel. `tools/fb_card.py` does both by default; `--no-mark` leaves the watermark off.
 - The watermark never goes on the photo itself. Most card photos belong to someone else, and public records must stay clean. It may go on the publisher's own photos when he asks.
