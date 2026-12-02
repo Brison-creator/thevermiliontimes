@@ -177,7 +177,7 @@ def figure(a,cls='story-art',w=None,h=None,lazy=True,caption=True):
         src=f'<source type="image/webp" srcset="{base}-640.webp 640w, {base}-1280.webp 1280w" sizes="{sizes}">'
     img=f'<img src="{a["img"]}" alt="{html.escape(a["img_alt"])}" width="{w}" height="{h}"{load} decoding="async">'
     return f'<figure class="{cls}">' + (f'<picture>{src}{img}</picture>' if src else img) + f'{cap}</figure>'
-def latest_in(sec): return next((a for a in ARTICLES if a['section']==sec),None)
+def latest_in(sec): return next((a for a in ARTICLES if a['section']==sec and a.get('bury','').lower() not in ('yes','true','1')),None)
 
 def map_embed(a, body):
     # [[map]] in a story becomes an OpenStreetMap map centered on map: lat,lon
@@ -550,13 +550,17 @@ def section_body(k):
   {BRIEF}
 </article>'''
 
+# bury: yes in a story's front matter keeps it off the front page and the Recent list
+# (Brison, Dec. 2, 2026: "Just put it on the site bury it"). It still has its page and
+# still shows in its section, the full news list, the feed and search.
+FRONT=[a for a in ARTICLES if a.get('bury','').lower() not in ('yes','true','1')] or ARTICLES
 def pick_featured():
     # The newest story leads the front page. A pinned (featured: yes) story only
     # takes the lead while it is fresh (under 24 hours old), so a pin can never
     # leave an old story sitting on top.
-    newest=ARTICLES[0]
+    newest=FRONT[0]
     now=datetime.datetime.now(newest['pub'].tzinfo) if newest['pub'].tzinfo else datetime.datetime.now()
-    pinned=[a for a in ARTICLES if a.get('featured','').lower() in ('yes','true','1') and (now-a['pub']).total_seconds()<86400]
+    pinned=[a for a in FRONT if a.get('featured','').lower() in ('yes','true','1') and (now-a['pub']).total_seconds()<86400]
     return pinned[0] if pinned else newest
 def rail_item(a):
     return f'''<li><p class="kicker">{SECTION_NAME[a["section"]]}<span class="new-tag" data-pub="{a["pub"].isoformat()}" hidden>New</span></p>
@@ -568,7 +572,7 @@ def top_item(a):
 def home_body_html():
     if not ARTICLES:
         return '<p class="empty">The first stories are on their way.</p>'
-    feat=pick_featured(); rest=[a for a in ARTICLES if a is not feat]
+    feat=pick_featured(); rest=[a for a in FRONT if a is not feat]
     rail=rest[:5]; top=rest[5:11]
     TOPS=(f'<section class="top-stories" aria-labelledby="top-h"><h2 id="top-h" class="label">More Stories</h2><div class="ts-grid">'+''.join(top_item(a) for a in top)+'</div></section>') if top else ''
     return f'''<div class="front">
@@ -617,7 +621,7 @@ def home_body_html():
     <article><h3 class="h-2"><a href="/send-news/#advertise">Advertise</a></h3><p>Reach Vermilion Parish readers with display ads, classifieds and announcements.</p></article>
   </div>
 </section>'''
-RECENT=''.join(f'<li><a href="{a["url"]}">{html.escape(a["title"])}</a> <span class="meta">{stamp(a)}</span></li>' for a in ARTICLES[:8])
+RECENT=''.join(f'<li><a href="{a["url"]}">{html.escape(a["title"])}</a> <span class="meta">{stamp(a)}</span></li>' for a in FRONT[:8])
 about_body=f'''<article class="page">
   <p class="kicker">About the Times</p>
   <h1>Of the Parish, for the Parish</h1>

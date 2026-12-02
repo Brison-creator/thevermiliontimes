@@ -35,6 +35,9 @@ edit `build.py`, `assets/` or `articles/` and run `python3 build.py`.
 4. Check the page renders (`python3 -m http.server` and open `/news/<slug>/`).
 5. Commit and push to `main`.
 
+To keep a story off the front page (publisher, Dec. 2, 2026: "Just put it on the site bury it"), add `bury: yes` to its
+front matter. It keeps its page and still shows in its section, the full news list, the feed and search. Do not post a buried story to Facebook.
+
 To correct a story, edit its file, add `updated: YYYY-MM-DD`, and add a line at
 the end of the body: `*Correction: ...*` saying what was wrong.
 
