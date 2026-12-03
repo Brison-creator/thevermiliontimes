@@ -4,10 +4,10 @@ deck: "The hearing will be in early 2027, the state told the Times on Thursday. 
 section: starbase
 date: 2026-12-03
 time: 09:20
-image: /img/photos/la-3147-freshwater-city-road-sign.jpg
-image_alt: A black and white Louisiana highway marker for LA 3147 on a post beside a field of dry marsh grass and scrub trees under a gray sky
-image_caption: "LA 3147, Freshwater City Road, in southern Vermilion Parish near Pecan Island, the area covered by the permit application."
-image_credit: "Photo: Brison McPhail / The Vermilion Times"
+image: /img/photos/pecan-island-freshwater-city-road-gate-publisher-submitted.jpg
+image_alt: A man in a black cap, sunglasses and a black T-shirt leans on a long metal gate across a gravel road. A sign on the gate reads Private Property, No Trespassing. Behind it are marsh grass, a shrimp boat, a white truck and an excavator under a blue sky
+image_caption: "Brison McPhail, publisher of The Vermilion Times, at the gate at the end of Freshwater City Road at Pecan Island. SpaceX's proposed Gulf wharf would sit past the end of this road."
+image_credit: "Submitted photo"
 sources:
 - Louisiana Department of Conservation and Energy, written answers from press secretary Patrick Courreges to questions from The Vermilion Times, Dec. 3, 2026 (questions sent Dec. 2)
 - Louisiana Department of Conservation and Energy, Joint Permit Application Tracker, coastal use permit application P20260831, checked Dec. 2 and Dec. 3, 2026 | https://sonlite.dnr.state.la.us/ords/f?p=129:301:::::P301_CUP_NUM:P20260831
