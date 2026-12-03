@@ -4,6 +4,7 @@ deck: "State law lets the Police Jury talk to its lawyer about a lawsuit in priv
 section: government
 date: 2026-12-02
 time: 08:23
+updated: 2026-12-03
 image: /img/photos/louisiana-rs-42-23-broadcast-live-parish.jpg
 image_alt: "The text of Louisiana Revised Statute 42:23, Audio and video recordings; live broadcast. Paragraph B(2)(a)(i) reads: The parish governing authority in a parish with a population of twenty-five thousand or more shall broadcast live all of its proceedings in public meetings, including the parish governing authority's committee meetings."
 image_caption: "The state law on live broadcasts. The full section is below."
@@ -77,7 +78,7 @@ The lawsuit itself raises this. It says the jury's July 15 and Aug. 19 meetings 
 We wanted to put one question to the jury: where can the public watch tonight's meetings?
 
 - **The jurors.** The jury's website lists email addresses for four jurors. We wrote to all four at 8:31 a.m. Wednesday. All four messages came back within seconds marked "Address not found."
-- **The general inbox.** The website gives one address for all other email to jurors and departments. A message we sent there on Nov. 17 was blocked.
+- **The general inbox.** The website gives one address for all other email to jurors and departments. A message we sent there on Nov. 17 did not get through. We have since learned why: Yahoo, which hosts that inbox, rejected it because of a problem with our own email setup. That one is on us, and we are fixing it.
 - **The other ten jurors.** The website lists no email for them, only home addresses and phone numbers.
 
 [[img: /img/docs/vppj-juror-email-bounce-2026-12-02.jpg | An automated reply reading Address not found. Your message wasn't delivered to a vppj.org juror address because the address couldn't be found, or is unable to receive mail. The response from the remote server was 550 5.1.1, recipient address rejected, undeliverable address | One of the four automated replies we received Wednesday morning. Each said the same thing about a different juror address.]]
@@ -91,3 +92,5 @@ If you are a juror or work for the parish and can tell us where people can watch
 The meetings are in the Police Jury meeting room on the second floor of the courthouse, 100 N. State St., Suite 200, Abbeville. Each one opens with public comment on agenda items.
 
 Our story from this morning has [the agendas and what is on them](/news/police-jury-development-board-ask-judge-dismiss-spacex-suit-closed-session-tonight/).
+
+*Correction, Dec. 3: Earlier versions of this story said the Police Jury's general inbox blocked a message from the Times. The message was rejected by Yahoo, which hosts that inbox, because of a problem with the Times' own email setup: our sending domain lacked a required authentication signature. That was our error, not the parish's, and we are fixing it. The four juror email addresses listed on the jury's website did return our messages as "address not found."*

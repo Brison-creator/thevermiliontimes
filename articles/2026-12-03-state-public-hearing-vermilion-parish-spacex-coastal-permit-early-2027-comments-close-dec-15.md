@@ -4,6 +4,7 @@ deck: "The hearing will be in early 2027, the state told the Times on Thursday. 
 section: starbase
 date: 2026-12-03
 time: 09:20
+updated: 2026-12-03
 image: /img/photos/pecan-island-freshwater-city-road-gate-publisher-submitted.jpg
 image_alt: A man in a black cap, sunglasses and a black T-shirt leans on a long metal gate across a gravel road. A sign on the gate reads Private Property, No Trespassing. Behind it are marsh grass, a shrimp boat, a white truck and an excavator under a blue sky
 image_caption: "Brison McPhail, publisher of The Vermilion Times, at the gate at the end of Freshwater City Road at Pecan Island. SpaceX's proposed Gulf wharf would sit past the end of this road."
@@ -69,7 +70,7 @@ That is the department's account of the meeting. We have not been able to get th
 
 A second committee was set to meet at 5:30 p.m. Wednesday and [possibly close its doors](/news/police-jury-development-board-ask-judge-dismiss-spacex-suit-closed-session-tonight/) to get legal advice on the lawsuit over the SpaceX tax deal.
 
-We do not know whether it did, how jurors voted on closing the session or what was said in public afterward. No recording or minutes had been posted on the jury's website by Thursday morning, and [the jury's published email addresses do not work](/news/police-jury-closed-session-what-law-allows-meetings-must-be-broadcast-live/).
+We do not know whether it did, how jurors voted on closing the session or what was said in public afterward. No recording or minutes had been posted on the jury's website by Thursday morning, and [the four juror email addresses on the jury's website do not work](/news/police-jury-closed-session-what-law-allows-meetings-must-be-broadcast-live/).
 
 Whatever the committees recommended goes to the full Police Jury on Dec. 16.
 

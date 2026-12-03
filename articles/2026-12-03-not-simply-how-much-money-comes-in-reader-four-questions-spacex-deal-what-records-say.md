@@ -4,6 +4,7 @@ deck: "What would SpaceX pay at normal tax rates? What will it cost the parish? 
 section: starbase
 date: 2026-12-03
 time: 10:17
+updated: 2026-12-03
 image: /img/photos/reader-four-questions-spacex-deal-graphic.jpg
 image_alt: "A dark graphic with a reader's words in large type: It is not simply how much money comes in, but how much Louisiana and Vermilion Parish ultimately gain. Below are four numbered questions about the SpaceX deal and a short answer to each"
 image_caption: "A reader's four questions, and where each one stands."
@@ -83,7 +84,7 @@ Separately, SpaceX needs a state coastal permit to dredge and build. The state t
 
 We asked both for answers by Dec. 9.
 
-We have not been able to put the same questions to the Police Jury, which has the roads, bridges and drainage. [The email addresses it publishes do not work.](/news/police-jury-closed-session-what-law-allows-meetings-must-be-broadcast-live/) The full jury meets Dec. 16 at 5:30 p.m. at the courthouse in Abbeville, and each meeting opens with public comment.
+We have not been able to put the same questions to the Police Jury, which has the roads, bridges and drainage. [The four juror email addresses on its website do not work, and our message to its general inbox was rejected because of a problem with our own email setup, which we are fixing.](/news/police-jury-closed-session-what-law-allows-meetings-must-be-broadcast-live/) The full jury meets Dec. 16 at 5:30 p.m. at the courthouse in Abbeville, and each meeting opens with public comment.
 
 We will report what comes back, and who did not answer.
 
