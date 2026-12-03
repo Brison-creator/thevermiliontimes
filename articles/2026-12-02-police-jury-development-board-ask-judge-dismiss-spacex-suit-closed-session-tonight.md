@@ -4,6 +4,7 @@ deck: "Both have filed motions to dismiss, The Current reports. A jury committee
 section: starbase
 date: 2026-12-02
 time: 05:50
+updated: 2026-12-03
 image: /img/photos/spacex-gate-sign-starship-submitted.jpg
 image_alt: A white pickup truck drives through a black gate topped with large white SpaceX letters, with a Starship rocket standing on its launch tower in the background
 image_caption: "File photo: A gate at an existing SpaceX launch site, with a Starship on the tower behind it. This is not Pecan Island, where SpaceX has not started building."
@@ -76,6 +77,8 @@ A hearing set for Nov. 24 was postponed, the site reported. The Times has not co
 The Public Works, Public Road and Finance committees also meet at 5:30 p.m. Their agendas list only standing reports from the parish engineer, administrator, lawyer and department heads. Each meeting opens with public comment on agenda items.
 
 Whatever the committees recommend goes to the full jury, which next meets Dec. 16.
+
+*Update, Dec. 3: The state confirmed that Secretary Davidson attended and explained the permit process, and said it will hold a public hearing in Vermilion Parish in early 2027. [Our follow-up is here](/news/state-public-hearing-vermilion-parish-spacex-coastal-permit-early-2027-comments-close-dec-15/). We still have no account of the 5:30 p.m. meeting.*
 
 ## Also in the Nov. 18 minutes
 

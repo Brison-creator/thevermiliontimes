@@ -4,7 +4,7 @@ deck: Louisiana's coastal permit office marked the application complete this wee
 section: starbase
 date: 2026-11-20
 time: 06:20
-updated: 2026-11-26
+updated: 2026-12-03
 image: /img/photos/la-3147-freshwater-city-road-sign.jpg
 image_alt: A bullet-pocked Louisiana state highway sign for LA 3147 stands in front of coastal brush and dry marsh grass under a gray sky
 image_caption: LA 3147, Freshwater City Road, near Pecan Island. SpaceX's proposed Gulf wharf would sit at the end of this road.
@@ -22,7 +22,7 @@ Louisiana's coastal permit office has put SpaceX's application for a Gulf wharf,
 
 ## How to comment
 
-The Advocate, which is publishing the state's legal notice, reports that the notice runs **Saturday, Nov. 21**, and that written comments will be taken for **25 days** from that date. By our count that runs through Dec. 16.
+The Advocate, which is publishing the state's legal notice, reports that the notice runs **Saturday, Nov. 21**, and that written comments will be taken for **25 days** from that date. By our count that runs through Dec. 16. **Update, Dec. 3:** the state says the comment period runs through the end of **Dec. 15**. Use that date.
 
 According to the notice as the newspaper describes it:
 
