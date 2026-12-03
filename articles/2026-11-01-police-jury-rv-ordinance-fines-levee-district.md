@@ -24,7 +24,7 @@ Jurors told the parish's lawyer, Paul Moresi III, to strike every mention of tem
 
 Before that vote, jurors let Vanessa Duhon speak, and she presented information on park model homes, according to the minutes.
 
-The minutes do not include the ordinance's text, and the corrected version had not been posted on the parish website as of Sunday morning. The Vermilion Times will report what the ordinance requires once the final text is public.
+The minutes do not include the ordinance's text, and the corrected version had not been posted on the parish website as of Sunday morning. The Vermilion Times will report what the ordinance requires once the final text is public. **Update, Dec. 3:** The signed ordinance is posted on the parish permit page. [Here is what its 14 pages require.](/news/parish-rv-park-ordinance-14-pages-police-jury-vote-road-rule-36-hour-storm-removal/)
 
 ## Fines go to $1,500
 
