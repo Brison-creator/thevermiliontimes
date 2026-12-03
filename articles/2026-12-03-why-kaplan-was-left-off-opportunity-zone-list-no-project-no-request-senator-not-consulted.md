@@ -85,7 +85,7 @@ One Acadiana gave the Times a copy. Here is the first page.
 
 [[img: /img/docs/ul-lafayette-opportunity-zone-letter-2026-03-31-p1.jpg | The first page of a letter dated March 31, 2026, on University of Louisiana at Lafayette Office of the President letterhead, to Troy Wayman, president and CEO of One Acadiana. It asks for support for six census tracts, the fifth listed as 22113951100, Pecan Island coastal resilience and field deployment tract | The university's request. The Pecan Island tract is fifth on the list. Record: University of Louisiana at Lafayette, provided by One Acadiana.]]
 
-[Read all three pages of the letter.](/docs/2026-03-31-ul-lafayette-letter-one-acadiana-opportunity-zone-tracts.pdf)
+[Read all three pages of the letter.](https://thevermiliontimes.com/docs/2026-03-31-ul-lafayette-letter-one-acadiana-opportunity-zone-tracts.pdf)
 
 ## Who in Vermilion Parish was asked
 

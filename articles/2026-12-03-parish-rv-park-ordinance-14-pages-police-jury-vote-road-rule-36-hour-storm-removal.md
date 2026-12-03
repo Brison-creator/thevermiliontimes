@@ -152,4 +152,4 @@ We have asked the parish permit office what the fees are, how many applications 
 
 *Updated Dec. 3, 4:50 p.m., to add the parish's street standard and its flood rules.*
 
-[Download the full ordinance (14 pages)](/docs/2026-10-07-vppj-ordinance-2026-O-07-rv-parks.pdf)
+[Download the full ordinance (14 pages)](https://thevermiliontimes.com/docs/2026-10-07-vppj-ordinance-2026-O-07-rv-parks.pdf)

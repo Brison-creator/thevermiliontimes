@@ -33,7 +33,7 @@ SECTIONS=[('local','Local'),('government','Parish Government'),('safety','Public
 #   - Name of source | https://example.com/page
 #   ---
 #   Body. Blank lines split paragraphs. "## " starts a subhead, "- " a list
-#   item, "> " a quotation. Inline: **bold**, *italic*, [text](https://url).
+#   item, "> " a quotation. Inline: **bold**, *italic*, [text](https://url), [text](/path).
 MONTHS=['Jan.','Feb.','March','April','May','June','July','Aug.','Sept.','Oct.','Nov.','Dec.']
 def ap_date(d): return f'{MONTHS[d.month-1]} {d.day}, {d.year}'
 def ap_time(t):
@@ -60,6 +60,7 @@ def smart(t):
 def inline(t):
     t=html.escape(t,quote=False)
     t=re.sub(r'\[([^\]]+)\]\((https?://[^)\s]+)\)',lambda m:f'<a href="{m.group(2)}" rel="noopener">{m.group(1)}</a>',t)
+    t=re.sub(r'\[([^\]]+)\]\((/[^)\s]*)\)',lambda m:f'<a href="{m.group(2)}">{m.group(1)}</a>',t)
     t=re.sub(r'\*\*(.+?)\*\*',r'<strong>\1</strong>',t)
     t=re.sub(r'(?<![*\w])\*(?!\s)(.+?)(?<!\s)\*(?![*\w])',r'<em>\1</em>',t)
     return t
