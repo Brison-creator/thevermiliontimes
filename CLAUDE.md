@@ -267,6 +267,9 @@ slow day; zero if nothing can be verified).
 - Fix (the publisher's to do, in Google Workspace Admin: Apps, Google Workspace, Gmail, Authenticate email; generate the DKIM key for nohm.app, add the TXT record at the domain's DNS host, then click Start authentication). Until then, anything that must reach a Yahoo, AOL or similar address has to be sent by him from a personal account. After it is fixed, re-send the Dec. 3 questions to the jury's general inbox and note whether they answer.
 - The four juror addresses on the jury's website are a separate matter: they returned `550 5.1.1 address not found` from the parish's own mail host, which is a dead address, not our problem.
 
+## Links inside stories (fixed Dec. 3, 2026)
+- `build.py` now turns `[words](/news/slug/)` and other root-relative links into real links; before Dec. 3 only full `https://` links worked and 82 pages showed raw brackets. Links are NOT rendered inside `[[img: ...]]` captions: put a document link in its own paragraph after the image. There is no `###` heading; use a bold lead-in instead.
+
 ## One post per subject (publisher, Dec. 2, 2026)
 - Brison, on seeing three posts in an hour about the Police Jury's closed session, dead emails and the fax-only complaint rule: "You have 3 post on the same subject make it one badass one." When several stories land on one subject in the same day, do not post each one. Make one strong card that sums up the findings and link the stories in the caption. Post the new one first, then delete the older ones.
 - He also called the plain document cards "layed out ugly": a short record floating over a white gap is not acceptable. If a record is short, enlarge and center it or use a bold text card instead.
