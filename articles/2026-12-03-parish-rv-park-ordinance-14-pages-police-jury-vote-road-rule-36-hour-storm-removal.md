@@ -4,6 +4,7 @@ deck: "A sealed engineer's plan, five outside sign-offs, a sewage plant and a vo
 section: government
 date: 2026-12-03
 time: 11:47
+updated: 2026-12-03
 image: /img/photos/rv-park-ordinance-what-parish-requires-graphic.jpg
 image_alt: "A dark graphic headed Want to open an RV park? Here is what the parish now requires, listing five numbers from the ordinance: 3 RV sites make a park, 5 outside sign-offs, 1 vote of the full Police Jury, 20 feet of road width and 36 hours to clear out before a storm"
 image_caption: "Five numbers from Ordinance 2026-O-07."
@@ -12,6 +13,8 @@ disclosure: "Disclosure: Brison McPhail, publisher of The Vermilion Times, also 
 sources:
 - Vermilion Parish Police Jury, Ordinance No. 2026-O-07, "An Ordinance Regulating Recreational Vehicle Parks in the Parish of Vermilion, Louisiana," adopted Oct. 7, 2026 (signed copy, 14 pages) | https://thevermiliontimes.com/docs/2026-10-07-vppj-ordinance-2026-O-07-rv-parks.pdf
 - Vermilion Parish Police Jury, Permit Department page, where the ordinance is posted, checked Dec. 3, 2026 | https://www.vppj.org/2012DEPTpermits.html
+- Vermilion Parish Police Jury, Subdivision Ordinance (Amendment 17, 2017), Section 7, street improvements | https://www.vppj.org/PDFforms/New%20Subdivision%20Ordinance.pdf
+- Vermilion Parish Police Jury, Ordinance No. 2010-O-30, Flood Damage Prevention Ordinance, adopted Nov. 15, 2010 (16 pages) | https://www.vppj.org/PDFforms/ordinances/2010/2010-O-30%20Flood%20Damage%20Prevention%20Ordinance,%20adopted%2011-15-1.pdf
 - The Vermilion Times, "Police Jury Approves RV Ordinance, Raises Ordinance Fines to $1,500 and Seeks a Vermilion Levee District," Nov. 1, 2026 (the Oct. 21 minutes) | https://thevermiliontimes.com/news/police-jury-rv-ordinance-fines-levee-district/
 ---
 On Nov. 1 we told readers we would report what the parish's new RV park rules require once the text was public. It is. The signed ordinance is posted on the Police Jury's permit page, and we have read all 14 pages.
@@ -79,7 +82,33 @@ Then, on the parish engineer's recommendation, the Police Jury may do any of thr
 - "Limit the number of sites to what the road can safely carry."
 - "Deny the application if the route cannot reasonably be made adequate."
 
+**What "parish standards" means.** The RV ordinance does not say. The only road-building standard we found among the parish's posted ordinances is in its Subdivision Ordinance, and it is written for new subdivision streets:
+
+- Pavement at least **20 feet** wide: 1.5 inches of asphalt.
+- Under it, a cement-stabilized base at least 12 inches thick and **22 feet** wide.
+- Shoulders at least 5 feet wide, for **30 feet** from shoulder edge to shoulder edge.
+- A right-of-way of at least 50 feet.
+
+We have asked the permit office whether that is the standard the RV ordinance means, and for the parish's list of its roads with the width and surface of each. We do not know how many parish roads are 20 feet wide.
+
 [[img: /img/docs/vppj-rv-ordinance-2026-O-07-p12.jpg | Page 12 of the ordinance, with the maximum density of eight to ten sites per net developable acre, the 150-foot setback from existing homes, the definition of an unimproved parish road and the three actions the Police Jury may take after a traffic impact statement | Page 12: density, the 150-foot rule and the road rule. Record: Vermilion Parish Police Jury.]]
+
+## Flood zones
+
+The parish floodplain administrator has to certify that a park's plans meet the parish's Flood Damage Prevention Ordinance, a 16-page law from 2010. It applies in what FEMA maps call special flood hazard areas: zones A, AE, AH, AO, V and VE.
+
+In those zones, both ordinances say an RV must do one of these:
+
+- Be on the site **fewer than 180 days** in a row, or
+- Be "fully licensed and ready for highway use": on its wheels or jacks, hooked up only by quick-disconnect utilities, with nothing permanently attached.
+
+An RV that does neither has to be raised and anchored like a manufactured home. The RV ordinance goes a step further: in a flood hazard area, park models and RVs that are not road-ready "are not allowed."
+
+- The park owner must keep a log of the day each RV arrived.
+- The engineer's plan must show the flood zones and base flood elevations.
+- A fence or berm in a flood zone needs the floodplain administrator's approval and cannot block drainage.
+
+Land outside those zones does not fall under the 180-day rule. FEMA's Flood Map Service Center, linked from the parish permit page, shows the zone for any address.
 
 ## Storm season: 36 hours to leave
 
@@ -120,5 +149,7 @@ The copy on the parish's website is dated Oct. 7. It limits parks to RVs, park m
 ## What we asked
 
 We have asked the parish permit office what the fees are, how many applications it has received, how many the jury has approved or denied, and whether the posted text is the final one. We will report the answers.
+
+*Updated Dec. 3, 4:50 p.m., to add the parish's street standard and its flood rules.*
 
 [Download the full ordinance (14 pages)](/docs/2026-10-07-vppj-ordinance-2026-O-07-rv-parks.pdf)

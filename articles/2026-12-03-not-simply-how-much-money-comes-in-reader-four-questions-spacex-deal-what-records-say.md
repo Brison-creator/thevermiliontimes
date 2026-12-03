@@ -84,6 +84,8 @@ Separately, SpaceX needs a state coastal permit to dredge and build. The state t
 
 We asked both for answers by Dec. 9.
 
+**Update, 3:37 p.m.:** The Sheriff's Office answered the same afternoon. "We are compiling responses to all questions received regarding SpaceX and will make them available to the public at VermilionSheriff.gov in the coming days," wrote Ashley Adams, the office's public information officer. We will report them when they are posted.
+
 We have not been able to put the same questions to the Police Jury, which has the roads, bridges and drainage. [The four juror email addresses on its website do not work, and our message to its general inbox was rejected because of a problem with our own email setup, which we are fixing.](/news/police-jury-closed-session-what-law-allows-meetings-must-be-broadcast-live/) The full jury meets Dec. 16 at 5:30 p.m. at the courthouse in Abbeville, and each meeting opens with public comment.
 
 We will report what comes back, and who did not answer.

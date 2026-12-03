@@ -1,0 +1,172 @@
+---
+title: "Why Kaplan Was Left Off the Opportunity Zone List: 'We Did Not Receive a Request'"
+deck: "The group that picked Acadiana's tracts says it looked at Kaplan, knew of no project there, and nobody asked. Its draft went to four people in Vermilion Parish. None wrote back. The state senator says he was never consulted. The list is now locked for 10 years."
+section: government
+date: 2026-12-03
+time: 16:40
+image: /img/photos/kaplan-left-off-opportunity-zone-list-graphic.jpg
+image_alt: "A dark graphic headed Why Kaplan was left out. It lists five numbers: 7 Vermilion tracts qualified, 32.5 percent poverty rate in Kaplan, 0 requests for Kaplan, 4 people in the parish got the draft, and 10 years the list is locked. A red band at the bottom reads Senator: neither I nor my office was consulted"
+image_caption: "What the records and the written answers show."
+image_credit: "Graphic: The Vermilion Times"
+disclosure: "Disclosure: Brison McPhail, publisher of The Vermilion Times, also owns Rocket Farm, an RV park in development in Kaplan."
+sources:
+- André Breaux, VP, Policy & Strategic Initiatives, One Acadiana, written answers to The Vermilion Times, Dec. 1 and Dec. 2, 2026
+- Sen. Bob Hensgens, Senate District 26, written answers to The Vermilion Times, Dec. 1, 2026
+- One Acadiana, memo to Louisiana Economic Development with its Opportunity Zone recommendations, May 14, 2026 (7 pages) | https://www.oneacadiana.org/wp-content/uploads/One-Acadiana-OZ-2.0-Memo-FINAL-051426.pdf
+- University of Louisiana at Lafayette, letter from President Ramesh Kolluru to One Acadiana, March 31, 2026 (3 pages) | https://thevermiliontimes.com/docs/2026-03-31-ul-lafayette-letter-one-acadiana-opportunity-zone-tracts.pdf
+- U.S. Department of the Treasury, list of census tracts eligible for the new Opportunity Zones (workbook dated Oct. 30, 2026), and U.S. Census Bureau tract boundaries
+- Louisiana Economic Development, "Louisiana Secures 156 New Opportunity Zones Across All Eight Regions," Nov. 13, 2026 | https://www.opportunitylouisiana.gov/news/louisiana-secures-156-new-opportunity-zones-across-all-eight-regions
+- The Vermilion Times, "Pecan Island and Downtown Abbeville Named Federal Opportunity Zones," Nov. 24, 2026 | https://thevermiliontimes.com/news/pecan-island-downtown-abbeville-named-federal-opportunity-zones/
+---
+Kaplan is the closest city to Pecan Island. Its poverty rate is higher than the coast's. It qualified to be a federal Opportunity Zone.
+
+It was not picked. The Vermilion Times asked why, in writing, and got answers.
+
+The short version: the regional group that chose the tracts says it knew of no project in Kaplan, and nobody asked for Kaplan to be included.
+
+## What we found
+
+- **Seven** census tracts in Vermilion Parish qualified. **Two** were chosen: the coast, which includes Pecan Island, and central Abbeville.
+- One Acadiana, the regional group that made the picks for the state, says Kaplan's tract was reviewed and passed over.
+- A draft of the list went to **four people** in Vermilion Parish for comment. **None** sent comments back, One Acadiana says.
+- Nobody on that list of four was from Kaplan City Hall or the Police Jury.
+- State Sen. Bob Hensgens says neither he nor his office was consulted.
+- The Pecan Island tract was requested by the University of Louisiana at Lafayette.
+- The list **cannot be changed** for 10 years.
+
+## What an Opportunity Zone is
+
+It is a federal tax break for investors. A person with a profit from selling stock, land or a business can put that money into a project inside a zone and pay less federal tax.
+
+It is not a grant. It does not pay a town anything. It makes a place cheaper for private money to build in.
+
+The new zones start Jan. 1, 2027, and last 10 years.
+
+## The seven tracts that qualified
+
+These are from the Treasury Department's own list. The poverty rate and the median family income are the figures Treasury used.
+
+- **Central Abbeville (9507):** 41.9% poverty, $32,333 income. **Chosen.**
+- **Abbeville (9508):** 34.5%, $41,107. Not chosen.
+- **Kaplan (9504):** 32.5%, $71,714. Not chosen.
+- **The coast, with Pecan Island (9511):** 28.4%, $56,607. **Chosen.**
+- **West of Kaplan (9502.01):** 24.8%, $70,764. Not chosen.
+- **Gueydan (9502.02):** 22.7%, $50,714. Not chosen.
+- **Tract 9509.03:** 20.2%, $49,893. Not chosen.
+
+Census maps show that 98.5% of the City of Kaplan sits inside Tract 9504. By road, Kaplan is about 32 miles from Pecan Island. Abbeville is about 37.
+
+## Who picked them
+
+The state did not choose the tracts by itself. Louisiana Economic Development asked a group in each region to recommend them. In Acadiana that group was One Acadiana, the regional economic development group based in Lafayette.
+
+One Acadiana sent the state a seven-page memo on May 14. It recommended 22 tracts in seven parishes. The state sent the same 22 to Washington on Oct. 28, and Treasury approved them.
+
+The Times sent One Acadiana questions on Dec. 1. André Breaux, its vice president for policy and strategic initiatives, answered in writing on Dec. 1 and Dec. 2.
+
+## Why not Kaplan
+
+Breaux's answer, in full:
+
+"Yes, Tract 9504 was among the eligible tracts we reviewed. Eligibility was the starting point, and we recommended tracts where we were aware of a specific project or site that could attract Opportunity Zone investment. At that time, we were not aware of one in Tract 9504, and we did not receive a request to include it."
+
+The memo does not mention Kaplan at all.
+
+## Why Abbeville and Pecan Island
+
+The memo gives one reason for each.
+
+- **Central Abbeville:** the plan to turn the old rice mill into a hotel and shops. The memo calls it "a credible near-term investment path."
+- **Pecan Island:** the memo says the tract was "recommended by UL Lafayette as part of its institutional request."
+
+That request was a letter. UL Lafayette President Ramesh Kolluru wrote to One Acadiana on March 31, 2026, asking it to back six census tracts tied to the university. Five are in Lafayette, Iberia and Acadia parishes. The sixth is the Vermilion coast, which the letter calls a "Pecan Island coastal resilience and field deployment tract."
+
+One Acadiana gave the Times a copy. Here is the first page.
+
+[[img: /img/docs/ul-lafayette-opportunity-zone-letter-2026-03-31-p1.jpg | The first page of a letter dated March 31, 2026, on University of Louisiana at Lafayette Office of the President letterhead, to Troy Wayman, president and CEO of One Acadiana. It asks for support for six census tracts, the fifth listed as 22113951100, Pecan Island coastal resilience and field deployment tract | The university's request. The Pecan Island tract is fifth on the list. Record: University of Louisiana at Lafayette, provided by One Acadiana.]]
+
+[Read all three pages of the letter.](/docs/2026-03-31-ul-lafayette-letter-one-acadiana-opportunity-zone-tracts.pdf)
+
+## Who in Vermilion Parish was asked
+
+Vermilion has no parish economic development office. Breaux said the Legislature repealed the Vermilion Economic Development Alliance in 2025.
+
+"So we reached out to people we knew with experience in the parish," he wrote.
+
+He named four people:
+
+- **Nikki Vidos** and **Anne Falgout**, who he said "have been involved in economic development there."
+- **Claire Broussard**, executive director of the Vermilion Chamber of Commerce.
+- **Roslyn White**, who was mayor of Abbeville at the time and was the group's contact on the rice mill.
+
+The draft memo went to those four on April 28, Breaux said. Comments were due May 8.
+
+"We did not receive comments back from Vermilion Parish," he wrote.
+
+The Times had asked whether the draft went to the City of Kaplan or the Police Jury. Breaux named neither. "Those were the recipients for Vermilion Parish," he wrote of the four.
+
+## The senator: "That did not happen in my case"
+
+Sen. Bob Hensgens represents Vermilion Parish in the state Senate. The Times asked him whether he was consulted. He answered in writing on Dec. 1.
+
+"Neither I nor my office was consulted on which Vermilion Parish tracts to nominate," he wrote. "I was not contacted by One Acadiana, LED, or anyone else involved in the regional recommendation process about the Vermilion selections (or any other Acadiana tracts)."
+
+He said he did not ask for Kaplan or any other tract, and knows of no one who did.
+
+He learned of the final list "the same way most people did," he wrote, after Treasury published it.
+
+Should Kaplan have been on it?
+
+"On the merits of need and proximity, yes, it should have been seriously considered," Hensgens wrote. "The state's process, as described, was supposed to include input from elected officials. That did not happen in my case for Vermilion Parish."
+
+**The two accounts differ on one point.** A day after the senator answered, Breaux wrote that the April 28 draft "also went to the region's state legislative delegation, which includes the legislators who represent Vermilion Parish." The Times has not seen that email and cannot say who received it.
+
+## Was this about SpaceX?
+
+One Acadiana says no.
+
+"The recommendations were submitted with no prior knowledge of the SpaceX project or contact with SpaceX as a company," Breaux wrote.
+
+The dates:
+
+- **2025:** UL Lafayette is given the old Pecan Island School.
+- **March 31, 2026:** UL asks for the Pecan Island tract. The letter does not mention the school or SpaceX.
+- **May 14:** One Acadiana sends its 22 tracts to the state.
+- **Aug. 25:** SpaceX's Louisiana launch site is announced.
+- **Oct. 28:** The state sends the same 22 tracts to Treasury.
+- **Nov. 25:** UL announces [a 40-year lease of the school to SpaceX](/news/spacex-leasing-pecan-island-school-ul-lafayette-40-years-10-million/).
+
+The Times asked UL Lafayette on Dec. 1 why it requested the Pecan Island tract and when it first learned of SpaceX's interest in the area. The university's communications office wrote Dec. 2 that it would "get back to you as soon as possible." It had not answered those questions by Thursday afternoon.
+
+## Did Vermilion get its share?
+
+By the count, yes. Breaux said federal rules held each state to 25% of its eligible tracts.
+
+- **Vermilion:** 2 of 7 eligible tracts, or 29%.
+- **Lafayette Parish:** 9 of 26, or 35%.
+- **All seven Acadiana parishes:** 22 of 86, or 26%.
+
+The question in Kaplan is not how many, but which two.
+
+## Can it be changed?
+
+No.
+
+"The designations take effect January 1, 2027, and stay in place for 10 years," Breaux wrote.
+
+Hensgens said the same: "The Legislature and state cannot add or swap tracts mid-cycle."
+
+What can be done, he said, is to steer other state help toward Kaplan and the other places left off: "LED incentives, capital outlay, infrastructure funding, workforce programs, and local partnerships." He added: "I am open to any concrete ideas that advance that goal."
+
+Breaux said being left off does not close a door. "A tract that was not designated is still open to investment, and we will continue working to support investment across Vermilion Parish, including Kaplan."
+
+## What we still do not know
+
+- **What the state did.** The Times sent Louisiana Economic Development the same questions on Dec. 1. It has not answered.
+- **What Kaplan City Hall knew.** The city's website offers only a web form, and the Times has not yet reached the mayor's office with these questions. If you work at City Hall, write to news@thevermiliontimes.com.
+- **Where the rice mill hotel stands.** It is the reason central Abbeville was picked. The Times has asked the Assessor and the Sheriff for the tax records on the property.
+- **Why UL asked for Pecan Island.** See above.
+
+**How we reported this:** We read Treasury's list of eligible tracts, One Acadiana's memo and UL Lafayette's letter. We sent written questions to One Acadiana, Sen. Hensgens, Louisiana Economic Development, UL Lafayette, the Acadiana Planning Commission and the City of Abbeville. The quotes above are from written answers.
+
+**About our publisher:** Rocket Farm sits in Census Tract 9502.01, west of Kaplan, which was eligible and not chosen. The Times told each office it questioned about that interest.
