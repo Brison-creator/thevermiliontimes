@@ -8,7 +8,7 @@ image: /img/photos/rv-park-ordinance-what-parish-requires-graphic.jpg
 image_alt: "A dark graphic headed Want to open an RV park? Here is what the parish now requires, listing five numbers from the ordinance: 3 RV sites make a park, 5 outside sign-offs, 1 vote of the full Police Jury, 20 feet of road width and 36 hours to clear out before a storm"
 image_caption: "Five numbers from Ordinance 2026-O-07."
 image_credit: "Graphic: The Vermilion Times"
-disclosure: "Disclosure: Brison McPhail, publisher of The Vermilion Times, also owns Rocket Farm, an RV park in development outside Kaplan. It would need a permit under this ordinance, and on Dec. 3 he criticized its road rule on Rocket Farm's Facebook page. This story reports only what the ordinance says."
+disclosure: "Disclosure: Brison McPhail, publisher of The Vermilion Times, also owns Rocket Farm, an RV park in development outside Kaplan. It would need a permit under this ordinance, and on Dec. 3 he criticized its road rule in a post on Rocket Farm's Facebook page that he took down the same day. This story reports only what the ordinance says."
 sources:
 - Vermilion Parish Police Jury, Ordinance No. 2026-O-07, "An Ordinance Regulating Recreational Vehicle Parks in the Parish of Vermilion, Louisiana," adopted Oct. 7, 2026 (signed copy, 14 pages) | https://thevermiliontimes.com/docs/2026-10-07-vppj-ordinance-2026-O-07-rv-parks.pdf
 - Vermilion Parish Police Jury, Permit Department page, where the ordinance is posted, checked Dec. 3, 2026 | https://www.vppj.org/2012DEPTpermits.html
