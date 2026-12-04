@@ -18,6 +18,7 @@ sources:
 - Louisiana Department of Environmental Quality, emails to The Vermilion Times, Dec. 4, 2026
 - U.S. Environmental Protection Agency, "EPA Announces $6.8 Million in Brownfield Grant Funding to Assess and Cleanup Communities Across Louisiana," May 19, 2025 | https://www.epa.gov/newsreleases/epa-announces-68-million-brownfield-grant-funding-assess-and-cleanup-communities
 - Louisiana Secretary of State, business filing record for IOS Energy Services, LLC, read Dec. 4, 2026
+- Louisiana Board of Ethics, personal financial disclosure statement of Earl A. Landry Jr. for 2023, filed May 14, 2024 | https://ethics.la.gov/PFDisclosure/PFD24006174/EthicsDisclosureDownload.pdf
 - The Vermilion Times, "The Old Rice Mill Is Why Downtown Abbeville Got Its Tax Zone," Dec. 3, 2026 | https://thevermiliontimes.com/news/abbeville-rice-mill-demolition-photos-opportunity-zone-reason-permits-who-paid/
 ---
 A reader asked this week whether anyone pulled a permit before heavy equipment went to work at the old rice mill in Abbeville.
@@ -87,7 +88,7 @@ The city's permits director, Sarah Alpough, wrote Friday: "We have not received 
 ## Still open
 
 - **The state.** The Louisiana Department of Environmental Quality told us Friday that its records on the site are public in its online document system. Its communications director, Greg Langley, wrote: "I will see if I can find an answer to your inquiry about the demolition and get back to you when I find out something." We asked for any asbestos notice or survey.
-- **The contractor.** The form says only "IOS." Louisiana Secretary of State records list a company called IOS Energy Services, LLC, in Erath. Its street address and its post office box are the two addresses on the mill's permit application, and its only listed officer is Earl Landry, as a member. The company was registered in April 2023. An affidavit to dissolve it was filed on Nov. 26, 2024, and the state lists it as inactive. That is 10 months after the permit application and about a year and a half before the reader's photos. The form does not give the contractor's full name, so we have asked the city to confirm it.
+- **The contractor.** The form says only "IOS," and two companies fit. Louisiana Secretary of State records list IOS Energy Services, LLC, of Erath, registered in April 2023 and dissolved in November 2024. Its street address and post office box are the two addresses on the application, and its only listed member is Earl Landry. Separately, in his state financial disclosure for 2023, filed in May 2024, Landry reported owning 70% of Industrial & Oilfield Services, Inc., an oilfield services company with the same post office box. We do not know which one the application meant, or whether the contractor is still in business. The form does not give the contractor's full name, so we have asked the city to confirm it.
 - **The 2026 work.** The city says it issued no demolition permit and has no other information on the property. That does not tell us who did the work in the reader's photos or what it covered. We have asked the city to confirm whether it has any record of a Historic District Commission vote, any 2026 permit, or the contractor's full name.
 - **The Acadiana Planning Commission** has not yet answered what it has spent at the mill under the federal grant.
 
