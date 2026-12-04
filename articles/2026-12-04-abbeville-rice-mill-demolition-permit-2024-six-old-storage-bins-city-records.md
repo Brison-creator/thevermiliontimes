@@ -1,6 +1,6 @@
 ---
-title: "City Records: A Demolition Permit Was Filed for the Old Rice Mill in 2024. It Covered Six Storage Bins"
-deck: "Abbeville sent us the paperwork in less than a day. The owner applied in January 2024, paid $250 and named a contractor. Nothing in the file is dated after that, and a reader's photos of rubble are from this June."
+title: "City: No Demolition Permit Was Ever Issued for the Old Rice Mill. The Owner Applied in 2024 for Six Storage Bins"
+deck: "The owner applied in January 2024, paid $250 and named a contractor. The city says it never issued the permit. A reader's photos of an excavator and rubble at the mill are from this June."
 section: government
 date: 2026-12-04
 time: 12:20
@@ -21,7 +21,7 @@ sources:
 ---
 A reader asked this week whether anyone pulled a permit before heavy equipment went to work at the old rice mill in Abbeville.
 
-The answer is yes, for part of it, and almost two years before the reader's photos.
+The city's answer is no. The owner applied almost two years before the reader's photos, but the city says it never issued a permit.
 
 The City of Abbeville sent The Vermilion Times its demolition file for the mill on Friday morning, less than a day after we asked. Here is what the five pages show.
 
@@ -42,6 +42,12 @@ The City of Abbeville sent The Vermilion Times its demolition file for the mill 
 The receipt carries a printed warning: "THIS IS NOT A PERMIT." It says demolition may begin only after the applicant is issued a "notice to proceed."
 
 The file the city sent has no notice to proceed in it. It has nothing dated after Jan. 12, 2024. It does not give the cost of the work.
+
+We asked whether a notice to proceed was ever issued. The city's permits director, Sarah Alpough, answered in writing Friday afternoon:
+
+"A notice to proceed was never issued, our office never received confirmations that all utilities were secured and therefore, we didn't issue the demolition permit."
+
+She added: "We do not have any other information for this property."
 
 It also does not cover the main mill building. The application describes storage bins.
 
@@ -81,7 +87,7 @@ The city's permits director, Sarah Alpough, wrote Friday: "We have not received 
 
 - **The state.** The Louisiana Department of Environmental Quality told us Friday that its records on the site are public in its online document system. Its communications director, Greg Langley, wrote: "I will see if I can find an answer to your inquiry about the demolition and get back to you when I find out something." We asked for any asbestos notice or survey.
 - **The contractor.** The form says only "IOS." Louisiana Secretary of State records list a company called IOS Energy Services, LLC, in Erath. Its street address and its post office box are the two addresses on the mill's permit application, and its only listed officer is Earl Landry, as a member. The company was registered in April 2023. An affidavit to dissolve it was filed on Nov. 26, 2024, and the state lists it as inactive. That is 10 months after the permit application and about a year and a half before the reader's photos. The form does not give the contractor's full name, so we have asked the city to confirm it.
-- **The 2026 work.** We have asked the city whether a notice to proceed was ever issued, whether the Historic District Commission voted, and whether any permit covers work done this year.
+- **The 2026 work.** The city says it issued no demolition permit and has no other information on the property. That does not tell us who did the work in the reader's photos or what it covered. We have asked the city to confirm whether it has any record of a Historic District Commission vote, any 2026 permit, or the contractor's full name.
 - **The Acadiana Planning Commission** has not yet answered what it has spent at the mill under the federal grant.
 
 **About our publisher:** Rocket Farm sits in Census Tract 9502.01, west of Kaplan, which was eligible to be an Opportunity Zone and was not chosen.
