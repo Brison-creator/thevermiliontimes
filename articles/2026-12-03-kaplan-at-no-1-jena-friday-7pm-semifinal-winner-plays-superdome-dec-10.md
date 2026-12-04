@@ -5,11 +5,10 @@ section: sports
 date: 2026-12-04
 time: 16:50
 updated: 2026-12-04
-image: /img/photos/superdome-new-orleans-2009-ken-lund.jpg
-image_alt: "Inside the Louisiana Superdome during a football game: players in white and dark uniforms spread across the field around the fleur-de-lis logo at midfield, with fans filling the lower seats and the upper decks"
-image_caption: "Inside the Superdome during a football game in 2009. The Division III Non-Select championship is scheduled to be played here Thursday, Dec. 10. File photo."
-image_credit: "Photo: Ken Lund / Wikimedia Commons, CC BY-SA 2.0"
-image_source: https://commons.wikimedia.org/wiki/File:Louisiana_Superdome,_New_Orleans,_Louisiana_(3937791545).jpg
+image: /img/photos/kaplan-pirates-run-onto-field-school-facebook.jpg
+image_alt: "Kaplan Pirates players in black and gold uniforms run across a green turf field carrying pirate flags, with a scoreboard reading Kaplan High Pirates behind them"
+image_caption: "The Kaplan Pirates run onto the field before a game at their stadium. File photo; the date of the game is not known."
+image_credit: "Photo: Kaplan High School, via its Facebook page"
 sources:
 - Louisiana High School Athletic Association, 2026 football playoff bracket, Division III Non-Select, checked Dec. 3, 2026 | https://www.lhsaaonline.org/MainBracket32.aspx?s=1&y=2026&d=III&select=0
 - NFHS Network, LHSAA page, listings for Kaplan vs. Jena and the Division III Non-Select championship, checked Dec. 3, 2026 | https://www.nfhsnetwork.com/associations/lhsaa
@@ -20,6 +19,8 @@ One win stands between the Kaplan Pirates and a state championship game in the S
 **No. 4 Kaplan** plays at **No. 1 Jena** tonight, Friday, Dec. 4, at 7 p.m., in the Division III Non-Select semifinals, according to the Louisiana High School Athletic Association's bracket. Jena is the seat of LaSalle Parish, in central Louisiana. Kaplan is the last Vermilion Parish team still playing.
 
 The winner goes to New Orleans to play for the title in the Caesars Superdome. The NFHS Network, which streams LHSAA games, lists the championship game for **Thursday, Dec. 10, at 7 p.m.**
+
+[[img: /img/photos/superdome-new-orleans-2009-ken-lund.jpg | Inside the Louisiana Superdome during a football game, with players spread across the field around the fleur-de-lis logo at midfield and fans in the lower seats and upper decks | Inside the Superdome during a football game in 2009, where the Division III Non-Select championship is scheduled for Dec. 10. File photo by Ken Lund, Wikimedia Commons, CC BY-SA 2.0.]]
 
 ## The road so far
 
