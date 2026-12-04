@@ -11,6 +11,7 @@ image_caption: "The application for a demolition permit at the old rice mill, da
 image_credit: "Record: City of Abbeville"
 disclosure: "Disclosure: Brison McPhail, publisher of The Vermilion Times, also owns Rocket Farm, an RV park in development in Kaplan."
 sources:
+- Internal Revenue Service, Notice 2018-48, list of designated Qualified Opportunity Zones, including Vermilion Parish census tract 22113950700 (tract 9507), 2018 | https://www.irs.gov/pub/irs-drop/n-18-48.pdf
 - City of Abbeville, Department of Permits and Inspections, demolition file for 400 S. Jefferson (receipt for Permit No. 10171, application, Certificate of Appropriateness and check), sent to The Vermilion Times Dec. 4, 2026
 - Sarah Alpough, Director of Revenue, Regulatory Codes & Permits, City of Abbeville, emails to The Vermilion Times, Dec. 4, 2026
 - City of Abbeville, list of building permits issued March 1 to Dec. 4, 2026
@@ -79,7 +80,7 @@ One public program does name the mill. In May 2025, the U.S. Environmental Prote
 
 ## Why the mill matters
 
-The plan to turn the mill into a hotel is the reason One Acadiana gave for recommending central Abbeville as a federal Opportunity Zone, a tax break for investors that starts Jan. 1. We reported that Thursday.
+The plan to turn the mill into a hotel is the reason One Acadiana gave for recommending central Abbeville for the 2027 list of federal Opportunity Zones, a tax break for investors. We reported that Thursday. The tract was already an Opportunity Zone from 2018, before the current owner bought the mill, and the new list keeps it.
 
 The city's permits director, Sarah Alpough, wrote Friday: "We have not received any inquiry this year from an Opportunity Zone fund or investor."
 

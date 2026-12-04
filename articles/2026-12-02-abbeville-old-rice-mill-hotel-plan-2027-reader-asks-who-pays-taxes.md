@@ -1,15 +1,17 @@
 ---
 title: "Abbeville's Old Rice Mill Was Promised a Hotel by 2027. A Reader Asks Who Is Paying the Taxes"
-deck: "The mill sold in 2023 and a hotel was announced in 2025. It is also the main reason downtown Abbeville was named a federal Opportunity Zone. We have asked the Assessor and the Sheriff for the tax records."
+deck: "The mill sold in 2023 and a hotel was announced in 2025. It is also the main reason One Acadiana gave for putting downtown Abbeville on the 2027 list of Opportunity Zones. We have asked the Assessor and the Sheriff for the tax records."
 section: business
 date: 2026-12-02
 time: 10:04
+updated: 2026-12-04
 image: /img/photos/abbeville-rice-mill-no-3-louisiana-state-rice-milling-mcphail.jpg
 image_alt: A four-story brick mill building with broken window panes and vines growing up one side. Painted across it in white are the words Mill No. 3 and Louisiana State Rice Milling Co. A rusted rail line runs in front.
 image_caption: "File photo: The four-story brick building at the old rice mill in Abbeville, still marked Louisiana State Rice Milling Co., Mill No. 3."
 image_credit: "Photo: Brison McPhail / The Vermilion Times"
 disclosure: "Disclosure: Brison McPhail, publisher of The Vermilion Times, also owns Rocket Farm, an RV park in development in Kaplan."
 sources:
+- Internal Revenue Service, Notice 2018-48, list of designated Qualified Opportunity Zones, including Vermilion Parish census tract 22113950700 (tract 9507), 2018 | https://www.irs.gov/pub/irs-drop/n-18-48.pdf
 - Vermilion Today, "Old rice mill in Abbeville could become historic-looking hotel," March 21, 2025 | https://www.vermiliontoday.com/news/old-rice-mill-abbeville-could-become-historic-looking-hotel
 - Kaplan Today / Vermilion Today, "No plans to tear down rice mill in Abbeville says owner," Feb. 15, 2024 | https://www.kaplantoday.com/news/no-plans-tear-down-rice-mill-abbeville-says-owner
 - Acadiana Planning Commission, "How multiple Acadiana properties are benefiting from a $1.2M EPA Brownfields grant," Aug. 27, 2025 | https://www.planacadiana.org/news-and-events/latest-news/p/item/64372/how-multiple-acadiana-properties-are-benefiting-from-a-12m-epa-brownfields-grant
@@ -17,6 +19,8 @@ sources:
 - The Vermilion Times, earlier report on the Opportunity Zone designations, Nov. 24, 2026 | https://thevermiliontimes.com/news/pecan-island-downtown-abbeville-named-federal-opportunity-zones/
 ---
 An Abbeville reader wrote to us Wednesday with a question about the old Riviana rice mill: who is paying the city and parish taxes on it?
+
+**Correction, Dec. 4:** An earlier version of this story's summary said the mill was the reason downtown Abbeville was "named" an Opportunity Zone. Central Abbeville is not a new zone. Its tract, 9507, was one of Louisiana's original Opportunity Zones, approved by the Treasury Department in 2018, and it is on the 2027 list again. The mill is the reason One Acadiana gave for recommending the tract again.
 
 The reader says the mill is still standing but falling apart, that a backhoe spent a few weeks pulling metal off it, and that nothing has happened since. We have not confirmed that work has stopped.
 

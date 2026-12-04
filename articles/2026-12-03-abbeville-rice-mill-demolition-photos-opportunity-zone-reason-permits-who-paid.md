@@ -1,21 +1,25 @@
 ---
-title: "The Old Rice Mill Is Why Downtown Abbeville Got Its Tax Zone. A Reader's Photos Show Rubble and an Excavator. We Asked Who Did the Work"
-deck: "The plan to turn the mill into a hotel is the only reason given for making central Abbeville a federal Opportunity Zone. A reader says these photos were taken in June. Most of the mill is still standing. We have asked three offices for the permits, the bids and who paid."
+title: "The Old Rice Mill Is the Reason Given for Keeping Downtown Abbeville a Tax Zone. A Reader's Photos Show Rubble and an Excavator"
+deck: "The plan to turn the mill into a hotel is the only reason One Acadiana gave for keeping central Abbeville on the 2027 list of federal Opportunity Zones. A reader says these photos were taken in June. Most of the mill is still standing. We have asked three offices for the permits, the bids and who paid."
 section: government
 date: 2026-12-03
 time: 22:05
+updated: 2026-12-04
 image: /img/photos/abbeville-rice-mill-excavator-rubble-submitted-2026.jpg
 image_alt: "The old rice mill in Abbeville seen across a gravel lot: a tall white elevator, round metal silos, a red brick mill building and rusted tanks, with an excavator fitted with a demolition attachment parked at right and piles of brick and metal rubble on the ground at left"
 image_caption: "The old rice mill in Abbeville, with an excavator and rubble on the lot. The reader who sent the photo says it was taken in June 2026."
 image_credit: "Submitted photo"
 disclosure: "Disclosure: Brison McPhail, publisher of The Vermilion Times, also owns Rocket Farm, an RV park in development in Kaplan."
 sources:
+- Internal Revenue Service, Notice 2018-48, list of designated Qualified Opportunity Zones, including Vermilion Parish census tract 22113950700 (tract 9507), 2018 | https://www.irs.gov/pub/irs-drop/n-18-48.pdf
 - Photographs sent to The Vermilion Times by a reader, who says they were taken in June 2026
 - One Acadiana, memo to Louisiana Economic Development with its Opportunity Zone recommendations, May 14, 2026 (7 pages) | https://www.oneacadiana.org/wp-content/uploads/One-Acadiana-OZ-2.0-Memo-FINAL-051426.pdf
 - André Breaux, VP, Policy & Strategic Initiatives, One Acadiana, written answers to The Vermilion Times, Dec. 2, 2026
 - The Vermilion Times, "Why Kaplan Was Left Off the Opportunity Zone List," Dec. 3, 2026 | https://thevermiliontimes.com/news/why-kaplan-was-left-off-opportunity-zone-list-no-project-no-request-senator-not-consulted/
 ---
-The old rice mill on the river is the reason downtown Abbeville will be a federal Opportunity Zone on Jan. 1.
+The old rice mill on the river is the reason One Acadiana gave for putting downtown Abbeville on the new list of federal Opportunity Zones that starts Jan. 1.
+
+**Correction, Dec. 4:** An earlier version of this story's headline and opening said the mill is why downtown Abbeville "got" a tax zone. Central Abbeville is not a new zone. Its tract, 9507, was one of Louisiana's original Opportunity Zones, approved by the Treasury Department in 2018, and it is on the 2027 list again. The mill is the reason given for recommending it again.
 
 A reader has sent us photos of the mill with an excavator on the lot and piles of brick and metal on the ground. The reader says they were taken in June.
 
@@ -47,7 +51,7 @@ One Acadiana told us in writing that it recommended tracts "where we were aware 
 
 [Kaplan was not picked](/news/why-kaplan-was-left-off-opportunity-zone-list-no-project-no-request-senator-not-consulted/). One Acadiana said it knew of no project there.
 
-So the mill carries a lot of weight. A zone lasts 10 years and cannot be changed.
+So the mill carries a lot of weight in the case for keeping the zone. The new zones last 10 years and cannot be changed.
 
 ## What we do not know
 

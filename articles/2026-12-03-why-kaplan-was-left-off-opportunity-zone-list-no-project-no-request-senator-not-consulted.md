@@ -11,6 +11,7 @@ image_caption: "What the records and the written answers show."
 image_credit: "Graphic: The Vermilion Times"
 disclosure: "Disclosure: Brison McPhail, publisher of The Vermilion Times, also owns Rocket Farm, an RV park in development in Kaplan."
 sources:
+- Internal Revenue Service, Notice 2018-48, list of designated Qualified Opportunity Zones, including Vermilion Parish census tract 22113950700 (tract 9507), 2018 | https://www.irs.gov/pub/irs-drop/n-18-48.pdf
 - André Breaux, VP, Policy & Strategic Initiatives, One Acadiana, written answers to The Vermilion Times, Dec. 1 and Dec. 2, 2026
 - Sen. Bob Hensgens, Senate District 26, written answers to The Vermilion Times, Dec. 1, 2026
 - One Acadiana, email to the Acadiana legislative delegation with its draft recommendations, April 28, 2026 (2 pages) | https://thevermiliontimes.com/docs/2026-04-28-one-acadiana-email-to-legislators-opportunity-zone-draft.pdf
@@ -80,7 +81,7 @@ The memo does not mention Kaplan at all.
 
 The memo gives one reason for each.
 
-- **Central Abbeville:** the plan to turn the old rice mill into a hotel and shops. The memo calls it "a credible near-term investment path."
+- **Central Abbeville:** the plan to turn the old rice mill into a hotel and shops. The memo calls it "a credible near-term investment path." (Central Abbeville's tract was already one of Louisiana's Opportunity Zones, approved in 2018, and the 2027 list includes it again.)
 - **Pecan Island:** the memo says the tract was "recommended by UL Lafayette as part of its institutional request."
 
 That request was a letter. UL Lafayette President Ramesh Kolluru wrote to One Acadiana on March 31, 2026, asking it to back six census tracts tied to the university. Five are in Lafayette, Iberia and Acadia parishes. The sixth is the Vermilion coast, which the letter calls a "Pecan Island coastal resilience and field deployment tract."
@@ -200,7 +201,7 @@ Breaux said being left off does not close a door. "A tract that was not designat
 
 - **What the state did.** The Times sent Louisiana Economic Development the same questions on Dec. 1. It has not answered.
 - **What Kaplan City Hall knew.** The city's website offers only a web form, and the Times has not yet reached the mayor's office with these questions. If you work at City Hall, write to news@thevermiliontimes.com.
-- **Where the rice mill hotel stands.** It is the reason central Abbeville was picked. The Times has asked the Assessor and the Sheriff for the tax records on the property.
+- **Where the rice mill hotel stands.** It is the reason One Acadiana gave for recommending central Abbeville again, a tract that has been an Opportunity Zone since 2018. The Times has asked the Assessor and the Sheriff for the tax records on the property.
 - **Why UL asked for Pecan Island.** See above.
 
 **How we reported this:** We read Treasury's list of eligible tracts, One Acadiana's memo and UL Lafayette's letter. We sent written questions to One Acadiana, Sen. Hensgens, Louisiana Economic Development, UL Lafayette, the Acadiana Planning Commission and the City of Abbeville. The quotes above are from written answers.
