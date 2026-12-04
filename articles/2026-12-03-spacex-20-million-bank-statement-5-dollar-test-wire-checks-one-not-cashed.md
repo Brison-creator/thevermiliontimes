@@ -4,10 +4,11 @@ deck: "The Sheriff's Office has posted the bank statement behind SpaceX's first 
 section: starbase
 date: 2026-12-03
 time: 19:50
-image: /img/photos/spacex-20-million-bank-statement-graphic.jpg
-image_alt: "A dark graphic headed First came 5 dollars. Then 19,999,995 dollars. It lists a 5 dollar test wire from SpaceX on Nov. 23, the rest on Nov. 24, four checks cashed by Nov. 25, one check not cashed by the end of the month, and 54 dollars and 24 cents in interest"
-image_caption: "From the Sheriff's Office bank statement for November 2026."
-image_credit: "Graphic: The Vermilion Times"
+image: /img/photos/spacex-20-million-four-checks-vpso-record.jpg
+image_alt: "Bank copies of four checks from the Vermilion Parish Sheriff's Office PILOT Fund, dated Nov. 24, 2026 and cashed Nov. 25: 8,792,046 dollars to the Vermilion Parish Police Jury, 7,812,816 dollars to the Vermilion Parish School Board, 614,617 dollars to the Abbeville Harbor and Terminal District and 547,122 dollars to the Assessment District, with signatures and account numbers blacked out"
+image_caption: "The four checks that cleared, from the bank's copies. We placed them side by side. The black boxes are the Sheriff's Office's."
+image_credit: "Record: Vermilion Parish Sheriff's Office"
+image_source: https://vermilionsheriff.gov/transparency/spacex-pilot
 sources:
 - Vermilion Parish Sheriff's Office, PILOT Fund bank statement for November 2026 with check copies, account details removed by the office (4 pages) | https://thevermiliontimes.com/docs/2026-11-30-vpso-pilot-fund-bank-statement-november-2026.pdf
 - Vermilion Parish Sheriff's Office, "SpaceX PILOT" transparency page, read Dec. 3, 2026 | https://vermilionsheriff.gov/transparency/spacex-pilot
