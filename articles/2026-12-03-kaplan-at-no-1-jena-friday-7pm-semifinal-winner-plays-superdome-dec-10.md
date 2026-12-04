@@ -1,57 +1,63 @@
 ---
-title: "Kaplan at No. 1 Jena, Friday at 7: The Winner Plays for a State Title in the Superdome"
-deck: "It is the Pirates' first road game of the playoffs, against a top seed that has scored 86 points in two games. The championship game is listed for Thursday, Dec. 10."
+title: "Kaplan Is One Win From the Superdome. The Pirates Go to No. 1 Jena Tonight"
+deck: "The No. 4 seed has played both of its playoff games at home. Tonight is its first on the road, against a top seed that has scored 86 points in two games. The winner plays for a state title Dec. 10."
 section: sports
-date: 2026-12-03
-time: 05:49
-image: /img/photos/football-on-ground-leaves-dsw4.jpg
-image_alt: A worn leather football with white laces and stripes rests on grass scattered with fallen autumn leaves
-image_caption: "File photo."
-image_credit: "Photo: Dsw4 / Wikimedia Commons (public domain)"
-image_source: https://commons.wikimedia.org/wiki/File:Football_on_ground.jpg
+date: 2026-12-04
+time: 16:50
+updated: 2026-12-04
+image: /img/photos/superdome-new-orleans-2009-ken-lund.jpg
+image_alt: "Inside the Louisiana Superdome during a football game: players in white and dark uniforms spread across the field around the fleur-de-lis logo at midfield, with fans filling the lower seats and the upper decks"
+image_caption: "Inside the Superdome during a football game in 2009. The Division III Non-Select championship is scheduled to be played here Thursday, Dec. 10. File photo."
+image_credit: "Photo: Ken Lund / Wikimedia Commons, CC BY-SA 2.0"
+image_source: https://commons.wikimedia.org/wiki/File:Louisiana_Superdome,_New_Orleans,_Louisiana_(3937791545).jpg
 sources:
 - Louisiana High School Athletic Association, 2026 football playoff bracket, Division III Non-Select, checked Dec. 3, 2026 | https://www.lhsaaonline.org/MainBracket32.aspx?s=1&y=2026&d=III&select=0
 - NFHS Network, LHSAA page, listings for Kaplan vs. Jena and the Division III Non-Select championship, checked Dec. 3, 2026 | https://www.nfhsnetwork.com/associations/lhsaa
 - The Vermilion Times, "Kaplan Survives Green Oaks 34-32 and Reaches the Semifinals," Nov. 28, 2026 | https://thevermiliontimes.com/news/kaplan-34-green-oaks-32-semifinals-delcambre-run-ends-east-feliciana/
 ---
-One more win and Kaplan plays for a state championship.
+One win stands between the Kaplan Pirates and a state championship game in the Superdome. They have to get it on the road.
 
-**No. 4 Kaplan** goes to **No. 1 Jena** on **Friday, Dec. 4, at 7 p.m.** in the Division III Non-Select semifinals, according to the Louisiana High School Athletic Association's bracket. The game is in Jena, the seat of LaSalle Parish in central Louisiana.
+**No. 4 Kaplan** plays at **No. 1 Jena** tonight, Friday, Dec. 4, at 7 p.m., in the Division III Non-Select semifinals, according to the Louisiana High School Athletic Association's bracket. Jena is the seat of LaSalle Parish, in central Louisiana. Kaplan is the last Vermilion Parish team still playing.
 
-Kaplan is the last Vermilion Parish team still playing.
+The winner goes to New Orleans to play for the title in the Caesars Superdome. The NFHS Network, which streams LHSAA games, lists the championship game for **Thursday, Dec. 10, at 7 p.m.**
 
-## What is at stake
+## The road so far
 
-The winner goes to the Caesars Superdome in New Orleans for the LHSAA Prep Classic, Dec. 10 to 12. The NFHS Network, which streams LHSAA games, lists the Division III Non-Select championship for **Thursday, Dec. 10, at 7 p.m.**
+**Kaplan (No. 4)**
+- Round 1: bye
+- Round 2: beat No. 13 Vidalia **56-6**, at home
+- Quarterfinals: beat No. 12 Green Oaks **34-32**, at home
 
-The other semifinal is No. 3 Jennings at No. 2 St. James, also Friday at 7.
+**Jena (No. 1)**
+- Round 1: bye
+- Round 2: beat No. 16 Winnfield **52-36**, at home
+- Quarterfinals: beat No. 8 Church Point **34-23**, at home
 
-## How they got here
+## The numbers, side by side
 
-Both teams had a first-round bye. After that:
+By our math from the bracket scores, in two playoff games each:
 
-**Kaplan**
-- Beat No. 13 Vidalia **56-6**
-- Beat No. 12 Green Oaks **34-32**
-- Two games: 90 points scored, 38 allowed
+- **Kaplan** scored 90 points, 45 a game, and allowed 38, 19 a game. Its average margin is 26 points.
+- **Jena** scored 86 points, 43 a game, and allowed 59, 29.5 a game. Its average margin is 13.5 points.
 
-**Jena**
-- Beat No. 16 Winnfield **52-36**
-- Beat No. 8 Church Point **34-23**
-- Two games: 86 points scored, 59 allowed
+The offenses are close. The difference is on defense: Kaplan has given up about 10 fewer points a game than the top seed.
 
-## Three things the bracket shows
+The schedules were not the same. Jena beat the No. 16 and No. 8 seeds. Kaplan beat No. 13 and No. 12.
 
-- **Kaplan has not left home yet.** Both of its playoff games were in Kaplan. This one is on the road, and Jena has played both of its games on its own field.
-- **Jena scores, and gets scored on.** The top seed has put up 86 points in two games and given up 59. Kaplan has given up 38.
-- **Kaplan has won it both ways.** The Pirates won by 50 two weeks ago and by two last week.
+## What to watch
+
+- **Kaplan's defense against Jena's offense.** Jena has scored 52 and 34 in the playoffs. Kaplan has held its two opponents to 6 and 32.
+- **The fourth quarter.** Kaplan's last win was by two points. Jena's closest playoff win was by 11.
+- **The road.** Neither team has left home in these playoffs. Tonight Kaplan is the visitor, and the stadium belongs to a team that has not lost there in this run.
+
+## The other semifinal
+
+No. 3 Jennings plays at No. 2 St. James tonight at 7. The winners meet in the Superdome.
 
 ## If you are not making the trip
 
 The NFHS Network lists Kaplan vs. Jena for live video on its LHSAA page.
 
-Kaplan's [Christmas parade is Saturday at 5:30 p.m.](/news/kaplan-christmas-parade-saturday-530-santa-turnley-park/), the evening after the game.
+We will post the final score and what happened Saturday morning. Kaplan's [Christmas parade is Saturday at 5:30 p.m.](/news/kaplan-christmas-parade-saturday-530-santa-turnley-park/), the evening after the game.
 
-We will post the score Saturday morning.
-
-*Going to Jena? We would like to run your pictures. Email them to news@thevermiliontimes.com with the photographer's name.*
+*Going to Jena tonight? We would like to run your pictures. Email them to news@thevermiliontimes.com with the photographer's name.*
