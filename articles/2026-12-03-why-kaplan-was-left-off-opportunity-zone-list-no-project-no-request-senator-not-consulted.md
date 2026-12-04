@@ -4,7 +4,7 @@ deck: "The group that picked Acadiana's tracts says it looked at Kaplan, knew of
 section: government
 date: 2026-12-03
 time: 16:40
-updated: 2026-12-03
+updated: 2026-12-04
 image: /img/photos/kaplan-left-off-opportunity-zone-list-graphic.jpg
 image_alt: "A dark graphic headed Why Kaplan was left out. It lists five numbers: 7 Vermilion tracts qualified, 32.5 percent poverty rate in Kaplan, 0 requests for Kaplan, 4 people in the parish got the draft, and 10 years the list is locked. A red band at the bottom reads Senator: neither I nor my office was consulted"
 image_caption: "What the records and the written answers show."
@@ -18,6 +18,7 @@ sources:
 - University of Louisiana at Lafayette, letter from President Ramesh Kolluru to One Acadiana, March 31, 2026 (3 pages) | https://thevermiliontimes.com/docs/2026-03-31-ul-lafayette-letter-one-acadiana-opportunity-zone-tracts.pdf
 - U.S. Department of the Treasury, list of census tracts eligible for the new Opportunity Zones (workbook dated Oct. 30, 2026), and U.S. Census Bureau tract boundaries
 - Louisiana Economic Development, "Louisiana Secures 156 New Opportunity Zones Across All Eight Regions," Nov. 13, 2026 | https://www.opportunitylouisiana.gov/news/louisiana-secures-156-new-opportunity-zones-across-all-eight-regions
+- André Breaux, One Acadiana, email to The Vermilion Times, Dec. 4, 2026
 - The Vermilion Times, "Pecan Island and Downtown Abbeville Named Federal Opportunity Zones," Nov. 24, 2026 | https://thevermiliontimes.com/news/pecan-island-downtown-abbeville-named-federal-opportunity-zones/
 ---
 Kaplan is the closest city to Pecan Island. Its poverty rate is higher than the coast's. It qualified to be a federal Opportunity Zone.
@@ -138,6 +139,22 @@ The email also refers to an earlier note to legislators from an official at Loui
 One Acadiana says no.
 
 "The recommendations were submitted with no prior knowledge of the SpaceX project or contact with SpaceX as a company," Breaux wrote.
+
+**Update, Dec. 4:** Breaux has clarified that statement. He now says it described what he knew, not what everyone at One Acadiana knew.
+
+After the story ran, The Times saw state records showing that two other One Acadiana officials, president Troy Wayman and Megan Duhon, were sent a confidential state briefing on April 22. The state called the project "Project Osprey" and told recipients not to use the company's name. That was three weeks before One Acadiana sent its list to the state. We put the records to Breaux.
+
+He answered Friday morning:
+
+"Troy and Megan received the April 22 briefing and attended the July 9 meeting as part of their economic development work on Project Osprey. The project was being handled confidentially while negotiations were underway."
+
+Of himself, he wrote: "I first learned about Project Osprey after we submitted the memo on May 14, and I had no contact with SpaceX while developing the recommendations. I should have made clear in my Dec. 1 response that I was describing what I knew as the person leading that work."
+
+He said the two efforts were kept apart: "We developed the Opportunity Zone recommendations independently of that work. Neither the April briefing nor the July meeting factored into the recommendations." Pecan Island, he wrote, was recommended because of the university's March 31 letter.
+
+He did not say when One Acadiana as an organization learned the project was in Vermilion Parish or that the company was SpaceX. We have asked again. We have also asked whether anyone at One Acadiana contacted the City of Kaplan.
+
+Breaux also wrote that he would have shared the April 28 email to legislators before our story ran if we had asked for it. He is right that we did not ask first.
 
 The dates:
 
