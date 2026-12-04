@@ -270,6 +270,9 @@ slow day; zero if nothing can be verified).
 ## Links inside stories (fixed Dec. 3, 2026)
 - `build.py` now turns `[words](/news/slug/)` and other root-relative links into real links; before Dec. 3 only full `https://` links worked and 82 pages showed raw brackets. Links are NOT rendered inside `[[img: ...]]` captions: put a document link in its own paragraph after the image. There is no `###` heading; use a bold lead-in instead.
 
+## Lead with the real image (publisher, Dec. 3, 2026)
+- Brison, on the bank statement story: "lead with the images not the ... red and black." When a story has a real record or photo that shows the news (checks, a letter, a bank statement), that is the lead image and the Facebook card photo (`tools/fb_card.py --fit whole --no-mark`, credit "Record: <office>"). Crop and enlarge the record so it is readable. The dark red-and-black number cards are only for stories with no image of their own.
+
 ## One post per subject (publisher, Dec. 2, 2026)
 - Brison, on seeing three posts in an hour about the Police Jury's closed session, dead emails and the fax-only complaint rule: "You have 3 post on the same subject make it one badass one." When several stories land on one subject in the same day, do not post each one. Make one strong card that sums up the findings and link the stories in the caption. Post the new one first, then delete the older ones.
 - He also called the plain document cards "layed out ugly": a short record floating over a white gap is not acceptable. If a record is short, enlarge and center it or use a bold text card instead.
