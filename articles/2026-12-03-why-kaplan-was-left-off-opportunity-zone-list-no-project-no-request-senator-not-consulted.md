@@ -19,6 +19,7 @@ sources:
 - U.S. Department of the Treasury, list of census tracts eligible for the new Opportunity Zones (workbook dated Oct. 30, 2026), and U.S. Census Bureau tract boundaries
 - Louisiana Economic Development, "Louisiana Secures 156 New Opportunity Zones Across All Eight Regions," Nov. 13, 2026 | https://www.opportunitylouisiana.gov/news/louisiana-secures-156-new-opportunity-zones-across-all-eight-regions
 - André Breaux, One Acadiana, email to The Vermilion Times, Dec. 4, 2026
+- Sen. Bob Hensgens, email to The Vermilion Times, Dec. 4, 2026
 - The Vermilion Times, "Pecan Island and Downtown Abbeville Named Federal Opportunity Zones," Nov. 24, 2026 | https://thevermiliontimes.com/news/pecan-island-downtown-abbeville-named-federal-opportunity-zones/
 ---
 Kaplan is the closest city to Pecan Island. Its poverty rate is higher than the coast's. It qualified to be a federal Opportunity Zone.
@@ -33,7 +34,7 @@ The short version: the regional group that chose the tracts says it knew of no p
 - One Acadiana, the regional group that made the picks for the state, says Kaplan's tract was reviewed and passed over.
 - A draft of the list went to **four people** in Vermilion Parish for comment. **None** sent comments back, One Acadiana says.
 - Nobody on that list of four was from Kaplan City Hall or the Police Jury.
-- State Sen. Bob Hensgens says neither he nor his office was consulted. One Acadiana has since given us an April 28 email, sent to two of his addresses, with the draft list attached.
+- State Sen. Bob Hensgens says neither he nor his office was consulted. One Acadiana has since given us an April 28 email, sent to two of his addresses, with the draft list attached. The senator now says a group email did come in during the session and he missed it.
 - The Pecan Island tract was requested by the University of Louisiana at Lafayette.
 - The list **cannot be changed** for 10 years.
 
@@ -126,7 +127,13 @@ Should Kaplan have been on it?
 
 **Update, Dec. 3, 10:50 p.m.:** One Acadiana has given us that email. It is dated Tuesday, April 28, 2026, 1:38 p.m., and its subject is "Opportunity Zones 2.0 - Acadiana Region Draft Recommendations." It attaches the draft with the 22 tracts and asks for feedback by May 8. The list of recipients includes two addresses for Sen. Hensgens: his legislative address and his district office.
 
-The email shows it was sent. It does not show whether the senator or his staff opened it. We have sent it to him and asked. We will add his answer here.
+The email shows it was sent. It does not show whether the senator or his staff opened it. We sent it to him and asked.
+
+**Update, Dec. 4, 11:37 a.m.:** Sen. Hensgens answered. Asked whether he wanted to change his earlier answer, he wrote:
+
+"No not really. It seems a group email did come in during session, and I missed it so never replied ! I would have hoped for direct contact, but I did get a group email!"
+
+The Legislature's regular session was under way on April 28. His office has sent our request for the emails themselves to the Secretary of the Senate.
 
 The email also refers to an earlier note to legislators from an official at Louisiana Economic Development, which said the state was working with One Acadiana on a list "for Governor Landry to consider for submission this summer."
 
