@@ -1,0 +1,84 @@
+---
+title: "City Records: A Demolition Permit Was Filed for the Old Rice Mill in 2024. It Covered Six Storage Bins"
+deck: "Abbeville sent us the paperwork in less than a day. The owner applied in January 2024, paid $250 and named a contractor. Nothing in the file is dated after that, and a reader's photos of rubble are from this June."
+section: government
+date: 2026-12-04
+time: 12:20
+image: /img/docs/abbeville-rice-mill-demolition-permit-application-2024-01-11.jpg
+image_alt: "A City of Abbeville application for a demolition permit, filled in by hand: address 400 S. Jefferson, dated 1/11/24, applicant and owner Rice Quarter LLC of Erath, demolition to be done by a contractor named IOS, commercial, structure described as old rice storage bins, six improvements to be demolished, and no new structure planned. Three phone numbers are blacked out."
+image_caption: "The application for a demolition permit at the old rice mill, dated Jan. 11, 2024. We blacked out the phone numbers."
+image_credit: "Record: City of Abbeville"
+disclosure: "Disclosure: Brison McPhail, publisher of The Vermilion Times, also owns Rocket Farm, an RV park in development in Kaplan."
+sources:
+- City of Abbeville, Department of Permits and Inspections, demolition file for 400 S. Jefferson (receipt for Permit No. 10171, application, Certificate of Appropriateness and check), sent to The Vermilion Times Dec. 4, 2026
+- Sarah Alpough, Director of Revenue, Regulatory Codes & Permits, City of Abbeville, emails to The Vermilion Times, Dec. 4, 2026
+- City of Abbeville, list of building permits issued March 1 to Dec. 4, 2026
+- Louisiana Department of Environmental Quality, emails to The Vermilion Times, Dec. 4, 2026
+- The Vermilion Times, "The Old Rice Mill Is Why Downtown Abbeville Got Its Tax Zone," Dec. 3, 2026 | https://thevermiliontimes.com/news/abbeville-rice-mill-demolition-photos-opportunity-zone-reason-permits-who-paid/
+---
+A reader asked this week whether anyone pulled a permit before heavy equipment went to work at the old rice mill in Abbeville.
+
+The answer is yes, for part of it, and almost two years before the reader's photos.
+
+The City of Abbeville sent The Vermilion Times its demolition file for the mill on Friday morning, less than a day after we asked. Here is what the five pages show.
+
+## What the file says
+
+- **When:** The owner applied on Jan. 11, 2024, and paid the next day.
+- **Where:** 400 S. Jefferson.
+- **Who applied:** Rice Quarter LLC, with an Erath address. Another page names the owner as "Rice Quarters LLC, Earl Landry, Jr."
+- **Who would do the work:** a contractor listed only as "IOS," with a post office box in Erath.
+- **What would come down:** "Old Rice Storage Bins." The form says six structures.
+- **What it cost to apply:** $250, paid by a check from Rice Quarter LLC.
+- **Would anything be built in their place?** The box marked "No" is checked.
+
+[[img: /img/docs/abbeville-rice-mill-demolition-permit-receipt-2024-01-12.jpg | A City of Abbeville receipt dated 1/12/24 for Permit No. 10171 at 400 S. Jefferson, owner and applicant Rice Quarters LLC, contractor IOS, commercial demolition, fee 250 dollars, check number 1152, with the printed words This is not a permit and Demolition may begin only after applicant is issued a notice to proceed. One signature is blacked out. | The city's receipt, dated Jan. 12, 2024. We blacked out the applicant's signature. Record: City of Abbeville.]]
+
+## What the file does not say
+
+The receipt carries a printed warning: "THIS IS NOT A PERMIT." It says demolition may begin only after the applicant is issued a "notice to proceed."
+
+The file the city sent has no notice to proceed in it. It has nothing dated after Jan. 12, 2024. It does not give the cost of the work.
+
+It also does not cover the main mill building. The application describes storage bins.
+
+The reader's photos, which we published Thursday, show an excavator and piles of brick and sheet metal on the lot. The reader says they were taken in June 2026. We cannot tell from the photos which structures the rubble came from, or whether that work was the work described in the 2024 application.
+
+We asked the city for every demolition or building permit for the mill since 2024. This file is what it sent. The city's list of building permits issued since March 1 of this year has 15 entries. None is at 400 S. Jefferson.
+
+## The mill is in the historic district
+
+The file includes a Certificate of Appropriateness, the form the city's Historic District Commission uses for work on protected properties.
+
+It describes the site as 13 acres and "a contributing element in the Downtown Abbeville Historic District." It describes the mill as a large brick industrial building, two to four stories tall, built about 1900.
+
+Under the heading "Final Resolve," it says: "Any demolition and future development will be done in stages."
+
+The copy the city sent is not signed or dated. The lines for the commission's vote are blank.
+
+[[img: /img/docs/abbeville-rice-mill-certificate-of-appropriateness.jpg | A City of Abbeville Certificate of Appropriateness for 400 S. Jefferson, owner Rice Quarters LLC, Earl Landry Jr., describing 13 acres and the Abbeville Rice Mill as a contributing element in the Downtown Abbeville Historic District, with the resolve that any demolition and future development will be done in stages. The lines for the motion, the vote, the signature and the date are blank. | The Certificate of Appropriateness in the city's file. The vote, signature and date lines are blank. Record: City of Abbeville.]]
+
+## Who paid
+
+The reader also asked whether the job was bid and who paid for it.
+
+The records show a private company applying to take down structures on its own property and paying the city's fee with its own check. Nothing in the file shows public money or a public bid.
+
+We also asked the city whether it had any contract or payment for work at the mill. It sent no such record.
+
+## Why the mill matters
+
+The plan to turn the mill into a hotel is the reason One Acadiana gave for recommending central Abbeville as a federal Opportunity Zone, a tax break for investors that starts Jan. 1. We reported that Thursday.
+
+The city's permits director, Sarah Alpough, wrote Friday: "We have not received any inquiry this year from an Opportunity Zone fund or investor."
+
+## Still open
+
+- **The state.** The Louisiana Department of Environmental Quality told us Friday that its records on the site are public in its online document system. Its communications director, Greg Langley, wrote: "I will see if I can find an answer to your inquiry about the demolition and get back to you when I find out something." We asked for any asbestos notice or survey.
+- **The contractor.** We do not know who "IOS" is. We have asked the city.
+- **The 2026 work.** We have asked the city whether a notice to proceed was ever issued, whether the Historic District Commission voted, and whether any permit covers work done this year.
+- **The Acadiana Planning Commission** has not yet answered whether the mill is in its federal cleanup grant program.
+
+**About our publisher:** Rocket Farm sits in Census Tract 9502.01, west of Kaplan, which was eligible to be an Opportunity Zone and was not chosen.
+
+*Know something about the work at the mill? Email news@thevermiliontimes.com.*
