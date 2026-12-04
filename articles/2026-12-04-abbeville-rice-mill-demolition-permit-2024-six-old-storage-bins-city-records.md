@@ -15,7 +15,7 @@ sources:
 - Sarah Alpough, Director of Revenue, Regulatory Codes & Permits, City of Abbeville, emails to The Vermilion Times, Dec. 4, 2026
 - City of Abbeville, list of building permits issued March 1 to Dec. 4, 2026
 - Louisiana Department of Environmental Quality, emails to The Vermilion Times, Dec. 4, 2026
-- Abbeville Now, "Earl 'Boo' Landry Announces Candidacy for Erath City Council," July 20, 2018 | https://www.abbevillenow.com/node/195813
+- Louisiana Secretary of State, business filing record for IOS Energy Services, LLC, read Dec. 4, 2026
 - The Vermilion Times, "The Old Rice Mill Is Why Downtown Abbeville Got Its Tax Zone," Dec. 3, 2026 | https://thevermiliontimes.com/news/abbeville-rice-mill-demolition-photos-opportunity-zone-reason-permits-who-paid/
 ---
 A reader asked this week whether anyone pulled a permit before heavy equipment went to work at the old rice mill in Abbeville.
@@ -77,7 +77,7 @@ The city's permits director, Sarah Alpough, wrote Friday: "We have not received 
 ## Still open
 
 - **The state.** The Louisiana Department of Environmental Quality told us Friday that its records on the site are public in its online document system. Its communications director, Greg Langley, wrote: "I will see if I can find an answer to your inquiry about the demolition and get back to you when I find out something." We asked for any asbestos notice or survey.
-- **The contractor.** The file does not say who "IOS" is. When Earl "Boo" Landry ran for the Erath council in 2018, his announcement in the local papers said he owned a company called IOS, Inc. We have not confirmed that it is the same company and have asked the city for the contractor's full name.
+- **The contractor.** The form says only "IOS." Louisiana Secretary of State records list a company called IOS Energy Services, LLC, in Erath. Its street address and its post office box are the two addresses on the mill's permit application, and its only listed officer is Earl Landry, as a member. The company was registered in April 2023. An affidavit to dissolve it was filed on Nov. 26, 2024, and the state lists it as inactive. That is 10 months after the permit application and about a year and a half before the reader's photos. The form does not give the contractor's full name, so we have asked the city to confirm it.
 - **The 2026 work.** We have asked the city whether a notice to proceed was ever issued, whether the Historic District Commission voted, and whether any permit covers work done this year.
 - **The Acadiana Planning Commission** has not yet answered whether the mill is in its federal cleanup grant program.
 
