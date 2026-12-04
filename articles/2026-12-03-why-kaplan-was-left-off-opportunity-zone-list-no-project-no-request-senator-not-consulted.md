@@ -4,6 +4,7 @@ deck: "The group that picked Acadiana's tracts says it looked at Kaplan, knew of
 section: government
 date: 2026-12-03
 time: 16:40
+updated: 2026-12-03
 image: /img/photos/kaplan-left-off-opportunity-zone-list-graphic.jpg
 image_alt: "A dark graphic headed Why Kaplan was left out. It lists five numbers: 7 Vermilion tracts qualified, 32.5 percent poverty rate in Kaplan, 0 requests for Kaplan, 4 people in the parish got the draft, and 10 years the list is locked. A red band at the bottom reads Senator: neither I nor my office was consulted"
 image_caption: "What the records and the written answers show."
@@ -12,6 +13,7 @@ disclosure: "Disclosure: Brison McPhail, publisher of The Vermilion Times, also 
 sources:
 - André Breaux, VP, Policy & Strategic Initiatives, One Acadiana, written answers to The Vermilion Times, Dec. 1 and Dec. 2, 2026
 - Sen. Bob Hensgens, Senate District 26, written answers to The Vermilion Times, Dec. 1, 2026
+- One Acadiana, email to the Acadiana legislative delegation with its draft recommendations, April 28, 2026 (2 pages) | https://thevermiliontimes.com/docs/2026-04-28-one-acadiana-email-to-legislators-opportunity-zone-draft.pdf
 - One Acadiana, memo to Louisiana Economic Development with its Opportunity Zone recommendations, May 14, 2026 (7 pages) | https://www.oneacadiana.org/wp-content/uploads/One-Acadiana-OZ-2.0-Memo-FINAL-051426.pdf
 - University of Louisiana at Lafayette, letter from President Ramesh Kolluru to One Acadiana, March 31, 2026 (3 pages) | https://thevermiliontimes.com/docs/2026-03-31-ul-lafayette-letter-one-acadiana-opportunity-zone-tracts.pdf
 - U.S. Department of the Treasury, list of census tracts eligible for the new Opportunity Zones (workbook dated Oct. 30, 2026), and U.S. Census Bureau tract boundaries
@@ -30,7 +32,7 @@ The short version: the regional group that chose the tracts says it knew of no p
 - One Acadiana, the regional group that made the picks for the state, says Kaplan's tract was reviewed and passed over.
 - A draft of the list went to **four people** in Vermilion Parish for comment. **None** sent comments back, One Acadiana says.
 - Nobody on that list of four was from Kaplan City Hall or the Police Jury.
-- State Sen. Bob Hensgens says neither he nor his office was consulted.
+- State Sen. Bob Hensgens says neither he nor his office was consulted. One Acadiana has since given us an April 28 email, sent to two of his addresses, with the draft list attached.
 - The Pecan Island tract was requested by the University of Louisiana at Lafayette.
 - The list **cannot be changed** for 10 years.
 
@@ -119,7 +121,17 @@ Should Kaplan have been on it?
 
 "On the merits of need and proximity, yes, it should have been seriously considered," Hensgens wrote. "The state's process, as described, was supposed to include input from elected officials. That did not happen in my case for Vermilion Parish."
 
-**The two accounts differ on one point.** A day after the senator answered, Breaux wrote that the April 28 draft "also went to the region's state legislative delegation, which includes the legislators who represent Vermilion Parish." The Times has not seen that email and cannot say who received it.
+**The two accounts differ, and a record now speaks to it.** A day after the senator answered, Breaux wrote that the April 28 draft "also went to the region's state legislative delegation, which includes the legislators who represent Vermilion Parish."
+
+**Update, Dec. 3, 10:50 p.m.:** One Acadiana has given us that email. It is dated Tuesday, April 28, 2026, 1:38 p.m., and its subject is "Opportunity Zones 2.0 - Acadiana Region Draft Recommendations." It attaches the draft with the 22 tracts and asks for feedback by May 8. The list of recipients includes two addresses for Sen. Hensgens: his legislative address and his district office.
+
+The email shows it was sent. It does not show whether the senator or his staff opened it. We have sent it to him and asked. We will add his answer here.
+
+The email also refers to an earlier note to legislators from an official at Louisiana Economic Development, which said the state was working with One Acadiana on a list "for Governor Landry to consider for submission this summer."
+
+[[img: /img/docs/one-acadiana-email-to-legislators-2026-04-28-p1.jpg | An email from André Breaux of One Acadiana dated Tuesday, April 28, 2026, 1:38 p.m., to a list of state senators and representatives, with the subject Opportunity Zones 2.0, Acadiana Region Draft Recommendations, attaching a draft memo and asking for feedback by May 8 | The April 28 email. Record: One Acadiana.]]
+
+[Read both pages of the email.](https://thevermiliontimes.com/docs/2026-04-28-one-acadiana-email-to-legislators-opportunity-zone-draft.pdf)
 
 ## Was this about SpaceX?
 
