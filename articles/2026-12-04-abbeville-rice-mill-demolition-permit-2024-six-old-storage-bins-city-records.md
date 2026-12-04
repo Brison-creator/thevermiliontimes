@@ -4,6 +4,7 @@ deck: "Abbeville sent us the paperwork in less than a day. The owner applied in 
 section: government
 date: 2026-12-04
 time: 12:20
+updated: 2026-12-04
 image: /img/docs/abbeville-rice-mill-demolition-permit-application-2024-01-11.jpg
 image_alt: "A City of Abbeville application for a demolition permit, filled in by hand: address 400 S. Jefferson, dated 1/11/24, applicant and owner Rice Quarter LLC of Erath, demolition to be done by a contractor named IOS, commercial, structure described as old rice storage bins, six improvements to be demolished, and no new structure planned. Three phone numbers are blacked out."
 image_caption: "The application for a demolition permit at the old rice mill, dated Jan. 11, 2024. We blacked out the phone numbers."
@@ -14,6 +15,7 @@ sources:
 - Sarah Alpough, Director of Revenue, Regulatory Codes & Permits, City of Abbeville, emails to The Vermilion Times, Dec. 4, 2026
 - City of Abbeville, list of building permits issued March 1 to Dec. 4, 2026
 - Louisiana Department of Environmental Quality, emails to The Vermilion Times, Dec. 4, 2026
+- Abbeville Now, "Earl 'Boo' Landry Announces Candidacy for Erath City Council," July 20, 2018 | https://www.abbevillenow.com/node/195813
 - The Vermilion Times, "The Old Rice Mill Is Why Downtown Abbeville Got Its Tax Zone," Dec. 3, 2026 | https://thevermiliontimes.com/news/abbeville-rice-mill-demolition-photos-opportunity-zone-reason-permits-who-paid/
 ---
 A reader asked this week whether anyone pulled a permit before heavy equipment went to work at the old rice mill in Abbeville.
@@ -27,7 +29,7 @@ The City of Abbeville sent The Vermilion Times its demolition file for the mill 
 - **When:** The owner applied on Jan. 11, 2024, and paid the next day.
 - **Where:** 400 S. Jefferson.
 - **Who applied:** Rice Quarter LLC, with an Erath address. Another page names the owner as "Rice Quarters LLC, Earl Landry, Jr."
-- **Who would do the work:** a contractor listed only as "IOS," with a post office box in Erath.
+- **Who would do the work:** a contractor listed only as "IOS," with a post office box in Erath. It is the same post office box printed on Rice Quarter LLC's check, and the form gives the same phone number for both.
 - **What would come down:** "Old Rice Storage Bins." The form says six structures.
 - **What it cost to apply:** $250, paid by a check from Rice Quarter LLC.
 - **Would anything be built in their place?** The box marked "No" is checked.
@@ -75,7 +77,7 @@ The city's permits director, Sarah Alpough, wrote Friday: "We have not received 
 ## Still open
 
 - **The state.** The Louisiana Department of Environmental Quality told us Friday that its records on the site are public in its online document system. Its communications director, Greg Langley, wrote: "I will see if I can find an answer to your inquiry about the demolition and get back to you when I find out something." We asked for any asbestos notice or survey.
-- **The contractor.** We do not know who "IOS" is. We have asked the city.
+- **The contractor.** The file does not say who "IOS" is. When Earl "Boo" Landry ran for the Erath council in 2018, his announcement in the local papers said he owned a company called IOS, Inc. We have not confirmed that it is the same company and have asked the city for the contractor's full name.
 - **The 2026 work.** We have asked the city whether a notice to proceed was ever issued, whether the Historic District Commission voted, and whether any permit covers work done this year.
 - **The Acadiana Planning Commission** has not yet answered whether the mill is in its federal cleanup grant program.
 
