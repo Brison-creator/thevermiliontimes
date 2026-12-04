@@ -15,6 +15,7 @@ sources:
 - Sarah Alpough, Director of Revenue, Regulatory Codes & Permits, City of Abbeville, emails to The Vermilion Times, Dec. 4, 2026
 - City of Abbeville, list of building permits issued March 1 to Dec. 4, 2026
 - Louisiana Department of Environmental Quality, emails to The Vermilion Times, Dec. 4, 2026
+- U.S. Environmental Protection Agency, "EPA Announces $6.8 Million in Brownfield Grant Funding to Assess and Cleanup Communities Across Louisiana," May 19, 2025 | https://www.epa.gov/newsreleases/epa-announces-68-million-brownfield-grant-funding-assess-and-cleanup-communities
 - Louisiana Secretary of State, business filing record for IOS Energy Services, LLC, read Dec. 4, 2026
 - The Vermilion Times, "The Old Rice Mill Is Why Downtown Abbeville Got Its Tax Zone," Dec. 3, 2026 | https://thevermiliontimes.com/news/abbeville-rice-mill-demolition-photos-opportunity-zone-reason-permits-who-paid/
 ---
@@ -68,6 +69,8 @@ The records show a private company applying to take down structures on its own p
 
 We also asked the city whether it had any contract or payment for work at the mill. It sent no such record.
 
+One public program does name the mill. In May 2025, the U.S. Environmental Protection Agency announced $1.2 million for the Acadiana Planning Commission to pay for cleanup plans, revitalization plans, market studies and a site reuse vision in several Acadiana cities. The agency's announcement lists "the 13-acre Riviana Rice Mill in Abbeville" as a priority site. The city's historic-district form describes the mill site as 13 acres. We have asked the commission what it has spent at the mill, on what, and who was paid.
+
 ## Why the mill matters
 
 The plan to turn the mill into a hotel is the reason One Acadiana gave for recommending central Abbeville as a federal Opportunity Zone, a tax break for investors that starts Jan. 1. We reported that Thursday.
@@ -79,7 +82,7 @@ The city's permits director, Sarah Alpough, wrote Friday: "We have not received 
 - **The state.** The Louisiana Department of Environmental Quality told us Friday that its records on the site are public in its online document system. Its communications director, Greg Langley, wrote: "I will see if I can find an answer to your inquiry about the demolition and get back to you when I find out something." We asked for any asbestos notice or survey.
 - **The contractor.** The form says only "IOS." Louisiana Secretary of State records list a company called IOS Energy Services, LLC, in Erath. Its street address and its post office box are the two addresses on the mill's permit application, and its only listed officer is Earl Landry, as a member. The company was registered in April 2023. An affidavit to dissolve it was filed on Nov. 26, 2024, and the state lists it as inactive. That is 10 months after the permit application and about a year and a half before the reader's photos. The form does not give the contractor's full name, so we have asked the city to confirm it.
 - **The 2026 work.** We have asked the city whether a notice to proceed was ever issued, whether the Historic District Commission voted, and whether any permit covers work done this year.
-- **The Acadiana Planning Commission** has not yet answered whether the mill is in its federal cleanup grant program.
+- **The Acadiana Planning Commission** has not yet answered what it has spent at the mill under the federal grant.
 
 **About our publisher:** Rocket Farm sits in Census Tract 9502.01, west of Kaplan, which was eligible to be an Opportunity Zone and was not chosen.
 
