@@ -2,7 +2,7 @@
 title: "Kaplan Can't Win. At Least That's What the Numbers Say."
 deck: "Seventy-nine years ago, Kaplan was the powerhouse. Now the Pirates are headed to the Superdome as the underdog, and our numbers give them about one chance in five."
 section: opinion
-byline: Brison McPhail, Publisher
+byline: Brison McPhail, Publisher, Sports Editorial
 date: 2026-12-04
 time: 22:40
 updated: 2026-12-04
