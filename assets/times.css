@@ -310,3 +310,8 @@ picture{display:block}
 .fb-band-txt b{font-size:1.12rem}
 .fb-band-btn{flex:0 0 auto;background:#fff;color:#1877f2;font-weight:700;padding:.6rem 1.3rem;border-radius:4px;font-size:1rem}
 @media (max-width:600px){.fb-band-in{flex-wrap:wrap}.fb-band-btn{width:100%;text-align:center}}
+/* Mosquito-and-cane watermark on every article (Brison, Dec. 5, 2026). Sits faintly behind the text only; photos and figures are opaque and cover it, so it never marks someone else's photo or a record. */
+.article-body{position:relative;isolation:isolate}
+.article-body::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:url(/img/brand/mosquito-cane-tile.png) repeat-y;background-position:center 2rem;background-size:min(70%,320px) auto;opacity:.06}
+.article-body figure,.article-body img{position:relative;background:var(--bg)}
+.article-mark{display:block;width:72px;height:auto;margin:1.6rem auto .4rem;opacity:.55}
