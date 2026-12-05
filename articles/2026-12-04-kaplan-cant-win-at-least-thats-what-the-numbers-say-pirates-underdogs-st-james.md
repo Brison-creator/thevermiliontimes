@@ -46,7 +46,7 @@ Seventy-nine years later, the Pirates are heading to the Superdome after beating
 
 But this time, they're the underdogs.
 
-St. James is a football powerhouse. The kind of program parents want their boys playing for. A program with championships, college prospects and a reputation that walks onto the field before the players do.
+St. James is a football powerhouse, a program with a state championship, two straight runner-up finishes and a reputation that walks onto the field before the players do.
 
 The Wildcats beat Jennings 52-20 in the semifinal. They have outscored their three playoff opponents 152 to 34.
 
@@ -72,11 +72,11 @@ Every snap. Every block. Every tackle. Make them earn every inch of that footbal
 
 Believe in the young man standing beside you. Trust your coaches. Trust your preparation.
 
-And to the people of Vermilion Parish, clear your calendars. Put the flags out. Paint the windows. Get to New Orleans. Fill those stands with black and gold and make enough noise that those boys never feel alone.
+And to the people of Vermilion Parish, clear your calendars. Put the flags out. Paint the windows. Get to New Orleans. Fill those stands with black and gold and make enough noise that those young men never feel alone.
 
 This is not the week to be a casual football fan.
 
-This is your town. These are your boys. This is your moment.
+This is your town. These are your young men. This is your moment.
 
 Somewhere in Vermilion Parish, there are likely descendants of those young men who brought home the championship in 1947. Maybe some of them are wearing a Pirates jersey today.
 
@@ -90,7 +90,7 @@ That's what the numbers say.
 
 St. James has the odds. Kaplan has 48 minutes to make them meaningless.
 
-Underdogs, boys. Embrace it.
+Underdogs. Embrace it.
 
 Go give the newspapers something to write about for the next 79 years.
 
