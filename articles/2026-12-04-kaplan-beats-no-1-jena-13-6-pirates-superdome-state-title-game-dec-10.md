@@ -12,6 +12,7 @@ image_credit: "Submitted photo"
 sources:
 - Scoreboard shown in the submitted photograph, Guy Campbell Memorial Stadium, Jena, Dec. 4, 2026 (visitor 13, home 6, fourth quarter, 0:00)
 - The Vermilion Times, "Kaplan Is One Win From the Superdome. The Pirates Go to No. 1 Jena Tonight," Dec. 4, 2026 | https://thevermiliontimes.com/news/kaplan-at-no-1-jena-friday-7pm-semifinal-winner-plays-superdome-dec-10/
+- MaxPreps, Jennings Varsity Football @ St. James game page, final score 52-20, viewed by the publisher Dec. 4, 2026 | https://www.maxpreps.com/la/football/scores/
 - NFHS Network, LHSAA page, listing for the Division III Non-Select championship, checked Dec. 3, 2026 | https://www.nfhsnetwork.com/associations/lhsaa
 ---
 The Kaplan Pirates are going to the Superdome.
@@ -36,7 +37,9 @@ It was the Pirates' first road game of the playoffs. Both earlier games were at 
 
 ## Who they play
 
-The other semifinal was also Friday night: No. 3 Jennings at No. 2 St. James. We do not have that result yet. We will update this story when we do.
+Kaplan plays **No. 2 St. James** for the title. The Wildcats (11-2) beat No. 3 Jennings 52-20 in the other semifinal Friday night, according to MaxPreps's game page. St. James is in its fifth straight semifinal and was the state runner-up in 2023 and 2024, the American Press reported.
+
+[Our odds on the title game](/news/pirates-underdog-superdome-odds-kaplan-title-game-st-james-jennings/): the scoring math gives Kaplan about one chance in five.
 
 ## What we do not know yet
 
