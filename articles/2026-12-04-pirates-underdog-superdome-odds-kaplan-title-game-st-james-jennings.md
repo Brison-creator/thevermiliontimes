@@ -27,7 +27,7 @@ This is for fun and for conversation. It is not betting advice, and we do not pu
 
 **No. 2 St. James (11-2).** The Wildcats beat No. 3 Jennings 52-20 in the other semifinal Friday night, according to MaxPreps's game page.
 
-Before that game, St. James scored 37.9 points a game and gave up 10.9, the best defensive number of the three teams we looked at. By the scoring math, Kaplan has about a **19% chance.** The same math projects a score of about **St. James 28, Kaplan 23.** We did not re-run the math with Friday's 52-20 result, which would make St. James look a little stronger.
+Through the semifinals, St. James scores 39.0 points a game and gives up 11.6, the best defensive number of the teams we looked at. By the scoring math, updated with Friday's results, Kaplan has about a **22% chance.** The same math projects a score of about **St. James 28, Kaplan 23.**
 
 The Wildcats are playing in their fifth straight semifinal and were the state runner-up in 2023 and 2024, the American Press reported.
 
@@ -35,11 +35,10 @@ The Wildcats are playing in their fifth straight semifinal and were the state ru
 
 We took each team's points scored and allowed per game this season, as listed on Prep Redzone, turned them into a win rate with a standard scoring formula, and matched the teams head to head.
 
-- **St. James:** 10-2, scores 37.9 a game, allows 10.9.
-- **Kaplan:** 10-2 before Friday, scores 35.3 a game, allows 18.8.
-- **St. James and Kaplan figures** are through Thursday. Jennings was the other possible opponent before Friday's result.
+- **St. James:** 11-2, scores 39.0 a game, allows 11.6, including the 52-20 semifinal win.
+- **Kaplan:** 11-2, scores 35.0 a game, allows 17.6, including the playoff wins over Vidalia, Green Oaks and Jena.
 
-The numbers have limits. Kaplan's figures are from 8 reported games, not the whole season, and Jena's were from 6. Small samples can swing a lot. The math does not know about injuries, the weather, the crowd or the fact that Kaplan has won close games lately. Treat it as a way to argue with your neighbor, not a forecast.
+The numbers have limits. Kaplan's figures come from 11 reported games, not all 13, and the earlier Jena figures we used came from 6 games. Small samples can swing a lot. The math does not know about injuries, the weather, the crowd or the fact that Kaplan has won close games lately. Treat it as a way to argue with your neighbor, not a forecast.
 
 ## The Pirates were never the longshot until now
 
@@ -53,7 +52,7 @@ So the Pirates have been the better team on paper in each playoff game until now
 
 - **Kaplan has won the close ones.** Its three playoff wins came by 50, 2 and 7.
 - **Defense travels.** Jena had scored 52 and 34 in its first two playoff games. Kaplan held it to six.
-- **One game, one night.** A team with a 19% chance wins about one time in five.
+- **One game, one night.** A team with a 22% chance wins a little more than one time in five.
 
 ## Your turn
 
