@@ -39,6 +39,15 @@ def get(url):
     with urllib.request.urlopen(req, timeout=40) as r:
         return json.load(r)
 
+DAYS = {'Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'}
+def pname(p):
+    n = p['name']
+    return n if n.split()[0] in DAYS else n.lower()
+
+def sentence(t):
+    t = t.strip()
+    return t[:1].upper() + t[1:].lower()
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--dry-run', action='store_true'); a = ap.parse_args()
     now = datetime.datetime.now(ZoneInfo('America/Chicago')); day = now.date()
@@ -46,6 +55,8 @@ def main():
     towns = []
     for name, grid in TOWNS:
         p = get(f'https://api.weather.gov/gridpoints/{grid}/forecast')['properties']['periods']
+        if p and p[0]['name'] == 'Overnight':  # before dawn, lead with today, not the overnight low
+            p = p[1:]
         towns.append((name, p[:2]))
     alerts, seen = [], set()
     for u in ALERTS:
@@ -70,7 +81,7 @@ def main():
     L.append('')
     for name, per in towns:
         for p in per:
-            L.append(f"- **{name}, {p['name'].lower()}:** {p['detailedForecast']}")
+            L.append(f"- **{name}, {pname(p)}:** {p['detailedForecast']}")
     L.append('')
     if alerts:
         L.append('**Weather alerts in effect:**')
@@ -109,7 +120,8 @@ def main():
     L.append('')
     body = '\n'.join(L)
     title = f"Vermilion Morning, {short}: The Weather" + (", Death Notices" if deaths else '') + (" and Spraying" if sprays else '')
-    deck = f"Today's forecast for Abbeville and Kaplan" + (", weather alerts" if alerts else '') + (", death notices" if deaths else '') + (" and mosquito spraying" if sprays else '') + '.'
+    parts = ['the forecast for Abbeville and Kaplan'] + (['a ' + sorted({al['event'] for al in alerts})[0].lower()] if len({al['event'] for al in alerts}) == 1 else (['weather alerts'] if alerts else [])) + (['death notices'] if deaths else []) + (['mosquito spraying'] if sprays else [])
+    deck = 'Today: ' + (parts[0] if len(parts) == 1 else ', '.join(parts[:-1]) + ' and ' + parts[-1]) + '.'
     slug = f"vermilion-morning-{now.strftime('%B-%-d').lower()}-{day.year}"
     card_rel = f"img/social/vermilion-morning-{day.isoformat()}.png"
     fm = [
@@ -127,8 +139,8 @@ def main():
     def row(name, p):
         rain = (p.get('probabilityOfPrecipitation') or {}).get('value')
         if rain: rain = int(round(rain / 10.0) * 10)  # match the NWS text, which rounds to 10s
-        return (f'<div class="row"><div class="n">{p["temperature"]}°</div><div class="t"><b>{html.escape(name)}, {html.escape(p["name"].lower())}</b>'
-                f'<i>{html.escape(p["shortForecast"].replace(" And ", " and ").replace(" Then ", " then "))}' + (f' · {rain}% rain' if rain else '') + '</i></div></div>')
+        return (f'<div class="row"><div class="n">{p["temperature"]}°</div><div class="t"><b>{html.escape(name)}, {html.escape(pname(p))}</b>'
+                f'<i>{html.escape(sentence(p["shortForecast"]))}' + (f' · {rain}% rain' if rain else '') + '</i></div></div>')
     rows = ''.join(row(n, p) for n, per in towns for p in per)
     band = ('ALERT: ' + html.escape(alerts[0]['event'])) if alerts else 'No weather alerts this morning'
     extra = []
@@ -148,8 +160,8 @@ h1{{font-size:96px;line-height:1.02;margin:20px 0 0;letter-spacing:-1px}}h1 span
 <div class="list">{rows}</div><div class="band">{band}</div>
 <div class="foot"><img src="file://{ROOT}/img/brand/horizontal-white.png"><span>Forecast: National Weather Service</span></div></body></html>"""
     cap = [f"VERMILION MORNING, {short.upper()}", '',
-           f"Abbeville today: {ab['shortForecast'].lower()}, high near {ab['temperature']}.",
-           f"Kaplan today: {towns[1][1][0]['shortForecast'].lower()}, high near {towns[1][1][0]['temperature']}."]
+           f"Abbeville {pname(ab)}: {ab['shortForecast'].lower()}, {'high' if ab.get('isDaytime') else 'low'} near {ab['temperature']}.",
+           f"Kaplan {pname(towns[1][1][0])}: {towns[1][1][0]['shortForecast'].lower()}, {'high' if towns[1][1][0].get('isDaytime') else 'low'} near {towns[1][1][0]['temperature']}."]
     if alerts: cap.append('Weather alert: ' + '; '.join(sorted({al['event'] for al in alerts})) + '.')
     if deaths: cap.append(f"Death notices: {', '.join(d['name'] for d in deaths)}.")
     if sprays: cap.append('Mosquito spraying today. Details in the link.')
