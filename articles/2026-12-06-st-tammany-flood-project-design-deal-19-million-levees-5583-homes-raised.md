@@ -5,7 +5,7 @@ section: louisiana
 date: 2026-12-06
 time: 06:20
 image: /img/photos/mandeville-lakefront-lake-pontchartrain-st-tammany.jpg
-image_alt: "People jog along a path beside Lake Pontchartrain on the Mandeville lakefront, under live oak trees"
+image_alt: "People jog along a path beside Lake Pontchartrain on the Mandeville lakefront, with a dog running alongside"
 image_caption: "The lakefront in Mandeville, in St. Tammany Parish, on Lake Pontchartrain. File photo, 2010."
 image_credit: "Infrogmation of New Orleans / Wikimedia Commons, CC BY 3.0"
 image_source: https://commons.wikimedia.org/wiki/File%3AMandeville_Lakefront_joggers.JPG
