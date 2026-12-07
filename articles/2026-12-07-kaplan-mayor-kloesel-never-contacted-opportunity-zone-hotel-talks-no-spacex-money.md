@@ -3,7 +3,7 @@ title: "Kaplan Mayor: Nobody Asked City Hall About Opportunity Zones. He Would H
 deck: "In written answers, Mayor Mike Kloesel says he checked his spam folders for the draft list and found nothing, confirms hotel talks with Pitts West, says Kaplan gets no SpaceX money, and asks for 'a seat at the table.'"
 section: government
 date: 2026-12-07
-time: 17:05
+time: 15:55
 image: /img/photos/kaplan-museum-2018.jpg
 image_alt: Le Musee de la Ville de Kaplan, a blue-gray building with a painted mural and a pink sign, with pickup trucks and cars parked out front
 image_caption: "File photo: Le Musée de la Ville de Kaplan, the town museum, in 2018."

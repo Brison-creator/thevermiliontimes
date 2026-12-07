@@ -3,7 +3,7 @@ title: "SpaceX Posts Two More Pecan Island Jobs, Both About the Steel: Launch Mo
 deck: "The postings went up Monday afternoon and bring the Pecan Island list to 13. They are engineering jobs, not craft jobs, but they are the first to describe the welded steel SpaceX will buy from fabrication shops. No pay is listed."
 section: starbase
 date: 2026-12-07
-time: 16:45
+time: 15:50
 image: /img/photos/starbase-texas-tower-arms-construction-2021.jpg
 image_alt: Workers in hard hats stand beside the huge black steel arms of SpaceX's launch tower as they are assembled on the ground at Starbase, Texas, with cranes behind
 image_caption: "File photo: Crews assemble the launch tower's catch arms at Starbase, Texas, in September 2021. SpaceX has not started building at Pecan Island."
