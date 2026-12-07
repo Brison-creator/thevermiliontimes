@@ -4,7 +4,7 @@ deck: "The owner applied in January 2024, paid $250 and named a contractor. The 
 section: government
 date: 2026-12-04
 time: 12:20
-updated: 2026-12-04
+updated: 2026-12-07
 image: /img/docs/abbeville-rice-mill-demolition-permit-application-2024-01-11.jpg
 image_alt: "A City of Abbeville application for a demolition permit, filled in by hand: address 400 S. Jefferson, dated 1/11/24, applicant and owner Rice Quarter LLC of Erath, demolition to be done by a contractor named IOS, commercial, structure described as old rice storage bins, six improvements to be demolished, and no new structure planned. Three phone numbers are blacked out."
 image_caption: "The application for a demolition permit at the old rice mill, dated Jan. 11, 2024. We blacked out the phone numbers."
@@ -16,11 +16,14 @@ sources:
 - Sarah Alpough, Director of Revenue, Regulatory Codes & Permits, City of Abbeville, emails to The Vermilion Times, Dec. 4, 2026
 - City of Abbeville, list of building permits issued March 1 to Dec. 4, 2026
 - Louisiana Department of Environmental Quality, emails to The Vermilion Times, Dec. 4, 2026
+- Greg Langley, communications director, Louisiana Department of Environmental Quality, written answers to The Vermilion Times, Dec. 7, 2026
 - U.S. Environmental Protection Agency, "EPA Announces $6.8 Million in Brownfield Grant Funding to Assess and Cleanup Communities Across Louisiana," May 19, 2025 | https://www.epa.gov/newsreleases/epa-announces-68-million-brownfield-grant-funding-assess-and-cleanup-communities
 - Louisiana Secretary of State, business filing record for IOS Energy Services, LLC, read Dec. 4, 2026
 - Louisiana Board of Ethics, personal financial disclosure statement of Earl A. Landry Jr. for 2023, filed May 14, 2024 | https://ethics.la.gov/PFDisclosure/PFD24006174/EthicsDisclosureDownload.pdf
 - The Vermilion Times, "The Old Rice Mill Is Why Downtown Abbeville Got Its Tax Zone," Dec. 3, 2026 | https://thevermiliontimes.com/news/abbeville-rice-mill-demolition-photos-opportunity-zone-reason-permits-who-paid/
 ---
+**Update, Monday, Dec. 7:** The state's environmental agency answered our asbestos questions in writing. Greg Langley, communications director for the Louisiana Department of Environmental Quality, wrote that asbestos notices for the site were filed on Dec. 18, 2023, that the material was removed, and that a follow-up inspection "found no remaining Asbestos Containing Material." A notice saying so was filed May 30, 2024. The department found no complaints about the site in its records. Details are under "What the state says about asbestos," below.
+
 A reader asked this week whether anyone pulled a permit before heavy equipment went to work at the old rice mill in Abbeville.
 
 The city's answer is no. The owner applied almost two years before the reader's photos, but the city says it never issued a permit.
@@ -85,9 +88,18 @@ The plan to turn the mill into a hotel is the reason One Acadiana gave for recom
 
 The city's permits director, Sarah Alpough, wrote Friday: "We have not received any inquiry this year from an Opportunity Zone fund or investor."
 
+## What the state says about asbestos
+
+We asked the Louisiana Department of Environmental Quality three questions on Dec. 4. Langley answered Monday, Dec. 7. The department's file for the site is under the name Rice Quarter LLC.
+
+- **Were asbestos notices filed?** Yes. Langley wrote that the notices the state requires before demolition or renovation, called AAC-2 forms, "were submitted for known/assumed Asbestos present on 12/18/2023." That is about three weeks before the owner applied to the city. He wrote that the department then issued 22 numbered forms it calls ADVFs, and that the abatement company listed was Pipeline Solutions LLC.
+- **Was the site inspected for asbestos first?** Yes, according to Langley: "An inspection was conducted prior to these AAC2 submittals." After the removal work, he wrote, a firm named 8 Alpha Personnel and Environmental inspected and "found no remaining Asbestos Containing Material." A form the department calls a negative declaration was submitted on May 30, 2024.
+- **Any complaints?** "We did not find any complaints submitted in EDMS for the site," Langley wrote. EDMS is the department's public document system.
+
+Every date in the state's answer is from late 2023 or the first half of 2024. The answer does not list a filing from 2026, the year of the reader's photos, and it does not say whether one would have been needed after the 2024 declaration. We have not yet read the full file ourselves; the department says it is public in its online system.
+
 ## Still open
 
-- **The state.** The Louisiana Department of Environmental Quality told us Friday that its records on the site are public in its online document system. Its communications director, Greg Langley, wrote: "I will see if I can find an answer to your inquiry about the demolition and get back to you when I find out something." We asked for any asbestos notice or survey.
 - **The contractor.** The form says only "IOS," and two companies fit. Louisiana Secretary of State records list IOS Energy Services, LLC, of Erath, registered in April 2023 and dissolved in November 2024. Its street address and post office box are the two addresses on the application, and its only listed member is Earl Landry. Separately, in his state financial disclosure for 2023, filed in May 2024, Landry reported owning 70% of Industrial & Oilfield Services, Inc., an oilfield services company with the same post office box. We do not know which one the application meant, or whether the contractor is still in business. The form does not give the contractor's full name, so we have asked the city to confirm it.
 - **The 2026 work.** The city says it issued no demolition permit and has no other information on the property. That does not tell us who did the work in the reader's photos or what it covered. We have asked the city to confirm whether it has any record of a Historic District Commission vote, any 2026 permit, or the contractor's full name.
 - **The Acadiana Planning Commission** has not yet answered what it has spent at the mill under the federal grant.

@@ -4,7 +4,7 @@ deck: "The group that picked Acadiana's tracts says it looked at Kaplan, knew of
 section: government
 date: 2026-12-03
 time: 16:40
-updated: 2026-12-04
+updated: 2026-12-07
 image: /img/photos/kaplan-left-off-opportunity-zone-list-graphic.jpg
 image_alt: "A dark graphic headed Why Kaplan was left out. It lists five numbers: 7 Vermilion tracts qualified, 32.5 percent poverty rate in Kaplan, 0 requests for Kaplan, 4 people in the parish got the draft, and 10 years the list is locked. A red band at the bottom reads Senator: neither I nor my office was consulted"
 image_caption: "What the records and the written answers show."
@@ -200,7 +200,7 @@ Breaux said being left off does not close a door. "A tract that was not designat
 ## What we still do not know
 
 - **What the state did.** The Times sent Louisiana Economic Development the same questions on Dec. 1. It has not answered.
-- **What Kaplan City Hall knew.** The city's website offers only a web form, and the Times has not yet reached the mayor's office with these questions. If you work at City Hall, write to news@thevermiliontimes.com.
+- **What Kaplan City Hall knew.** Answered Dec. 7: Mayor Mike Kloesel wrote that neither he nor any council member was contacted, and that he found no email about the draft. [His answers are here.](/news/kaplan-mayor-kloesel-never-contacted-opportunity-zone-hotel-talks-no-spacex-money/)
 - **Where the rice mill hotel stands.** It is the reason One Acadiana gave for recommending central Abbeville again, a tract that has been an Opportunity Zone since 2018. The Times has asked the Assessor and the Sheriff for the tax records on the property.
 - **Why UL asked for Pecan Island.** See above.
 
