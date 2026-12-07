@@ -1,6 +1,6 @@
 ---
-title: "Vermilion Voted Down a New Form of Parish Government in 2006. Six Police Jurors Have Served About 19 Years or More"
-deck: "A home rule charter lost 60% to 40%. Police jurors have no term limits, and a charter is the main way a parish can set its own. Here is what the record shows and how voters could bring it back."
+title: "Vermilion Parish Voters Rejected a Home Rule Charter in 2006. Here Is What the Record Shows"
+deck: "The charter lost 60% to 40%. We also list when each current police juror was first elected and how a parish adopts a charter under state law."
 section: government
 date: 2026-12-06
 time: 18:55
@@ -19,7 +19,7 @@ sources:
 - Louisiana Revised Statutes 33:1221.2, Lincoln Parish term limits | https://legis.la.gov/legis/Law.aspx?d=88686
 - The Vermilion Times, "14 Seats, Five Contested Races: What It Takes to Run for Vermilion Parish Police Jury in 2027," Dec. 5, 2026 | https://thevermiliontimes.com/news/14-seats-five-contested-races-how-to-run-vermilion-parish-police-jury-2027/
 ---
-Twenty years ago, Vermilion Parish voters were asked to replace the Police Jury with a new form of government. They said no.
+Twenty years ago, Vermilion Parish voters were asked to adopt a home rule charter. They turned it down.
 
 On **Sept. 30, 2006**, a home rule charter written by a parish charter commission was on the ballot. It lost **6,615 to 4,370**, or **60.2% to 39.8%**, according to the Secretary of State's returns.
 
@@ -56,21 +56,19 @@ The election returns show when most current jurors first won a contested race. J
 | 5 | Liz Touchet | Not confirmed |
 | 14 | Chad Vallo, president | Not confirmed |
 
-**Six of the 14 have served about 19 years or more.** Five of them first won in the 2007 elections. Poche' was first elected in 1999, seven years before the charter vote.
+Six of the 14 first won their seats in 2007 or earlier.
 
 We have asked the Police Jury for the start dates we could not confirm.
 
-## No term limits
+## Terms
 
 State law gives police jurors four-year terms and sets no limit on how many they can serve.
 
 Voters in a police jury parish can't add term limits on their own. The Legislature first has to pass a law for that one parish, and then local voters must approve it. The only such law we found is for Lincoln Parish, passed in 1991.
 
-A home rule charter is different. A parish can write term limits into its charter, along with how its government is organized.
+Parishes with home rule charters set their own rules on terms in the charter.
 
-In the 2023 election, nine of Vermilion's 14 jury seats had only one candidate.
-
-## How voters could bring it back
+## How a parish adopts a charter
 
 A charter can start in two ways under the state constitution and R.S. 33:1395:
 
@@ -81,7 +79,7 @@ Either way, the commission writes a charter, and it takes effect only if **a maj
 
 ## What we asked
 
-We asked the Police Jury for any records of the 2006 charter commission and the charter itself, the start dates we could not confirm, and comment from Juror Poche', the longest-serving member. We will add their answers.
+We asked the Police Jury for any records of the 2006 charter commission and the charter itself, the start dates we could not confirm, and comment from Juror Poche', the longest-serving member, on the 2006 effort. We will add their answers.
 
 *Do you remember the 2006 charter vote, or have a copy of the charter? Email news@thevermiliontimes.com.*
 
