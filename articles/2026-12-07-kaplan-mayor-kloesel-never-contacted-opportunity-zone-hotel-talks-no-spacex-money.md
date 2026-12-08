@@ -5,7 +5,7 @@ section: government
 date: 2026-12-07
 time: 15:55
 image: /img/photos/kaplan-mayor-mike-kloesel-city-portrait.jpg
-image_alt: Portrait of Kaplan Mayor Mike Kloesel, smiling, wearing round glasses and a dark suit
+image_alt: Portrait of Kaplan Mayor Mike Kloesel, smiling, wearing round glasses, a dark suit and a red tie
 image_caption: "Kaplan Mayor Mike Kloesel, in his portrait on the City of Kaplan's website."
 image_credit: "Photo: City of Kaplan"
 image_source: https://www.kaplanla.com/
