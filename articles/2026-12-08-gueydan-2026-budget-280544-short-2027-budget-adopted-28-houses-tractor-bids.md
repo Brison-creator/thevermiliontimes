@@ -82,6 +82,6 @@ The meeting ended at 7:05 p.m.
 
 ## What we asked
 
-On Dec. 5 the Times asked the town clerk for the two budget ordinances, the votes, and whether moving utility money to cover payroll and bills is a regular, budgeted practice. The minutes answer the first two. We are still asking about the third, and about what drove utility costs up this year. We will report what the town says.
+On Dec. 5 the Times asked the town clerk for the two budget ordinances, the votes, and whether moving utility money to cover payroll and bills is a regular, budgeted practice. The minutes answer the first two. The third is still open; we asked for a reply by Wednesday. We will report what the town says.
 
 *The Times reads every record the Town of Gueydan posts, because the town's own paper is gone. Live in Gueydan and want to report for us? [Tell us here](/send-news/#write).*
