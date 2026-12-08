@@ -4,6 +4,7 @@ deck: "The state planned to shut the Humble Canal pontoon bridge on LA 3147 on J
 section: starbase
 date: 2026-12-08
 time: 06:40
+featured: yes
 image: /img/photos/mallards-in-flight-edouard-garner-pexels.jpg
 image_alt: A male mallard with a green head and a brown female mallard take off low over blue water, with a dead tree behind them
 image_caption: "File photo: a pair of mallards takes flight. The picture was not taken at Pecan Island."
