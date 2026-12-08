@@ -4,6 +4,7 @@ deck: "The School Board and the Police Jury each got about $16 million, the Sher
 section: government
 date: 2026-12-03
 time: 11:46
+updated: 2026-12-08
 image: /img/photos/local-sales-tax-who-got-it-graphic.jpg
 image_alt: "A dark graphic headed You paid 54.4 million dollars in local sales tax, listing 16.4 million to the School Board, 15.8 million to the Police Jury, 7.9 million to the Sheriff, 6.2 million to the City of Abbeville, 5.9 million to two hospital districts and 3.4 million to five smaller towns"
 image_caption: "Where the parish's local sales tax went in the year that ended June 30, 2025, from the School Board's audit."
@@ -12,6 +13,7 @@ sources:
 - Vermilion Parish School Board, Financial Report for the year ended June 30, 2025, "Schedule of Collections, Distributions, and Costs of Collection" and Note 10 (filed with the Louisiana Legislative Auditor) | https://lla.la.gov/publicreports.nsf/0/fa64ff8cbb98a0c786258d7e00745929/$file/00009884.pdf
 - City of Abbeville, Financial Report for the year ended Dec. 31, 2025 (sales tax revenue; Note 12) | https://lla.la.gov/publicreports.nsf/0/d9eb3f5eda985d0086258e1a005c06bc/$file/0000ad39.pdf
 - Louisiana Association of Tax Administrators, Vermilion Parish rate table, checked Dec. 3, 2026 | https://lataonline.org/for-taxpayers/city-to-parish-index/vermilion/
+- Nelwyn Soirez, Sales Tax Collector, Vermilion Parish School Board, email to The Vermilion Times, Dec. 7, 2026
 - Tax Foundation, "State and Local Sales Tax Rates, Midyear 2026," July 6, 2026 | https://taxfoundation.org/data/all/state/2026-sales-tax-rates-midyear/
 - The Vermilion Times, "SpaceX's Deal Is Like 130 Walmarts Paying Property Tax on Pecan Island Marsh," Nov. 30, 2026 (parish-wide property tax levy, from the Assessor) | https://thevermiliontimes.com/news/abbeville-walmart-property-tax-191000-assessor-records-spacex-25-million/
 ---
@@ -86,5 +88,13 @@ Shoppers pay sales tax at the register. The store collects it and sends it in. W
 ## What we asked for
 
 We did not ask the tax office for any one business's returns. We asked it Thursday for three years of totals, for the share collected inside Abbeville and for totals by type of store, if it can release them. We will publish what it sends.
+
+**Update, Dec. 8:** The parish's sales tax collector, Nelwyn Soirez of the School Board's sales tax office, answered by email on Dec. 7. Three things from her reply:
+
+- **Groceries are taxed in full.** "Food is taxed at the regular rate in Vermilion Parish," she wrote. That was her answer when we asked whether any local body exempts food bought for home use.
+- **No totals by type of store.** "We do not have information by business category at this time," she wrote.
+- **Monthly totals are public.** She said each month's collections for every taxing body are in a sales tax report attached to the agenda of each regular School Board meeting, under "Information and Advisory Report," on the board's [School Board Central page](https://www.vpsb.net/page/school-board-central).
+
+We have not been able to open those monthly reports yet. When we do, we will add up the last three years and publish the totals.
 
 *Got a question about where your tax money goes? Send it to news@thevermiliontimes.com. This story started with one.*
