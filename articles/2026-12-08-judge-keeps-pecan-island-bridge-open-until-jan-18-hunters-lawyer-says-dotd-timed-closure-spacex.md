@@ -4,10 +4,11 @@ deck: "The state planned to shut the Humble Canal pontoon bridge on LA 3147 on J
 section: starbase
 date: 2026-12-08
 time: 06:40
-image: /img/photos/pecan-island-freshwater-city-road-gate-publisher-submitted.jpg
-image_alt: A man in a black cap, sunglasses and a black T-shirt leans on a long metal gate across a gravel road. A sign on the gate reads Private Property, No Trespassing. Behind it are marsh grass, a shrimp boat, a white truck and an excavator under a blue sky
-image_caption: "File photo: Brison McPhail, publisher of The Vermilion Times, at the gate at the end of Freshwater City Road (LA 3147) at Pecan Island. The Humble Canal pontoon bridge is the only road to this end of the highway."
-image_credit: "Photo: Kristi McPhail"
+image: /img/photos/mallards-in-flight-edouard-garner-pexels.jpg
+image_alt: A male mallard with a green head and a brown female mallard take off low over blue water, with a dead tree behind them
+image_caption: "File photo: a pair of mallards takes flight. The picture was not taken at Pecan Island."
+image_credit: "Photo: Edouard Garner / Pexels"
+image_source: https://www.pexels.com/@edouard-garner-3026879/
 sources:
 - Law Office of Shane E. Romero, news release, "Court Blocks Closure of Pecan Island Pontoon Bridge Through January 18, 2027," Dec. 7, 2026, emailed to news outlets including The Vermilion Times
 - Joint Stipulation of Facts, Romero et al. v. State of Louisiana et al., 15th Judicial District Court, Vermilion Parish, Docket No. C-118292 (unsigned copy provided by the plaintiffs' attorney, Dec. 7, 2026) | https://thevermiliontimes.com/docs/2026-12-07-romero-v-state-joint-stipulation-of-facts.pdf
