@@ -4,11 +4,11 @@ deck: "In written answers, Mayor Mike Kloesel says he checked his spam folders f
 section: government
 date: 2026-12-07
 time: 15:55
-image: /img/photos/kaplan-museum-2018.jpg
-image_alt: Le Musee de la Ville de Kaplan, a blue-gray building with a painted mural and a pink sign, with pickup trucks and cars parked out front
-image_caption: "File photo: Le Musée de la Ville de Kaplan, the town museum, in 2018."
-image_credit: "Photo: Sonia Regina Bordin Aykroyd, CC BY-SA 4.0"
-image_source: https://commons.wikimedia.org/wiki/File:Le_Musee_de_La_Ville_de_Kaplan.jpg
+image: /img/photos/kaplan-mayor-mike-kloesel-city-portrait.jpg
+image_alt: Portrait of Kaplan Mayor Mike Kloesel, smiling, wearing round glasses and a dark suit
+image_caption: "Kaplan Mayor Mike Kloesel, in his portrait on the City of Kaplan's website."
+image_credit: "Photo: City of Kaplan"
+image_source: https://www.kaplanla.com/
 disclosure: "Disclosure: Brison McPhail, publisher of The Vermilion Times, also owns Rocket Farm, an RV park in development in Kaplan. After the Times first reported on Pitts West Investments' hotel plans, he contacted Pitts West Investments, as a landowner, about a possible business relationship."
 sources:
 - Mayor Mike Kloesel, City of Kaplan, written answers to The Vermilion Times, Dec. 7, 2026
