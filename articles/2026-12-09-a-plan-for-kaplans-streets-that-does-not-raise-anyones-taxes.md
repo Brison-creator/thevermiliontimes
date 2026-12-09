@@ -19,7 +19,7 @@ Nobody is coming with a check. So here is Kaplan's plan to succeed. Four moves.
 
 A rocket site sells nothing at a register. But the SpaceX deal has a goal of 3,000 workers by year ten, and workers buy gas, lunch, tires and tools. Kaplan gets its penny only when they buy inside Kaplan.
 
-## 1. Grow the city
+## 1. Annex now
 
 A gas station built just outside the city limits pays Kaplan nothing. Its customers still drive Kaplan's streets.
 
@@ -55,6 +55,12 @@ Parishes already do this with oil and pipeline contractors. Kaplan should have i
 Put it all on a phone. One app, or one web page, where a contractor can get a truck permit, post a bond, apply for a business license and pay, in five minutes.
 
 The parish already takes building permits online. A town that is easy to do business with gets the business.
+
+## Not only Kaplan
+
+Gueydan, Erath, Maurice and Delcambre can run the same play. The district law covers every town in Louisiana. So does the power to annex land and to post weight limits on town streets.
+
+The levers are already there. Let's pull them.
 
 ## The clock
 
