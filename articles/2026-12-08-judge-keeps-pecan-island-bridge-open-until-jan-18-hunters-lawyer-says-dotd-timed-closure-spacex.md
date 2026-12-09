@@ -4,12 +4,12 @@ deck: "The state planned to shut the Humble Canal pontoon bridge on LA 3147 on J
 section: starbase
 date: 2026-12-08
 time: 06:40
+updated: 2026-12-08
 featured: yes
-image: /img/photos/mallards-in-flight-edouard-garner-pexels.jpg
-image_alt: A male mallard with a green head and a brown female mallard take off low over blue water, with a dead tree behind them
-image_caption: "File photo: a pair of mallards takes flight. The picture was not taken at Pecan Island."
-image_credit: "Photo: Edouard Garner / Pexels"
-image_source: https://www.pexels.com/@edouard-garner-3026879/
+image: /img/photos/humble-canal-pontoon-bridge-la-3147-roadway-mcphail.jpg
+image_alt: A concrete roadway with gray barriers on both sides runs onto a low floating steel bridge span, with steel towers at each end, a white bridge tender's house on stilts and marsh beyond, under a partly cloudy sky
+image_caption: "The pontoon bridge that carries LA 3147 over the Humble Canal near Pecan Island, photographed in fall 2026. The dark section in the middle is the floating steel span."
+image_credit: "Photo: Brison McPhail / The Vermilion Times"
 sources:
 - Law Office of Shane E. Romero, news release, "Court Blocks Closure of Pecan Island Pontoon Bridge Through January 18, 2027," Dec. 7, 2026, emailed to news outlets including The Vermilion Times
 - Joint Stipulation of Facts, Romero et al. v. State of Louisiana et al., 15th Judicial District Court, Vermilion Parish, Docket No. C-118292 (unsigned copy provided by the plaintiffs' attorney, Dec. 7, 2026) | https://thevermiliontimes.com/docs/2026-12-07-romero-v-state-joint-stipulation-of-facts.pdf
@@ -24,6 +24,8 @@ The pontoon bridge that carries LA 3147 over the Humble Canal near Pecan Island 
 Shane Romero, a New Iberia attorney who is also one of the five plaintiffs, said in a news release that Judge Thomas R. Duplantier of the 15th Judicial District Court ruled from the bench Monday, Dec. 7, and barred the Louisiana Department of Transportation and Development from closing the bridge before **Jan. 18, 2027**.
 
 The Times has not seen a written order. The account of what the judge said comes from the hunters' side. We asked DOTD and SpaceX on Tuesday morning for their response and will add it when it comes.
+
+[[img: /img/photos/humble-canal-pontoon-bridge-la-3147-side-mcphail.jpg | A low floating bridge span seen from the side, with a steel tower holding cables, a wooden fender lined with dark water birds, a shrimp boat with green nets tied up in the canal and marsh behind | The bridge from the side in fall 2026. The wooden fender in the canal guides boats past the floating span. Photo: Brison McPhail / The Vermilion Times.]]
 
 What the Times can report from the court file is this: the state itself agreed, in writing, that the closure date was chosen with SpaceX's construction schedule in mind.
 
@@ -77,6 +79,8 @@ Romero also sent the briefs the three defendants filed before the hearing. In th
 ## What it means on the road
 
 If the ruling stands as described, the bridge stays open to vehicles under 5 tons through Jan. 17. A six-week closure starting Jan. 18 would run to about March 1. During past repair closures, in 2022 and 2024, DOTD said emergency vehicles could not reach the area and there was no detour, the stipulation says. The 2022 job was announced as three weeks and took about eight.
+
+**Update, Dec. 8, evening:** The court papers do not say what will be repaired, who the contractor is or who is paying. The Times filed a public records request with DOTD on Tuesday night for the scope of work, the contract and the source of funds, including any agreement for a private party to pay part of the cost. We will report what the records show.
 
 DOTD has not announced a new closure date. Anyone with property, a camp or work south of the Humble Canal should watch for the department's notice.
 
