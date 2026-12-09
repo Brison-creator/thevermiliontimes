@@ -61,6 +61,7 @@ They say a rising tide lifts all boats. Kaplan's is still tied to the dock.
 
 - **Part 1:** $800 Million. Kaplan's Cut: Zero. (this one)
 - **Part 2:** [Five Cents Leave Kaplan. One Stays.](/news/when-you-buy-something-in-kaplan-where-does-the-tax-go/)
-- Parts 3 and 4 are coming.
+- **Part 3:** [Kaplan's Plan to Succeed](/news/a-plan-for-kaplans-streets-that-does-not-raise-anyones-taxes/)
+- **Part 4:** [One Dime on Every Hundred Dollars](/news/one-small-change-the-state-could-make-for-towns-near-the-plant/)
 
-*Brison McPhail owns Rocket Farm, a business on land outside the Kaplan city limits, and wrote a sales-tax district plan for Kaplan that later parts of this series describe. He sent it to the mayor as a private citizen, not on behalf of this newspaper.*
+*Brison McPhail owns Rocket Farm, a business on land outside the Kaplan city limits, and wrote the sales-tax district plan described in this series. He sent it to the mayor as a private citizen, not on behalf of this newspaper.*
