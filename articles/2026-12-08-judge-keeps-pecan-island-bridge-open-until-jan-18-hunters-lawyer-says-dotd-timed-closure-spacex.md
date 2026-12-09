@@ -5,7 +5,6 @@ section: starbase
 date: 2026-12-08
 time: 06:40
 updated: 2026-12-08
-featured: yes
 image: /img/photos/humble-canal-pontoon-bridge-la-3147-roadway-mcphail.jpg
 image_alt: A concrete roadway with gray barriers on both sides runs onto a low floating steel bridge span, with steel towers at each end, a white bridge tender's house on stilts and marsh beyond, under a partly cloudy sky
 image_caption: "The pontoon bridge that carries LA 3147 over the Humble Canal near Pecan Island, photographed in fall 2026. The dark section in the middle is the floating steel span."
