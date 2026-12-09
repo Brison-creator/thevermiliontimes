@@ -61,4 +61,4 @@ Untie it.
 - **Part 3:** [Kaplan's Plan to Succeed](/news/a-plan-for-kaplans-streets-that-does-not-raise-anyones-taxes/)
 - **Part 4:** One Dime on Every Hundred Dollars (this one)
 
-*Brison McPhail owns Rocket Farm, a business on land outside the Kaplan city limits, and wrote the sales-tax district plan described in this series. He sent it to the mayor as a private citizen, not on behalf of this newspaper.*
+*Brison McPhail owns land outside the Kaplan city limits, where he plans to build a business called Rocket Farm. It is not built or open. He wrote the sales-tax district plan described in this series. He sent it to the mayor as a private citizen, not on behalf of this newspaper.*
