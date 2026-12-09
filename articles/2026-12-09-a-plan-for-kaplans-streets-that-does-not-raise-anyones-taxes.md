@@ -71,7 +71,7 @@ No growth, no fund. The state can say no. Moves 1, 3 and 4 were not in the packe
 ## The series
 
 - **Part 1:** [$800 Million. Kaplan's Cut: Zero.](/news/spacex-will-pay-800-million-here-kaplan-gets-none-of-it-here-is-why/)
-- **Part 2:** [Five Cents Leave Kaplan. One Stays.](/news/when-you-buy-something-in-kaplan-where-does-the-tax-go/)
+- **Part 2:** [$4 Million Out of Kaplan. A Dime on the Dollar Back.](/news/when-you-buy-something-in-kaplan-where-does-the-tax-go/)
 - **Part 3:** Kaplan's Plan to Succeed (this one)
 - **Part 4:** [One Dime on Every Hundred Dollars](/news/one-small-change-the-state-could-make-for-towns-near-the-plant/)
 

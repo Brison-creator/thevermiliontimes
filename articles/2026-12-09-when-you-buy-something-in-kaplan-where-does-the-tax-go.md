@@ -1,5 +1,5 @@
 ---
-title: "Five Cents Leave Kaplan. One Stays."
+title: "$4 Million Out of Kaplan. A Dime on the Dollar Back."
 deck: "Part 2 of 4. Follow one dollar spent in Kaplan, and see how little of it comes back."
 section: opinion
 date: 2026-12-09
@@ -55,14 +55,14 @@ Can't. Louisiana already has the highest sales tax of any state, and Kaplan is a
 
 ## The point
 
-Five cents leave. One stays. That is the game Kaplan is playing.
+Four million dollars out. A dime on the dollar back. That is the game Kaplan is playing.
 
 **Next: how to change the game.**
 
 ## The series
 
 - **Part 1:** [$800 Million. Kaplan's Cut: Zero.](/news/spacex-will-pay-800-million-here-kaplan-gets-none-of-it-here-is-why/)
-- **Part 2:** Five Cents Leave Kaplan. One Stays. (this one)
+- **Part 2:** $4 Million Out of Kaplan. A Dime on the Dollar Back. (this one)
 - **Part 3:** [Kaplan's Plan to Succeed](/news/a-plan-for-kaplans-streets-that-does-not-raise-anyones-taxes/)
 - **Part 4:** [One Dime on Every Hundred Dollars](/news/one-small-change-the-state-could-make-for-towns-near-the-plant/)
 
