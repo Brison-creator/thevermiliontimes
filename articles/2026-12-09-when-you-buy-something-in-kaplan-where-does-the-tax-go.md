@@ -1,5 +1,5 @@
 ---
-title: "$4 Million Out of Kaplan. A Dime on the Dollar Back."
+title: "$4 Million Out of Kaplan. Pennies on the Dollar Back."
 deck: "Part 2 of 4. Follow one dollar spent in Kaplan, and see how little of it comes back."
 section: opinion
 date: 2026-12-09
@@ -39,7 +39,7 @@ I read the city's audit. I counted only the state's own money, not federal dolla
 
 The answer: between **$93,000 and $390,000.**
 
-Four million out. A dime on the dollar back, at best.
+Four million out. Two cents on the dollar back if you count it tight. A dime if you count everything. Call it a nickel.
 
 The only thing about a small town that registers with the state is its cash register.
 
@@ -55,14 +55,14 @@ Can't. Louisiana already has the highest sales tax of any state, and Kaplan is a
 
 ## The point
 
-Four million dollars out. A dime on the dollar back. That is the game Kaplan is playing.
+Four million dollars out. Pennies on the dollar back. That is the game Kaplan is playing.
 
 **Next: how to change the game.**
 
 ## The series
 
 - **Part 1:** [$800 Million. Kaplan's Cut: Zero.](/news/spacex-will-pay-800-million-here-kaplan-gets-none-of-it-here-is-why/)
-- **Part 2:** $4 Million Out of Kaplan. A Dime on the Dollar Back. (this one)
+- **Part 2:** $4 Million Out of Kaplan. Pennies on the Dollar Back. (this one)
 - **Part 3:** [Kaplan's Plan to Succeed](/news/a-plan-for-kaplans-streets-that-does-not-raise-anyones-taxes/)
 - **Part 4:** [One Dime on Every Hundred Dollars](/news/one-small-change-the-state-could-make-for-towns-near-the-plant/)
 

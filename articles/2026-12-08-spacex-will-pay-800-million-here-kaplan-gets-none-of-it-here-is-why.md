@@ -60,7 +60,7 @@ They say a rising tide lifts all boats. Kaplan's is still tied to the dock.
 ## The series
 
 - **Part 1:** $800 Million. Kaplan's Cut: Zero. (this one)
-- **Part 2:** [$4 Million Out of Kaplan. A Dime on the Dollar Back.](/news/when-you-buy-something-in-kaplan-where-does-the-tax-go/)
+- **Part 2:** [$4 Million Out of Kaplan. Pennies on the Dollar Back.](/news/when-you-buy-something-in-kaplan-where-does-the-tax-go/)
 - **Part 3:** [Kaplan's Plan to Succeed](/news/a-plan-for-kaplans-streets-that-does-not-raise-anyones-taxes/)
 - **Part 4:** [One Dime on Every Hundred Dollars](/news/one-small-change-the-state-could-make-for-towns-near-the-plant/)
 
