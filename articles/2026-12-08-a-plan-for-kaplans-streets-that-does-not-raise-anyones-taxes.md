@@ -1,6 +1,6 @@
 ---
-title: "A Plan for Kaplan's Streets That Does Not Raise Anyone's Taxes"
-deck: "Part 3 of 4. A district, a savings fund for streets, a date to remember, and one way to make the town a little bigger. The plan the publisher sent the mayor, step by step."
+title: "Nobody Is Coming With a Check. Here Is the Play."
+deck: "Part 3 of 4. Four steps, no new tax and a deadline: the plan the publisher sent Kaplan's mayor."
 section: opinion
 date: 2026-12-08
 time: 20:28
@@ -13,94 +13,57 @@ sources:
 - City of Kaplan, audited financial report for the year ended June 30, 2025, filed with the Louisiana Legislative Auditor
 - The Vermilion Times, "The First $20 Million From SpaceX Is Already Here. The Sheriff's Records Show Who Got It," Dec. 1, 2026, with the Sheriff's distribution summary and the lease | https://thevermiliontimes.com/news/first-20-million-from-spacex-already-paid-sheriff-records-show-who-got-it/
 ---
-*By Brison McPhail, Publisher*
+*By Brison McPhail, Publisher. This is opinion. The numbers are from public records.*
 
-This is my opinion. The numbers are from public records. The links are at the bottom.
+Nobody is coming with a check. So here is the play.
 
-In the first two parts I explained two things. Kaplan gets none of the SpaceX money. And when you shop in Kaplan, the town keeps only one cent of the tax.
+A rocket site sells nothing at a register. But the SpaceX deal has a goal of 3,000 workers by year ten, and workers buy gas, lunch, tires and tools.
 
-Today is the good news. There is something Kaplan can do about it, and it does not raise anyone's taxes.
+Kaplan gets its penny only when they buy inside Kaplan.
 
-## Why a rocket site does not help the town's budget
+## The plan
 
-A store collects sales tax every time it sells something. A rocket site does not sell anything to shoppers. So it does not add to Kaplan's sales tax.
+I sent this to Mayor Mike Kloesel on Dec. 8, as a private citizen. It is his and the council's to use or toss.
 
-What it does bring is people. The SpaceX deal has a goal of 3,000 workers by the tenth year. Those workers will buy gas, lunch, groceries, tires and tools.
+1. **Draw a district.** State law lets the council do it with a vote.
+2. **Mark today's sales tax.** That is the starting line.
+3. **Bank everything above the line.** Streets and drainage only.
+4. **Ask the state to match it.**
 
-Here is the key idea. **Kaplan only gets its one cent when people buy those things inside Kaplan.**
+No new tax. Nobody pays a penny more.
 
-## The plan I sent the mayor
+## What it is worth
 
-On Dec. 8 I sent Mayor Mike Kloesel a packet. I am not a city official. I sent it as a person who cares about the town. He and the council can use it, change it or throw it away.
+- Sales up 25%: about **$436,000 a year** with a state match
+- Sales up 50%: about **$872,000 a year**
 
-Here is the plan in plain words.
+That second number is twice what the town spends on streets today.
 
-**Step 1. Draw a district.** State law lets a city draw a line around an area and call it an economic development district. The city council votes on it. No new office is needed.
+## The clock
 
-**Step 2. Write down today's number.** The city writes down how much sales tax it collects now. Call that the starting line.
+SpaceX wants to start building March 1, 2027.
 
-**Step 3. Save the extra.** When new people come and sales go up, the city collects more than the starting line. All of that extra money goes into a special fund. The fund can only be used for streets and drainage.
+Vote before **June 30, 2027** and the starting line is set before the boom. Wait, and the town gives away year one.
 
-Nobody pays a higher tax. The plan only decides what happens to the new money.
+## Move the line
 
-**Step 4. Ask the state to match it.** The same law lets the state add some of its own extra sales tax to the fund. The state can match what the city puts in. Three state groups have to approve it, so the city has to ask.
+A gas station built just outside the city limits pays Kaplan nothing. Its customers still drive Kaplan's streets.
 
-## What it could add up to
+The land along LA 35 and LA 14 is where the building will happen. Bring it into the city now. It is far easier before anything is built.
 
-Here is an example.
+Fair warning: my own land is outside the city limits near Kaplan, so I have a stake in that one.
 
-- If sales in Kaplan grow by one-fourth, the city gets about $218,000 more a year. If the state matches it, the fund gets about $436,000 a year.
-- If sales grow by half, the fund could get about $872,000 a year. That is about twice what Kaplan spends on streets now, on top of what it already spends.
+## The fine print
 
-## Why the date matters
+No growth, no fund. The state can say no. The city attorney checks it all first.
 
-The starting line is set by the city's last full budget year. The city's budget year ends every June 30.
-
-SpaceX has said it wants to start building roads and a wharf on March 1, 2027.
-
-If the council votes before June 30, 2027, the starting line is from before the building starts. Then all the new sales count as extra.
-
-If the council waits, the starting line will already include some of the new sales. The fund would get less.
-
-## One more thing the town can ask for
-
-The Police Jury gets about $11 million a year from SpaceX. Kaplan can ask the Police Jury to help pay for street work inside the town. The packet has a letter for that. The Police Jury can say yes or no. It costs nothing to ask.
-
-## What the plan cannot do
-
-I want to be honest about the limits.
-
-- If sales in Kaplan do not grow, the fund gets nothing.
-- The state does not have to say yes.
-- The city's lawyer needs to check everything before a vote.
-
-## Make the town a little bigger
-
-This idea was not in the packet. I thought of it later.
-
-A town only collects sales tax inside its city limits. If a new gas station opens just outside the line, Kaplan gets none of its tax. But its customers still drive on Kaplan's streets.
-
-New businesses will likely be built along LA 35 and LA 14, near the edge of town. Kaplan can ask to bring that land inside the city limits. That is called annexing. State law allows it when the owners and people in that area ask for it.
-
-It is much easier to do before a business is built than after.
-
-It is fair to say what this costs. A business inside the city charges one more cent of sales tax. And the city has to give it streets, drainage and police.
-
-You should also know that my own land is outside the city limits, near Kaplan. So I have a stake in this. Keep that in mind when you read my opinion.
-
-## The short version
-
-Draw the district. Save the new money for streets. Ask the state and the parish to help. Bring the highway land into the city. And vote before June 30, 2027.
-
-Next time: one small change the state could make.
+**Next: one thing only the state can fix.**
 
 ## The series
 
-- **Part 1:** [SpaceX Will Pay $800 Million Here. Kaplan Gets None of It. Here Is Why.](/news/spacex-will-pay-800-million-here-kaplan-gets-none-of-it-here-is-why/)
-- **Part 2:** [When You Buy Something in Kaplan, Where Does the Tax Go?](/news/when-you-buy-something-in-kaplan-where-does-the-tax-go/)
-- **Part 3:** A Plan for Kaplan's Streets That Does Not Raise Anyone's Taxes (this one)
-- **Part 4:** [One Small Change the State Could Make for the Towns Near the Plant](/news/one-small-change-the-state-could-make-for-towns-near-the-plant/)
+- **Part 1:** [$800 Million. Kaplan's Cut: Zero.](/news/spacex-will-pay-800-million-here-kaplan-gets-none-of-it-here-is-why/)
+- **Part 2:** [Five Cents Leave Kaplan. One Stays.](/news/when-you-buy-something-in-kaplan-where-does-the-tax-go/)
+- **Part 3:** Nobody Is Coming With a Check. Here Is the Play. (this one)
+- **Part 4:** [One Dime on Every Hundred Dollars](/news/one-small-change-the-state-could-make-for-towns-near-the-plant/)
 
 *Brison McPhail owns Rocket Farm, a business on land outside the Kaplan city limits, and wrote the sales-tax district plan described in this series. He sent it to the mayor as a private citizen, not on behalf of this newspaper.*
-
-*This is an opinion column, one of four. The figures come from public records, linked below.*
