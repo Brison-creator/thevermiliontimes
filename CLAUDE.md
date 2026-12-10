@@ -361,3 +361,29 @@ Brison, Nov. 30, 2026: "I want you to use the documents they send in the stories
 - Retired Nov. 21, 2026 (no aerial photos): `/img/photos/spacex-starbase-texas-aerial-noaa-2026.jpg`. For Starbase TEXAS stories use the ground-level construction photos in `pool.json` instead. Good free sources for real photos: U.S. government images (NOAA, NASA, FAA, Army Corps, USDA) are public domain; SpaceX's own Flickr photos are released to the public domain. Check each file's license on its Commons or agency page before using it.
 - State Police crash and arrest stories: the LSP photo `/img/photos/lsp-trooper-rural-highway.jpg` (credit "Photo: Louisiana State Police", source their Facebook page; publisher's decision, Nov. 5, 2026; pull it at once if LSP asks). Other crashes: `illustration: roads` with `image: cut`. Arrests and police news: the badge engraving. Never a photo of another city's street or agency.
 - Wanted from Brison: the Vermilion Parish Courthouse, Abbeville City Hall, LA 82 and the marsh near Pecan Island and White Lake, a parish high school field on a Friday night, a Vermilion Parish Sheriff's unit, the parish solid waste plant.
+
+## Where a property tax dollar goes, rural Kaplan area (2026 tax notice the publisher supplied, Dec. 10, 2026)
+A 2026 Vermilion Parish tax notice for land west of Kaplan, outside the city limits, breaks the bill down by taxing body. Total: **98.20 mills**. On an assessed value of $2,998 the bill was $294.40.
+
+| Taxing body | Mills | Share of the bill |
+|---|---|---|
+| Coulee des Jonc drainage district | 16.00 | 16.3% |
+| Hospital District 1, Kaplan | 7.24 | 7.4% |
+| Parishwide (excludes Abbeville and Kaplan) | 4.14 | 4.2% |
+| Road District 4-2 | 8.59 | 8.7% |
+| Assessment District | 2.68 | 2.7% |
+| Consolidated Schools, 10-mill | 9.64 | 9.8% |
+| Consolidated Schools, 25-mill | 24.09 | 24.5% |
+| Health Unit | 2.62 | 2.7% |
+| Law Enforcement | 9.52 | 9.7% |
+| Library maintenance | 4.46 | 4.5% |
+| Parish road maintenance | 3.26 | 3.3% |
+| Parish School | 4.54 | 4.6% |
+| Teche-Vermilion Fresh Water District (T-V-F-W) | 1.42 | 1.4% |
+
+Grouped: Schools 38.27 mills (39.0%); Drainage 16.00 mills (16.3%); Roads 11.85 mills (12.1%); Law enforcement 9.52 mills (9.7%); Hospital 7.24 mills (7.4%); Library 4.46 mills (4.5%); Parishwide general 4.14 mills (4.2%); Assessor 2.68 mills (2.7%); Health unit 2.62 mills (2.7%); Fresh water district 1.42 mills (1.4%).
+
+- These are the rates for one tax district only (Road District 4-2, Hospital District 1, Coulee des Jonc drainage). Inside Kaplan, Abbeville or another ward the list and the total differ. There is no city millage on it because the land is outside the city.
+- Taxes are due Dec. 31; after that the notice says interest runs at 1% a month. The Sheriff's Office is the tax collector and takes payment at vermilionsheriff.gov.
+- Before printing any of these rates, confirm them against the Assessor's or the Sheriff's 2026 millage list, and check the assessment ratios (land, homes, business property) with the Assessor rather than from memory.
+- Never print the parcel number, the owner, the address or the notice itself. The notice is for the publisher's own land, so a story built on it must be about the taxes, not the property (two hats).
