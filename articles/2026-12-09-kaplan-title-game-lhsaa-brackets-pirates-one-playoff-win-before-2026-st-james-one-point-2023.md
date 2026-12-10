@@ -4,6 +4,7 @@ deck: "The LHSAA's own bracket archives show how different the two roads to the 
 section: sports
 date: 2026-12-09
 time: 16:05
+updated: 2026-12-10
 image: /img/photos/kaplan-pirates-run-onto-field-school-facebook.jpg
 image_alt: "Kaplan Pirates players in black and gold uniforms run across a green turf field carrying pirate flags, with a scoreboard reading Kaplan High Pirates behind them"
 image_caption: "The Kaplan Pirates run onto the field before a game at their stadium. File photo; the date of the game is not known."
@@ -58,3 +59,5 @@ The National Weather Service forecast for New Orleans calls for a mostly sunny T
 Going in person? [Our fan guide](/news/kaplan-superdome-thursday-7pm-st-james-tickets-clear-bags-cashless-parking-fan-guide/) has what the Superdome's pages say about phone-only tickets, the clear bag rule, the no-cash policy and parking.
 
 Send your photos from the game to news@thevermiliontimes.com and tell us who took them.
+
+*Update, Dec. 10: The LHSAA's football page also links a 2024 bracket file, which the Times read Thursday morning. It shows Kaplan, seeded eighth, beat North Webster 50-0 and then lost 21-6 to Pine, and St. James, seeded first, lost the championship game 35-28 to Sterlington. The counts above cover the five brackets named in this story and do not include 2024. [Thursday's story has the details.](/news/kaplan-st-james-tonight-7pm-2024-bracket-st-james-lost-two-title-games-kaplan-fell-to-pine/)*
