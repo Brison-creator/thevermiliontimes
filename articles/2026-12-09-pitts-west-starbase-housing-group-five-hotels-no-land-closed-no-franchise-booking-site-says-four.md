@@ -12,7 +12,7 @@ image_source: https://acadianhousing.com/
 disclosure: "Disclosure: Brison McPhail, publisher of The Vermilion Times, owns land near Kaplan where he plans to build rental cabins for workers, a business called Rocket Farm that would compete with hotels for tenants. It is not built or open. After the Times first reported on Pitts West Investments' hotel plans, he contacted Pitts West Investments, as a landowner, about a possible business relationship."
 sources:
 - Pitts West Investments, press release, "Starbase Housing Group," dated Dec. 9, 2026, sent to The Vermilion Times by its founder
-- Rob Pitts, founder, Pitts West Investments, emails to The Vermilion Times, Dec. 2 and Dec. 9, 2026
+- Rob Pitts, founder, Pitts West Investments, emails to The Vermilion Times, Dec. 2, Dec. 9 and Dec. 10, 2026
 - Starbase Housing Group booking website, checked Dec. 9, 2026 | https://acadianhousing.com/
 - Pitts West Investments, "About" page, checked Dec. 9, 2026 | https://www.pittswestinvestments.com/about
 - Mayor Mike Kloesel, City of Kaplan, written answers to The Vermilion Times, Dec. 7, 2026 | https://thevermiliontimes.com/news/kaplan-mayor-kloesel-never-contacted-opportunity-zone-hotel-talks-no-spacex-money/
@@ -60,7 +60,13 @@ The company's own booking website says otherwise. The press release sends employ
 
 The same site gives a timeline: construction starting in January 2027 and the "first rooms available" around early 2028. It calls its renderings "conceptual" and its sites "approximate," and says the plan is "subject to survey and entitlements."
 
-The Times has asked Pitts to explain the difference between his answer and his website.
+The Times asked Pitts to explain the difference between his answer and his website, and whether the website is his.
+
+**Update, Thursday, Dec. 10:** Pitts answered by email Thursday morning. He did not say which number is right, and he did not answer whether the booking website is his company's.
+
+"We are in the early stages of evaluating the future demands of the workforce here and are focused on delivering the product that supports the workforce best," he wrote. "That product type could change the number of rooms, stages of development, and other deliverables."
+
+"While we are committed to building hospitality, we are not committed to a single strategy at this time," he wrote. He said the company plans to talk with employers, contractors, the cities and the parish before it settles on what to build.
 
 ## What a master lease would cost
 
