@@ -301,7 +301,7 @@ def page(path,title,desc,body,h1_is_plate=False,ld=None,image='/img/og-nameplate
 <a class="skip" href="#main">Skip to the news</a>
 <div class="topbar"><div class="wrap topbar-in">
   <p class="tb-left"><span>{TAGLINE}</span><span class="tb-sep" aria-hidden="true">|</span><span id="today">Vermilion Parish, Louisiana</span></p>
-  <nav class="tb-right" aria-label="Utility"><a href="/about/">About Us</a><a href="/#brief">Subscribe</a><a href="/about/#contact">Contact</a><a class="tb-fb" href="{FACEBOOK}" rel="noopener" aria-label="The Vermilion Times on Facebook"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg></a></nav>
+  <nav class="tb-right" aria-label="Utility"><a href="/about/">About Us</a><a href="/#brief">Subscribe</a><a href="/about/#contact">Contact</a><a href="/send-news/#advertise">Advertise</a><a class="tb-fb" href="{FACEBOOK}" rel="noopener" aria-label="The Vermilion Times on Facebook"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg></a></nav>
 </div></div>
 <header class="wrap mast">
   {plate}
@@ -620,7 +620,7 @@ def home_body_html():
   <div class="grid3">
     <article><h3 class="h-2"><a href="/send-news/">Send a Tip</a></h3><p>Know something the parish should know? We read everything, and we will ask before we name you.</p></article>
     <article><h3 class="h-2"><a href="/send-news/#write">Write for the Times</a></h3><p>We want a correspondent in every town: meetings, scores, openings and the people behind them.</p></article>
-    <article><h3 class="h-2"><a href="/send-news/#advertise">Advertise</a></h3><p>Reach Vermilion Parish readers with display ads, classifieds and announcements.</p></article>
+    <article><h3 class="h-2"><a href="/send-news/#advertise">Advertise</a></h3><p>Get custom ads, sponsored mentions and business promotions. <a href="/send-news/#advertise">Request a free advertising proposal.</a></p></article>
   </div>
 </section>'''
 RECENT=''.join(f'<li><a href="{a["url"]}">{html.escape(a["title"])}</a> <span class="meta">{stamp(a)}</span></li>' for a in FRONT[:8])
@@ -690,8 +690,29 @@ send_body=f'''<article class="page">
   <p>Letters to the editor should be signed with your name and town; we print them as written, trimmed only for length. Guest columns about the parish are welcome too: send a short pitch first.</p>
   <h2 id="write">Write for the Times</h2>
   <p>We want correspondents in every town in the parish. Email us with your name, your town, what you would like to cover and, if you have one, something you have written.</p>
-  <h2 id="advertise">Advertise</h2>
-  <p>Display ads, classifieds and business announcements. Email <a href="mailto:{EMAIL}">{EMAIL}</a> with your business name and what you would like to run, and we will send rates and sizes. Charter advertisers who sign on before the first edition get first pick of placement.</p>
+  <h2 id="advertise">Advertise with The Vermilion Times</h2>
+  <p class="deck">Your business. Our audience. Let&rsquo;s get the word out.</p>
+  <p>Reach readers in Vermilion Parish and the communities around Starbase Louisiana. Whether you are opening a business, hiring, promoting a special or looking for long-term visibility, we can put together a campaign for you.</p>
+  <p><b>184,918 Facebook content views in one day</b> (Dec. 9, 2026, publisher dashboard). Views include repeat views and are not a guarantee of future ad performance.</p>
+  <h3 class="h-2">Ways to advertise</h3>
+  <ul><li>Custom website and Facebook advertisements</li><li>Clearly labeled sponsored business mentions and spotlights</li><li>Hiring announcements, job listings, classifieds and events</li><li>Monthly business partnerships and sponsorships</li></ul>
+  <p>No ad artwork? No problem. Tell us what you want to promote and what you want to spend. We will work up creative ideas, placement options and a personalized quote for your approval before anything runs. There is no obligation to purchase.</p>
+  <h3 class="h-2">Request an advertising proposal</h3>
+  <form class="vt-form" action="{FORM_URL}" method="post">{form_hidden('Advertising inquiry: The Vermilion Times')}
+    <div class="form-row"><div><label for="ad-business">Business or organization name (required)</label><input id="ad-business" name="business" required autocomplete="organization" maxlength="160"></div>
+    <div><label for="ad-name">Contact name (required)</label><input id="ad-name" name="name" required autocomplete="name" maxlength="120"></div></div>
+    <div class="form-row"><div><label for="ad-email">Email (required)</label><input id="ad-email" type="email" name="email" required autocomplete="email" maxlength="254"></div>
+    <div><label for="ad-phone">Phone (optional)</label><input id="ad-phone" name="phone" type="tel" autocomplete="tel" maxlength="40"></div></div>
+    <div class="form-row"><div><label for="ad-town">Town or service area (optional)</label><input id="ad-town" name="service_area" maxlength="160"></div>
+    <div><label for="ad-site">Website or social page (optional)</label><input id="ad-site" name="website" maxlength="300"></div></div>
+    <label for="ad-type">What are you interested in?</label><select id="ad-type" name="advertising_type"><option>Not sure &mdash; help me decide</option><option>Custom advertisement</option><option>Sponsored business mention or spotlight</option><option>Job listing or recruitment</option><option>Event or special promotion</option><option>Monthly advertising partnership</option><option>Classified or public notice</option></select>
+    <div class="form-row"><div><label for="ad-budget">Estimated budget (optional)</label><select id="ad-budget" name="budget"><option>Not sure yet</option><option>Under $250</option><option>$250&ndash;$499</option><option>$500&ndash;$999</option><option>$1,000&ndash;$2,499</option><option>$2,500 or more</option></select></div>
+    <div><label for="ad-date">Preferred start date (optional)</label><input id="ad-date" name="start_date" type="date"></div></div>
+    <label for="ad-message">What would you like to promote? (required)</label><textarea id="ad-message" name="message" rows="5" required maxlength="4000" placeholder="Tell us about your business, offer, audience or goals."></textarea>
+    <button class="btn" type="submit">Request My Advertising Proposal</button><p class="form-msg" role="status" hidden></p>
+    <p class="meta">We use your information to respond to your request. See our <a href="/privacy/">Privacy Policy</a>.</p>
+  </form>
+  <p>Questions? Email <a href="mailto:{EMAIL}">{EMAIL}</a>. Paid placements are labeled as advertising or sponsored content. Advertising does not buy news coverage or influence editorial decisions.</p>
 </article>'''
 
 nf_body='''<article class="page" style="text-align:center">
@@ -733,7 +754,7 @@ files['thanks/index.html']=page('/thanks/','Thank You | The Vermilion Times','Th
 files['privacy/index.html']=page('/privacy/','Privacy Policy | The Vermilion Times','How The Vermilion Times handles the information readers send and what the website collects.','''<article class="page article-body"><p class="kicker">Privacy</p><h1>Privacy Policy</h1>
   <p class="deck">The Vermilion Times is a news website. We collect as little about readers as we can.</p>
   <h2>What you send us</h2>
-  <p>When you use a form on this site (newsletter sign-up, news tips, contact), the information you type, such as your name, email address and message, is delivered to the newsroom by email through the form service FormSubmit. We use it only to answer you, to send the newsletter you asked for, or to report a story. We do not sell or rent it. Ask us at <a href="mailto:news@thevermiliontimes.com">news@thevermiliontimes.com</a> and we will delete what you sent.</p>
+  <p>When you use a form on this site (newsletter sign-up, news tips, contact and advertising inquiries), the information you type, such as your name, email address and message, is delivered to the newsroom by email through the form service FormSubmit. We use it only to answer you, to send the newsletter you asked for, or to report a story. We do not sell or rent it. Ask us at <a href="mailto:news@thevermiliontimes.com">news@thevermiliontimes.com</a> and we will delete what you sent.</p>
   <p>News tips are handled with care. We do not publish a tipster&rsquo;s name or contact information without permission.</p>
   <h2>What the website collects</h2>
   <p>We do not run advertising trackers or sell data. The site stores a few settings in your own browser (for example, cached Starbase Watch data) so pages load faster; that information stays on your device. Some pages load content from other services, which receive your device&rsquo;s IP address as part of delivering it: Google Fonts (typefaces), jsDelivr (a code library for the night-sky calculator), Windy.com (the radar map), OpenStreetMap (maps), and public data from Launch Library 2, SpaceX&rsquo;s job board and the National Weather Service. Our host, GitHub Pages, keeps standard server logs.</p>
