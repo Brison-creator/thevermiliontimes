@@ -1,10 +1,10 @@
 ---
 title: "Every SpaceX Job Open at Pecan Island Right Now: What Each One Requires and How to Apply"
-deck: Thirteen jobs as of Dec. 7, two of them new. One needs only a high school diploma. Four start in Texas and move here in early 2027. None lists pay, and no welder, electrician, operator or laborer jobs are posted yet.
+deck: Fourteen jobs as of Dec. 10, one of them new. One needs only a high school diploma. Five start in Texas and move here in 2027. None lists pay, and no welder, electrician, operator or laborer jobs are posted yet.
 section: starbase
 date: 2026-11-21
 time: 18:30
-updated: 2026-12-07
+updated: 2026-12-10
 image: /img/photos/starbase-texas-tower-arms-construction-2021.jpg
 image_alt: Workers in hard hats stand beside the huge black steel arms of SpaceX's launch tower as they are assembled on the ground at Starbase, Texas, with cranes behind
 image_caption: "File photo: Crews assemble the launch tower's catch arms at Starbase, Texas, in September 2021. SpaceX has not started building at Pecan Island."
@@ -12,9 +12,11 @@ image_credit: "Photo: Lars Plougmann, CC BY-SA 2.0"
 image_source: https://www.flickr.com/photos/75062596@N00/51440134145
 sources:
 - SpaceX careers board, jobs listed at Pecan Island, LA, checked Nov. 21, 2026 | https://www.spacex.com/careers/jobs?location=pecan%2520island
-- SpaceX job postings data (Greenhouse), checked Nov. 21 and Dec. 7, 2026 | https://boards-api.greenhouse.io/v1/boards/spacex/jobs
+- SpaceX job postings data (Greenhouse), checked Nov. 21, Dec. 7 and Dec. 10, 2026 | https://boards-api.greenhouse.io/v1/boards/spacex/jobs
 ---
-SpaceX had 12 jobs posted for Pecan Island when we first ran this list on Saturday, Nov. 21. Thirteen are listed as of Monday, Dec. 7. Here is every one, what it asks for and where to apply.
+SpaceX had 12 jobs posted for Pecan Island when we first ran this list on Saturday, Nov. 21. Fourteen are listed as of Thursday, Dec. 10. Here is every one, what it asks for and where to apply.
+
+**Update, Dec. 10:** SpaceX posted a 14th job Wednesday night: a manager to run the site's warehouse and materials operation, who will hire supervisors, leads and hourly associates. It is listed under "Construction and site jobs" below. [Our story on it is here.](/news/spacex-posts-14th-pecan-island-job-materials-manager-warehouse-texas-until-mid-2027/)
 
 **Update, Dec. 7:** SpaceX posted two jobs Monday afternoon for engineers who will work with the outside shops that build welded steel for the launch site. They are listed under "Supplier jobs" below. [Our story on them is here.](/news/spacex-posts-two-pecan-island-jobs-steel-fabrication-launch-towers-tanks-suppliers/)
 
@@ -49,6 +51,9 @@ Bachelor's degree and 5 or more years running safety programs, with a focus on c
 
 **Director, Materials Management** (posted Nov. 10)
 Bachelor's degree, 5 or more years in manufacturing, operations, materials or supply chain, and 4 or more years leading managers. Starts in Texas and moves to Louisiana in early 2027. [Apply](https://boards.greenhouse.io/spacex/jobs/8936748002?gh_jid=8936748002)
+
+**Manager, Materials Management** (posted Dec. 9)
+An advanced degree and 3 or more years, a bachelor's degree and 5 or more years, or 9 or more years of experience in planning, purchasing, distribution or supply chain work, plus 3 or more years managing people. Starts in Texas and moves to Louisiana in mid-2027. [Apply](https://boards.greenhouse.io/spacex/jobs/8978767002?gh_jid=8978767002)
 
 ## Supplier jobs
 
