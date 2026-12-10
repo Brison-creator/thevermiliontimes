@@ -23,6 +23,7 @@ ap.add_argument('--credit', default='')
 ap.add_argument('--date', default='')
 ap.add_argument('--pos', default='center 40%', help='CSS background-position for the photo crop, e.g. "center 20%"')
 ap.add_argument('--fit', default='cover', choices=['cover', 'whole'], help="'whole' shows the entire image uncropped across the top (for title graphics); 'cover' crops to fill")
+ap.add_argument('--right', default='', help='second image (a map or one-fact graphic) shown to the right of the photo: the split look of the Dec. 8, 2026 "$800 Million. Kaplan\'s Cut: Zero." card')
 ap.add_argument('--no-mark', action='store_true', help='leave the faint mosquito-and-cane watermark off the text panel')
 a = ap.parse_args()
 if '/img/cuts/' in a.photo or a.photo.startswith('img/cuts'):
@@ -35,6 +36,9 @@ photo = 'file://' + os.path.abspath(os.path.join(ROOT, a.photo.lstrip('/')))
 brand = lambda n: 'file://' + os.path.join(ROOT, 'img', 'brand', n)
 mark_html = '' if a.no_mark else f'<img class="mark" src="{brand("mosquito-cane-transparent.png")}">'
 photo_html = f'<img class="whole" src="{photo}">' if a.fit == 'whole' else '<div class="photo"></div>'
+if a.right:
+    right = 'file://' + os.path.abspath(os.path.join(ROOT, a.right.lstrip('/')))
+    photo_html = f'<div class="split"><div class="photo"></div><div class="rt" style="background-image:url(\'{right}\')"></div></div>'
 hlen = len(a.headline)
 hsize = 78 if hlen < 45 else 68 if hlen < 70 else 60 if hlen < 95 else 52 if hlen < 125 else 46
 if a.fit == 'whole': hsize = int(hsize * 1.2)
@@ -43,6 +47,7 @@ page = f"""<!doctype html><html><head><meta charset="utf-8"><style>
 *{{margin:0;padding:0;box-sizing:border-box}}
 body{{width:1080px;height:1350px;background:#fff;font-family:Georgia,'Times New Roman',serif;color:#111;position:relative;overflow:hidden}}
 .wrap{{position:absolute;inset:0 0 96px;display:flex;flex-direction:column}}
+.split{{flex:1;min-height:560px;display:flex}}.split .photo{{flex:0 0 41%;min-height:0}}.split .rt{{flex:1;background:#f3efe6 center/contain no-repeat;border-left:4px solid #fff}}
 .photo{{flex:1;min-height:560px;background:#ddd url('{photo}') {e(a.pos)}/cover no-repeat}}
 .whole{{display:block;width:100%;height:auto}}
 {extra_css}
