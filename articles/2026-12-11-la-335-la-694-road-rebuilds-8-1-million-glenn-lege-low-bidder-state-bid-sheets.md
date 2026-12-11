@@ -3,7 +3,7 @@ title: "LA 335 and LA 694 Rebuilds Draw $8.1 Million in Low Bids, Both From Glen
 deck: "Glenn Lege Construction of Youngsville was the low bidder on both jobs, the state's bid tabulations show: $6.1 million for LA 335 on Nov. 18 and $2 million for LA 694 on Oct. 21. The state has not posted a start date for either."
 section: government
 date: 2026-12-11
-time: 12:05
+time: 12:15
 image: /img/photos/dotd-la-335-bid-tabulation-2026-11-18.jpg
 image_alt: "A page from the state transportation department's website headed Bid Tabulations for the Letting of 11/18/2026, showing proposal H.015949.6-R1 for LA 335 in Vermilion Parish, an estimated construction cost of $6,207,960.56 and two bids: Glenn Lege Construction LLC at $6,111,260.64 and Prairie Contractors LLC at $8,909,519.23"
 image_caption: "The state's bid tabulation for LA 335, from the Nov. 18 letting, as it appeared on the department's website Friday."

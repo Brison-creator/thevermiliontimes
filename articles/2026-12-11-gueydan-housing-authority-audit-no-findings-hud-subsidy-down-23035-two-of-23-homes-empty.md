@@ -3,7 +3,7 @@ title: "Gueydan Housing Authority Audit: No Findings, but Federal Aid Fell $23,0
 deck: "The audit the state released Dec. 2 gives the 23-unit authority a clean opinion. It also shows a smaller federal operating grant, lower rent collections and $126,894 in approved repair money not yet spent."
 section: government
 date: 2026-12-11
-time: 12:20
+time: 12:10
 image: /img/photos/gueydan-housing-authority-audit-2026-revenues-expenses-page.jpg
 image_alt: "A page from the Housing Authority of the Town of Gueydan's audit comparing 2025 and 2026: tenant revenue of $77,570 and $72,797, total operating expenses of $256,568 and $266,159, and HUD operating grants of $170,420 and $147,385, down 13.5 percent"
 image_caption: "Page 8 of the audit: what came in and what went out in the budget years that ended June 30, 2025, and June 30, 2026."
