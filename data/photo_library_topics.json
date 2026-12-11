@@ -389,5 +389,300 @@
    "infrastructure"
   ],
   "year": 2016
+ },
+ {
+  "image": "/img/library/topics/louisiana-house-chamber-state-capitol-2021.jpg",
+  "alt": "An empty legislative chamber with rows of wooden desks, a center aisle leading to the speaker's rostrum, marble walls and two hanging bronze lanterns.",
+  "caption": "The House chamber of the Louisiana State Capitol in Baton Rouge, where the 105-member House of Representatives meets, in 2021.",
+  "credit": "Photo: Carol M. Highsmith / Library of Congress (public domain)",
+  "license": "Public domain (Carol M. Highsmith Archive, Library of Congress; no known restrictions)",
+  "source": "https://www.loc.gov/pictures/item/2021755882/",
+  "place": "Baton Rouge, Louisiana",
+  "topic": "state",
+  "tags": [
+   "louisiana house",
+   "legislature",
+   "state capitol",
+   "baton rouge",
+   "chamber"
+  ],
+  "year": 2021
+ },
+ {
+  "image": "/img/library/topics/louisiana-senate-chamber-state-capitol-2021.jpg",
+  "alt": "An empty legislative chamber with dark wooden desks on blue carpet, a center aisle and a rostrum flanked by tall marble columns and flags.",
+  "caption": "The Senate chamber of the Louisiana State Capitol in Baton Rouge, 2021.",
+  "credit": "Photo: Carol M. Highsmith / Library of Congress (public domain)",
+  "license": "Public domain (Carol M. Highsmith Archive, Library of Congress; no known restrictions)",
+  "source": "https://www.loc.gov/pictures/item/2021755887/",
+  "place": "Baton Rouge, Louisiana",
+  "topic": "state",
+  "tags": [
+   "louisiana senate",
+   "legislature",
+   "state capitol",
+   "baton rouge",
+   "chamber"
+  ],
+  "year": 2021
+ },
+ {
+  "image": "/img/library/topics/david-crockett-fire-company-station-gretna-2021.jpg",
+  "alt": "Two red-and-white fire engines parked nose-out in the open bays of a fire station with a sign reading David Crockett Fire Company.",
+  "caption": "A David Crockett Steam Fire Company No. 1 station in Gretna, Jefferson Parish, Louisiana, in 2021. The volunteer department was founded in 1841.",
+  "credit": "Photo: Carol M. Highsmith / Library of Congress (public domain)",
+  "license": "Public domain (Carol M. Highsmith Archive, Library of Congress; no known restrictions)",
+  "source": "https://www.loc.gov/pictures/item/2021755751/",
+  "place": "Gretna, Louisiana",
+  "topic": "safety",
+  "tags": [
+   "fire truck",
+   "fire station",
+   "volunteer fire department",
+   "louisiana"
+  ],
+  "year": 2021
+ },
+ {
+  "image": "/img/library/topics/water-tower-grambling-louisiana-2020.jpg",
+  "alt": "A tall metal water tower with a round tank lettered Grambling, standing beside a road with power lines and passing vehicles.",
+  "caption": "A water tower in Grambling, Louisiana, in 2020.",
+  "credit": "Photo: Carol M. Highsmith / Library of Congress (public domain)",
+  "license": "Public domain (Carol M. Highsmith Archive, Library of Congress; no known restrictions)",
+  "source": "https://www.loc.gov/pictures/item/2020744163/",
+  "place": "Grambling, Louisiana",
+  "topic": "utilities",
+  "tags": [
+   "water tower",
+   "water system",
+   "utilities",
+   "louisiana"
+  ],
+  "year": 2020
+ },
+ {
+  "image": "/img/library/topics/lsu-tiger-stadium-exterior-baton-rouge-2021.jpg",
+  "alt": "The outside of a large concrete football stadium lettered Tiger Stadium, with light towers above and oak trees and a street in front.",
+  "caption": "Tiger Stadium at Louisiana State University in Baton Rouge, 2021.",
+  "credit": "Photo: Carol M. Highsmith / Library of Congress (public domain)",
+  "license": "Public domain (Carol M. Highsmith Archive, Library of Congress; no known restrictions)",
+  "source": "https://www.loc.gov/pictures/item/2020744179/",
+  "place": "Baton Rouge, Louisiana",
+  "topic": "other",
+  "tags": [
+   "football",
+   "stadium",
+   "lsu",
+   "sports",
+   "baton rouge"
+  ],
+  "year": 2021
+ },
+ {
+  "image": "/img/library/topics/eddie-robinson-stadium-field-grambling-2020.jpg",
+  "alt": "An empty green football field with a gold G logo at midfield, yellow goalposts and grass banks, seen from above one end zone.",
+  "caption": "Eddie Robinson Stadium, home field of the Grambling State University football team, in Grambling, Louisiana, in 2020.",
+  "credit": "Photo: Carol M. Highsmith / Library of Congress (public domain)",
+  "license": "Public domain (Carol M. Highsmith Archive, Library of Congress; no known restrictions)",
+  "source": "https://www.loc.gov/pictures/item/2020744094/",
+  "place": "Grambling, Louisiana",
+  "topic": "other",
+  "tags": [
+   "football",
+   "stadium",
+   "football field",
+   "sports",
+   "louisiana"
+  ],
+  "year": 2020
+ },
+ {
+  "image": "/img/library/topics/rusted-pumpjacks-vivian-louisiana-2020.jpg",
+  "alt": "Two rusted oil pumpjacks standing in a grassy lot in front of tall pine trees.",
+  "caption": "Old oil pumpjacks in Vivian, an oil town in northwest Louisiana, in 2020.",
+  "credit": "Photo: Carol M. Highsmith / Library of Congress (public domain)",
+  "license": "Public domain (Carol M. Highsmith Archive, Library of Congress; no known restrictions)",
+  "source": "https://www.loc.gov/pictures/item/2020744331/",
+  "place": "Vivian, Louisiana",
+  "topic": "energy",
+  "tags": [
+   "oil",
+   "pumpjack",
+   "oilfield",
+   "energy",
+   "louisiana"
+  ],
+  "year": 2020
+ },
+ {
+  "image": "/img/library/topics/orion-capsule-weld-michoud-new-orleans-2021.jpg",
+  "alt": "A technician in a cap and blue shirt works at the base of a cone-shaped metal spacecraft shell held in a large blue welding fixture on a factory floor.",
+  "caption": "A technician works on the welded structure of an Orion crew module at NASA's Michoud Assembly Facility in New Orleans, January 2021.",
+  "credit": "Photo: NASA/Michael DeMocker (public domain)",
+  "license": "Public domain (NASA)",
+  "source": "https://images.nasa.gov/details/MAF_20210119_ARTIII_OrionWeld14",
+  "place": "Michoud Assembly Facility, New Orleans, Louisiana",
+  "topic": "business",
+  "tags": [
+   "welding",
+   "aerospace",
+   "manufacturing",
+   "jobs",
+   "michoud",
+   "new orleans",
+   "nasa"
+  ],
+  "year": 2021
+ },
+ {
+  "image": "/img/library/topics/welder-sparks-work-platform-oak-hill-florida-2015.jpg",
+  "alt": "A welder in a helmet with a NASA sticker grinds a steel beam overhead, throwing a shower of orange sparks.",
+  "caption": "A welder at Sauer Co. in Oak Hill, Florida, works on a steel work platform bound for NASA's Kennedy Space Center, February 2015.",
+  "credit": "Photo: NASA (public domain)",
+  "license": "Public domain (NASA)",
+  "source": "https://images.nasa.gov/details/KSC-2015-1317",
+  "place": "Oak Hill, Florida",
+  "topic": "business",
+  "tags": [
+   "welder",
+   "welding",
+   "construction jobs",
+   "steel",
+   "sparks",
+   "trades"
+  ],
+  "year": 2015
+ },
+ {
+  "image": "/img/library/topics/michoud-factory-floor-tank-dome-lift-new-orleans-2022.jpg",
+  "alt": "Workers in hard hats on a wide factory floor guide a large silver dome hanging from a crane toward a wooden transport pad.",
+  "caption": "Crews move the liquid oxygen tank dome for the Artemis III rocket core stage at NASA's Michoud Assembly Facility in New Orleans, July 2022.",
+  "credit": "Photo: NASA/Michael DeMocker (public domain)",
+  "license": "Public domain (NASA)",
+  "source": "https://images.nasa.gov/details/MAF_20220727_CS3_LoxDomeLift10",
+  "place": "Michoud Assembly Facility, New Orleans, Louisiana",
+  "topic": "business",
+  "tags": [
+   "aerospace",
+   "manufacturing",
+   "factory",
+   "jobs",
+   "michoud",
+   "new orleans",
+   "nasa",
+   "rocket"
+  ],
+  "year": 2022
+ },
+ {
+  "image": "/img/library/topics/coast-guard-flood-boat-baton-rouge-2016.jpg",
+  "alt": "Two Coast Guard members in orange life vests wade through brown floodwater pulling a red flat-bottom boat past a flooded car dealership.",
+  "caption": "Coast Guardsmen use a flat-bottom boat to help residents during severe flooding around Baton Rouge, Louisiana, on Aug. 14, 2016.",
+  "credit": "Photo: U.S. Coast Guard/Petty Officer 3rd Class Brandon Giles (public domain)",
+  "license": "Public domain (per Flickr page)",
+  "source": "https://www.flickr.com/photos/usdagov/28429216313/",
+  "place": "Baton Rouge area, Louisiana",
+  "topic": "weather",
+  "tags": [
+   "flood",
+   "flooding",
+   "rescue",
+   "coast guard",
+   "2016 flood",
+   "louisiana"
+  ],
+  "year": 2016
+ },
+ {
+  "image": "/img/library/topics/airmen-sandbags-levee-bossier-city-2016.jpg",
+  "alt": "Airmen in camouflage rain gear toss a white sandbag along a line on a levee covered in black plastic sheeting.",
+  "caption": "Airmen build a sandbag flood barrier on the Red Chute Bayou levee in Bossier City, Louisiana, on March 10, 2016.",
+  "credit": "Photo: U.S. Air Force/Senior Airman Mozer Da Cunha (public domain)",
+  "license": "Public domain (per Flickr page)",
+  "source": "https://www.flickr.com/photos/usdagov/28429216153/",
+  "place": "Bossier City, Louisiana",
+  "topic": "weather",
+  "tags": [
+   "flood",
+   "sandbags",
+   "levee",
+   "flood fight",
+   "louisiana"
+  ],
+  "year": 2016
+ },
+ {
+  "image": "/img/library/topics/national-guard-humvee-floodwater-denham-springs-2016.jpg",
+  "alt": "A soldier walks ahead of a military Humvee towing a boat through wide brown floodwater on a tree-lined road.",
+  "caption": "A Louisiana National Guardsman guides a Humvee through floodwaters off Interstate 12 outside Denham Springs, Louisiana, on Aug. 15, 2016.",
+  "credit": "Photo: U.S. Army National Guard/Spc. Garrett L. Dipuma (public domain)",
+  "license": "Public domain (per Flickr page)",
+  "source": "https://www.flickr.com/photos/usdagov/28429216483/",
+  "place": "Denham Springs, Louisiana",
+  "topic": "weather",
+  "tags": [
+   "flood",
+   "flooding",
+   "national guard",
+   "2016 flood",
+   "louisiana",
+   "emergency response"
+  ],
+  "year": 2016
+ },
+ {
+  "image": "/img/library/topics/dredge-underwater-sill-mississippi-river-myrtle-grove-2025.jpg",
+  "alt": "A red, white and black dredge vessel with a walkway and crane working on a wide river under a clear blue sky.",
+  "caption": "A dredge at work as the Army Corps of Engineers builds an underwater sill across the Mississippi River near Myrtle Grove, Louisiana, in fall 2025 to slow saltwater moving upriver.",
+  "credit": "Photo: U.S. Army Corps of Engineers, New Orleans District (public domain)",
+  "license": "Public domain (per Flickr page)",
+  "source": "https://www.flickr.com/photos/teamneworleans/54841019816/",
+  "place": "Mississippi River near Myrtle Grove, Louisiana",
+  "topic": "utilities",
+  "tags": [
+   "dredge",
+   "mississippi river",
+   "saltwater",
+   "drinking water",
+   "corps of engineers",
+   "louisiana"
+  ],
+  "year": 2025
+ },
+ {
+  "image": "/img/library/topics/london-avenue-canal-pump-station-new-orleans-2025.jpg",
+  "alt": "A long brick-and-concrete pump station on the edge of a lake, with water churning out at its base.",
+  "caption": "The London Avenue Permanent Canal Closures and Pumps station in New Orleans during a pump test on May 30, 2025.",
+  "credit": "Photo: U.S. Army Corps of Engineers, New Orleans District (public domain)",
+  "license": "Public domain (per Flickr page)",
+  "source": "https://www.flickr.com/photos/teamneworleans/54557044190/",
+  "place": "New Orleans, Louisiana",
+  "topic": "utilities",
+  "tags": [
+   "pump station",
+   "drainage",
+   "flood protection",
+   "corps of engineers",
+   "new orleans"
+  ],
+  "year": 2025
+ },
+ {
+  "image": "/img/library/topics/bonnet-carre-spillway-test-norco-2025.jpg",
+  "alt": "A long concrete and timber spillway structure stretching into the distance, with water pouring through one bay and a yellow crane car on top.",
+  "caption": "Army Corps of Engineers crews open one bay of the Bonnet Carre Spillway in Norco, Louisiana, during an exercise on April 21, 2025.",
+  "credit": "Photo: U.S. Army Corps of Engineers, New Orleans District (public domain)",
+  "license": "Public domain (per Flickr page)",
+  "source": "https://www.flickr.com/photos/teamneworleans/54467073979/",
+  "place": "Norco, Louisiana",
+  "topic": "weather",
+  "tags": [
+   "spillway",
+   "mississippi river",
+   "flood control",
+   "corps of engineers",
+   "louisiana"
+  ],
+  "year": 2025
  }
 ]
