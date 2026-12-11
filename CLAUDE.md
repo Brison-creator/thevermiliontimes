@@ -79,11 +79,12 @@ the end of the body: `*Correction: ...*` saying what was wrong.
   we named them, publish that too.
 - **Conflict of interest:** the publisher, Brison McPhail, owns Rocket Farm, an RV park in
   Kaplan. A standing disclosure lives on the About and Starbase Watch pages.
-  Any story that touches Rocket Farm, RV parks, worker or temporary housing,
-  or the publisher himself must carry `disclosure:` in the front matter:
-  "Disclosure: Brison McPhail, publisher of The Vermilion Times, also owns
-  Rocket Farm, an RV park in development in Kaplan." Routine Starbase stories
-  do not need it. Never write promotional copy for the publisher's businesses.
+  **No per-story disclosure lines (Brison, Dec. 11, 2026: "no rocket farm
+  disclosures man forget that on everything its disclosed on the site").** Do
+  not add `disclosure:` to new stories; the standing disclosure on the About
+  and Starbase Watch pages covers it. This replaces every older note in this
+  file that says a story "must carry the disclosure." Rocket Farm is rental
+  cabins for workers planned near Kaplan, not an RV park. Never write promotional copy for the publisher's businesses.
 - **Nothing private in the repo.** It is public: no unpublished drafts, tips,
   tipsters' names or contact details, and no email addresses other than
   news@thevermiliontimes.com (it forwards to the publisher; never publish
