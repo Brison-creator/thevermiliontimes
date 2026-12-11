@@ -2,6 +2,7 @@
 title: Who Is Behind The Vermilion Times?
 deck: I grew up in homeless shelters. I know what it's like to have no say. That's why this paper exists.
 section: opinion
+byline: Brison McPhail, Founder and Editor
 date: 2026-12-10
 time: 23:30
 image: /img/photos/brison-mcphail-founder-editor-family-2026.jpg
