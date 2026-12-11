@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Brison McPhail | The Vermilion Times</title>
+<meta name="description" content="Brison McPhail, founder and editor of The Vermilion Times. Of the Parish, For the Parish.">
+<meta name="theme-color" content="#111a33">
+<link rel="canonical" href="https://thevermiliontimes.com/card/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Brison McPhail, Founder &amp; Editor">
+<meta property="og:description" content="The Vermilion Times. Of the Parish, For the Parish.">
+<meta property="og:url" content="https://thevermiliontimes.com/card/">
+<meta property="og:image" content="https://thevermiliontimes.com/card/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/img/brand/icon-32.png">
+<link rel="apple-touch-icon" href="/img/brand/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,800;0,900;1,700&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#111a33;--navy2:#1d2a52;--red:#b5121b;--red2:#ff5a63;--gold:#d6a84a;--cream:#f4f1ea;--ink:#111a33;--muted:#5a6072}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{background:var(--navy);min-height:100%}
+  body{font-family:Inter,system-ui,sans-serif;color:#fff;display:flex;justify-content:center;padding:28px 16px calc(28px + env(safe-area-inset-bottom))}
+  .wrap{width:100%;max-width:440px}
+  .card{position:relative;border-radius:26px;overflow:hidden;background:var(--cream);color:var(--ink);box-shadow:0 30px 70px rgba(0,0,0,.45)}
+  .hero{position:relative;background:radial-gradient(ellipse at 50% 30%,var(--navy2) 0%,var(--navy) 65%,#0b1124 100%);padding:34px 24px 92px;text-align:center;overflow:hidden}
+  .hero .mark{position:absolute;left:50%;top:6px;width:320px;transform:translateX(-50%);opacity:.24;pointer-events:none;animation:float 7s ease-in-out infinite}
+  @keyframes float{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,-8px)}}
+  @media (prefers-reduced-motion:reduce){.hero .mark{animation:none}}
+  .hero .np{position:relative;height:34px}
+  .hero .tag{position:relative;margin-top:8px;font-family:'Playfair Display',serif;font-style:italic;font-weight:700;color:var(--gold);font-size:16px}
+  .hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;background:var(--red)}
+  .avatar{position:relative;z-index:2;width:132px;height:132px;border-radius:50%;margin:-72px auto 0;border:5px solid var(--cream);box-shadow:0 0 0 3px var(--red),0 12px 30px rgba(0,0,0,.35);overflow:hidden;background:#ccc}
+  .avatar img{width:100%;height:100%;object-fit:cover;display:block}
+  .who{text-align:center;padding:16px 24px 6px}
+  .who h1{font-family:'Playfair Display',serif;font-weight:900;font-size:36px;line-height:1.05}
+  .who .role{margin-top:8px;color:var(--red);font-weight:800;letter-spacing:.18em;text-transform:uppercase;font-size:13px}
+  .who .org{margin-top:4px;color:var(--muted);font-weight:600;font-size:15px}
+  .who p{margin:14px auto 0;max-width:330px;color:#2b3350;font-size:15px;line-height:1.5}
+  .btns{display:grid;gap:10px;padding:20px 22px 8px}
+  .btn{display:flex;align-items:center;gap:14px;padding:15px 16px;border-radius:14px;text-decoration:none;font-weight:700;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #e2ddd0;transition:transform .12s ease,box-shadow .12s ease;cursor:pointer;width:100%;font-family:inherit;text-align:left}
+  .btn:active{transform:scale(.98)}
+  .btn:hover{box-shadow:0 6px 18px rgba(17,26,51,.12)}
+  .btn .ic{flex:0 0 40px;height:40px;border-radius:50%;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center}
+  .btn .ic svg{width:20px;height:20px}
+  .btn small{display:block;font-weight:500;font-size:13px;color:var(--muted);margin-top:2px}
+  .btn.primary{background:var(--red);border-color:var(--red);color:#fff}
+  .btn.primary .ic{background:#fff;color:var(--red)}
+  .btn.primary small{color:#ffd6d8}
+  .qr{margin:14px 22px 22px;padding:18px;border-radius:16px;background:#fff;border:1.5px solid #e2ddd0;display:flex;align-items:center;gap:16px}
+  .qr img{width:108px;height:108px;border-radius:8px;flex:0 0 108px}
+  .qr b{display:block;font-size:15px}
+  .qr span{display:block;margin-top:4px;color:var(--muted);font-size:13px;line-height:1.45}
+  .foot{background:var(--navy);color:#cfd3e0;text-align:center;padding:16px 20px 18px;font-size:12px;letter-spacing:.04em}
+  .foot a{color:#fff;text-decoration:none;font-weight:700}
+  .toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:#fff;color:var(--ink);padding:12px 18px;border-radius:999px;font-weight:700;font-size:14px;box-shadow:0 10px 30px rgba(0,0,0,.35);opacity:0;transition:all .2s ease;pointer-events:none}
+  .toast.on{opacity:1;transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="card">
+    <header class="hero">
+      <img class="mark" src="mark-white.png" alt="">
+      <img class="np" src="/img/brand/horizontal-white.png" alt="The Vermilion Times">
+      <div class="tag">Of the Parish, For the Parish.</div>
+    </header>
+    <div class="avatar"><img src="avatar.jpg" alt="Brison McPhail"></div>
+    <section class="who">
+      <h1>Brison McPhail</h1>
+      <div class="role">Founder &amp; Editor</div>
+      <div class="org">The Vermilion Times</div>
+      <p>Local news for Vermilion Parish and Starbase Louisiana, from the public record. Knowledge is power, and that power belongs to the people.</p>
+    </section>
+    <nav class="btns" aria-label="Contact">
+      <a class="btn primary" href="brison-mcphail.vcf" download="Brison-McPhail.vcf">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg></span>
+        <span>Save contact<small>Add me to your phone</small></span></a>
+      <a class="btn" href="mailto:news@thevermiliontimes.com?subject=Hello%20Brison">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span>
+        <span>Email<small>news@thevermiliontimes.com</small></span></a>
+      <a class="btn" href="https://thevermiliontimes.com/">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg></span>
+        <span>Read the Times<small>thevermiliontimes.com</small></span></a>
+      <a class="btn" href="https://www.facebook.com/profile.php?id=61596201236402" rel="noopener">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg></span>
+        <span>Follow on Facebook<small>The Vermilion Times</small></span></a>
+      <a class="btn" href="/news/who-is-behind-the-vermilion-times/">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5v14z"/><path d="M8 7h8M8 11h6"/></svg></span>
+        <span>My story<small>Who Is Behind The Vermilion Times?</small></span></a>
+      <a class="btn" href="/send-news/">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></span>
+        <span>Send a tip<small>We read everything</small></span></a>
+      <button class="btn" id="share" type="button">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg></span>
+        <span>Share this card<small>Text it, post it, send it</small></span></button>
+    </nav>
+    <div class="qr">
+      <img src="qr.png" alt="QR code for this card">
+      <div><b>Scan to open this card</b><span>Point a phone camera at the code to save my contact.</span></div>
+    </div>
+    <footer class="foot"><a href="/">The Vermilion Times</a> &middot; Starbase Louisiana&rsquo;s Local News</footer>
+  </div>
+</main>
+<div class="toast" id="toast">Link copied</div>
+<script>
+  (function(){
+    var url='https://thevermiliontimes.com/card/';
+    var btn=document.getElementById('share'), toast=document.getElementById('toast');
+    function show(msg){toast.textContent=msg;toast.classList.add('on');setTimeout(function(){toast.classList.remove('on')},1800)}
+    btn.addEventListener('click',function(){
+      var data={title:'Brison McPhail, The Vermilion Times',text:'Brison McPhail, Founder & Editor, The Vermilion Times',url:url};
+      if(navigator.share){navigator.share(data).catch(function(){});return}
+      try{navigator.clipboard.writeText(url).then(function(){show('Link copied')},function(){show(url)})}catch(e){show(url)}
+    });
+  })();
+</script>
+</body>
+</html>
