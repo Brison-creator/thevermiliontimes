@@ -4,9 +4,9 @@ deck: I grew up in homeless shelters. I know what it's like to have no say. That
 section: opinion
 date: 2026-12-10
 time: 23:30
-image: /img/photos/brison-mcphail-founder-editor-trail-2026.jpg
-image_alt: A smiling man in a gray backward cap and a gray T-shirt with a backpack strap takes a selfie on a wooded trail, resting his arm on a red wooden trail sign
-image_caption: Brison McPhail, founder and editor of The Vermilion Times.
+image: /img/photos/brison-mcphail-founder-editor-family-2026.jpg
+image_alt: A smiling man in a backward black cap and a gray camouflage-print shirt takes a selfie in front of a concrete culvert in the woods, where a family sits on the wall behind him, blurred
+image_caption: Brison McPhail, founder and editor of The Vermilion Times, with his family. The Times blurred their faces.
 image_credit: "Photo: courtesy of Brison McPhail"
 disclosure: "Disclosure: Brison McPhail, publisher of The Vermilion Times, owns land near Kaplan where he plans to build rental cabins for workers, a business called Rocket Farm. It is not built or open."
 sources:
@@ -30,6 +30,8 @@ I live in Arkansas. My family's American story goes back to 1774, most of it in 
 When I started building here, I asked simple questions. Where does the money go? Who decided? When? Too often the answer was silence. A closed door. A shrug. And I thought: if it's this hard for me, a man with the time and the stubbornness to keep knocking, what chance does a mother working two jobs have?
 
 So I stopped knocking quietly. I started The Vermilion Times.
+
+[[img: /img/photos/brison-mcphail-founder-editor-trail-2026.jpg | A smiling man in a gray backward cap and a gray T-shirt takes a selfie on a wooded trail, resting his arm on a red wooden trail sign | On the trail. Photo: courtesy of Brison McPhail]]
 
 Lately, some people have asked where I live, what degree I hold, what qualifies me, and whether I have the right to publish at all.
 
@@ -58,6 +60,8 @@ If that touches a nerve, maybe the nerve needed touching. Hard questions make so
 And you're paying attention. In the last 30 days, The Vermilion Times reached 1.2 million views, 103,655 engagements and 1,432 new follows. That isn't a number about me. That's a parish saying it wants to know.
 
 I'll always be upfront about my stake. I'm building here. When a story touches my interests, we say so at the top. I'm not merely reporting on Vermilion Parish's future. I'm personally investing in it: my money, my name and my word.
+
+[[img: /img/photos/brison-mcphail-founder-editor-suit-2026.jpg | A man in a navy suit and white open-collar shirt stands with his hands in his pockets in front of a picket fence and a row of lit townhouses at night | Photo: courtesy of Brison McPhail. The Times blurred the house numbers.]]
 
 I want the businesses here to win. I want families here to prosper. I want these towns to thrive, and I want every person who lives in them to know enough to hold power accountable. Every person. Including me.
 
