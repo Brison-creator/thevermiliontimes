@@ -1,10 +1,10 @@
 ---
 title: "Every SpaceX Job Open at Pecan Island Right Now: What Each One Requires and How to Apply"
-deck: Fourteen jobs as of Dec. 10, one of them new. One needs only a high school diploma. Five start in Texas and move here in 2027. None lists pay, and no welder, electrician, operator or laborer jobs are posted yet.
+deck: Fifteen jobs as of Dec. 11, one of them new. One needs only a high school diploma. Five start in Texas and move here in 2027. None lists pay, and no welder, electrician, operator or laborer jobs are posted yet.
 section: starbase
 date: 2026-11-21
 time: 18:30
-updated: 2026-12-10
+updated: 2026-12-11
 image: /img/photos/starbase-texas-tower-arms-construction-2021.jpg
 image_alt: Workers in hard hats stand beside the huge black steel arms of SpaceX's launch tower as they are assembled on the ground at Starbase, Texas, with cranes behind
 image_caption: "File photo: Crews assemble the launch tower's catch arms at Starbase, Texas, in September 2021. SpaceX has not started building at Pecan Island."
@@ -12,9 +12,11 @@ image_credit: "Photo: Lars Plougmann, CC BY-SA 2.0"
 image_source: https://www.flickr.com/photos/75062596@N00/51440134145
 sources:
 - SpaceX careers board, jobs listed at Pecan Island, LA, checked Nov. 21, 2026 | https://www.spacex.com/careers/jobs?location=pecan%2520island
-- SpaceX job postings data (Greenhouse), checked Nov. 21, Dec. 7 and Dec. 10, 2026 | https://boards-api.greenhouse.io/v1/boards/spacex/jobs
+- SpaceX job postings data (Greenhouse), checked Nov. 21, Dec. 7, Dec. 10 and Dec. 11, 2026 | https://boards-api.greenhouse.io/v1/boards/spacex/jobs
 ---
-SpaceX had 12 jobs posted for Pecan Island when we first ran this list on Saturday, Nov. 21. Fourteen are listed as of Thursday, Dec. 10. Here is every one, what it asks for and where to apply.
+SpaceX had 12 jobs posted for Pecan Island when we first ran this list on Saturday, Nov. 21. Fifteen are listed as of Friday, Dec. 11. Here is every one, what it asks for and where to apply.
+
+**Update, Dec. 11:** SpaceX posted a 15th job late Friday morning: a sourcing manager who buys cooling equipment for data centers. The posting says the job is based at Pecan Island. It does not say a data center is planned there, and the same job was posted for Memphis, Tennessee, the same day. It is listed under "Supplier jobs" below.
 
 **Update, Dec. 10:** SpaceX posted a 14th job Wednesday night: a manager to run the site's warehouse and materials operation, who will hire supervisors, leads and hourly associates. It is listed under "Construction and site jobs" below. [Our story on it is here.](/news/spacex-posts-14th-pecan-island-job-materials-manager-warehouse-texas-until-mid-2027/)
 
@@ -56,6 +58,9 @@ Bachelor's degree, 5 or more years in manufacturing, operations, materials or su
 An advanced degree and 3 or more years, a bachelor's degree and 5 or more years, or 9 or more years of experience in planning, purchasing, distribution or supply chain work, plus 3 or more years managing people. Starts in Texas and moves to Louisiana in mid-2027. [Apply](https://boards.greenhouse.io/spacex/jobs/8978767002?gh_jid=8978767002)
 
 ## Supplier jobs
+
+**Sourcing Manager, Cooling & Mechanical (SpaceXSI)** (posted Dec. 11)
+Buys and negotiates contracts for data center cooling equipment; the posting says the data centers support xAI's computing. Bachelor's degree and 5 or more years, or 9 or more years without a degree, in engineering, purchasing, contract negotiation, supply chain, or construction, facilities or data center management. Up to 50% travel. The posting says the job is on site at Pecan Island; it does not say a data center is planned there. [Apply](https://boards.greenhouse.io/spacex/jobs/8983016002?gh_jid=8983016002)
 
 **Supplier Development Engineer, Fabrications (Launch Site)** (posted Dec. 7)
 Bachelor's degree in engineering or another science or technical field and 1 or more years making or inspecting mechanical products. Works with the outside shops that build welded steel for launch mounts, towers and large tanks. Travel 60% to 85% of the work week. [Apply](https://boards.greenhouse.io/spacex/jobs/8974989002?gh_jid=8974989002)
