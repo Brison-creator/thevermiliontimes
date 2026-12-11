@@ -20,7 +20,7 @@ sources:
 
 I know what it's like to have no say.
 
-When I was a boy, home was wherever we could find a bed. Homeless shelters. Then the next place. Then the next. Every few months, a new address. People in offices made decisions about my family's life, and nobody ever asked us a thing.
+When I was a boy, home was wherever we could find a bed. Homeless shelters. Then the next place. Then the next. Every few months, a new address. People in offices made decisions about my brothers and me, and nobody ever asked us a thing.
 
 I never forgot that feeling. It's why I'm doing this.
 
