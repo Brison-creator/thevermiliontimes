@@ -836,23 +836,6 @@
   "year": 2021
  },
  {
-  "image": "/img/library/topics/starship-sn16-prototype-starbase-2021.jpg",
-  "alt": "A stainless steel Starship prototype standing upright on a stand, seen from the ground looking up.",
-  "caption": "The Starship SN16 prototype at SpaceX's Starbase in Texas on Sept. 5, 2021.",
-  "credit": "Photo: Lars Plougmann / Wikimedia Commons, CC BY-SA 2.0",
-  "license": "CC BY-SA 2.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Starship_SN16.jpeg",
-  "place": "Boca Chica, Texas",
-  "topic": "spacex",
-  "tags": [
-   "spacex",
-   "starbase texas",
-   "starship",
-   "prototype"
-  ],
-  "year": 2021
- },
- {
   "image": "/img/library/topics/merlin-and-raptor-engines-hawthorne-2020.jpg",
   "alt": "Two rocket engines on display stands outside a building, a smaller one at left and a larger one with dense plumbing at right.",
   "caption": "A SpaceX Merlin engine, left, and a sea-level Raptor engine at Hawthorne, California, in 2020.",
@@ -1663,7 +1646,7 @@
   "image": "/img/library/topics/louisiana-state-capitol-from-street-traffic-signals-2022.jpg",
   "alt": "The Louisiana State Capitol tower at the end of a downtown street, with traffic signals overhead, parked cars and bare trees.",
   "caption": "The Louisiana State Capitol seen from a downtown Baton Rouge street on Feb. 10, 2022.",
-  "credit": "Photo: theMinsk (public domain)",
+  "credit": "Photo: theMinsk / Wikimedia Commons, public domain",
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Downtown_Baton_Rouge,_Louisiana,_10_Feb_2022_-_13.jpg",
   "place": "Baton Rouge, Louisiana",
@@ -1681,7 +1664,7 @@
   "image": "/img/library/topics/louisiana-governors-mansion-baton-rouge-2007.jpg",
   "alt": "A white mansion with tall columns across the front, a large live oak wrapped in lights and two vehicles in the circular drive.",
   "caption": "The Louisiana Governor's Mansion in Baton Rouge, in a photo uploaded in 2007.",
-  "credit": "Photo: Sf46 (public domain)",
+  "credit": "Photo: Sf46 / Wikimedia Commons, public domain",
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:LAGovMansion.JPG",
   "place": "Baton Rouge, Louisiana",
@@ -2067,24 +2050,6 @@
   "year": 2015
  },
  {
-  "image": "/img/library/topics/new-townhouses-street-rockingham-virginia-2021.jpg",
-  "alt": "A row of new three-story townhouses with garages along a freshly paved street, with three people greeting each other on a driveway.",
-  "caption": "New townhomes in Rockingham, Virginia, on May 19, 2021.",
-  "credit": "Photo: USDA (public domain)",
-  "license": "Public domain (per Flickr page)",
-  "source": "https://www.flickr.com/photos/usdagov/51200684592/",
-  "place": "Rockingham, Virginia",
-  "topic": "business",
-  "tags": [
-   "new homes",
-   "housing",
-   "townhouses",
-   "home buying",
-   "real estate"
-  ],
-  "year": 2021
- },
- {
   "image": "/img/library/topics/welder-helmet-arc-training-baltimore-2020.jpg",
   "alt": "A welder in a dark helmet and heavy gloves holds a torch overhead, with a bright white arc and blue smoke above.",
   "caption": "A trainee welds at the Jane Addams Resource Corporation, a job training provider, in Baltimore, Maryland, on March 5, 2020.",
@@ -2395,25 +2360,6 @@
    "highway"
   ],
   "year": 2017
- },
- {
-  "image": "/img/library/topics/roundabout-construction-la-3158-louisiana-2010.jpg",
-  "alt": "A wide road construction zone lined with orange and white barrels and cones, with pine trees on both sides.",
-  "caption": "Roundabout construction on Louisiana Highway 3158 at Louisiana Highway 1067, Jan. 31, 2010.",
-  "credit": "Photo: Richard David Ramsey (public domain)",
-  "license": "Public domain",
-  "source": "https://commons.wikimedia.org/wiki/File:LA_3158_roundabout_construction_2010Jan31.JPG",
-  "place": "Louisiana (LA 3158 at LA 1067)",
-  "topic": "roads",
-  "tags": [
-   "road construction",
-   "dotd",
-   "roundabout",
-   "traffic barrels",
-   "louisiana",
-   "highway"
-  ],
-  "year": 2010
  },
  {
   "image": "/img/library/topics/louisiana-highway-3180-sign-vidalia-2026.jpg",
@@ -2755,7 +2701,7 @@
   "image": "/img/library/topics/hurricane-laura-aftermath-lake-charles-tower-guardsman-2020.jpg",
   "alt": "A soldier walks past a military loader and downed trees in front of a glass office tower with most of its windows blown out.",
   "caption": "Louisiana National Guard soldiers clear routes in Lake Charles, Louisiana, after Hurricane Laura, Aug. 27, 2020.",
-  "credit": "Photo: Louisiana National Guard/Josiah Pugh (public domain)",
+  "credit": "Photo: Josiah Pugh / Wikimedia Commons, public domain",
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Hurricane_Laura_aftermath_in_Lake_Charles_Louisiana.jpg",
   "place": "Lake Charles, Louisiana",
@@ -2793,7 +2739,7 @@
   "image": "/img/library/topics/hurricane-ida-destruction-house-power-lines-houma-2021.jpg",
   "alt": "A green house with its roof stripped to the rafters, a snapped utility pole and tangled power lines across the street.",
   "caption": "Destruction from Hurricane Ida in Houma, Louisiana, on Aug. 30, 2021.",
-  "credit": "Photo: FEMA/Julie Joseph (public domain)",
+  "credit": "Photo: Julie Joseph / U.S. Department of Defense (public domain)",
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Destruction_from_Hurricane_Ida_in_Houma,_Louisiana_30_August_2021.jpg",
   "place": "Houma, Louisiana",
@@ -2834,7 +2780,7 @@
   "credit": "Photo: jetheriot / Wikimedia Commons, CC BY 2.0",
   "license": "CC BY 2.0",
   "source": "https://commons.wikimedia.org/wiki/File:2016_Louisiana_Flood_-_14.jpg",
-  "place": "Louisiana (2016 flood)",
+  "place": "Louisiana (the file page gives the place as \"Hendersonville,\" seen from the Main Street bridge)",
   "topic": "weather",
   "tags": [
    "2016 flood",
@@ -2918,5 +2864,97 @@
    "assembly building"
   ],
   "year": 2026
+ },
+ {
+  "image": "/img/library/topics/la-1-lift-bridge-north-of-lockport-louisiana-2014.jpg",
+  "alt": "A pale green vertical lift bridge tower with large pulley wheels beside a two-lane highway.",
+  "caption": "A lift bridge along Louisiana Highway 1 north of Lockport, Louisiana, in April 2014.",
+  "credit": "Photo: formulanone / Wikimedia Commons, CC BY-SA 2.0",
+  "license": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:LA1-LiftBridgeNorthOfLockport_(26592189347).jpg",
+  "place": "Lockport, Louisiana",
+  "topic": "roads",
+  "tags": [
+   "lift bridge",
+   "movable bridge",
+   "la 1",
+   "bayou lafourche",
+   "louisiana"
+  ],
+  "year": 2014
+ },
+ {
+  "image": "/img/library/topics/company-canal-lift-bridge-la-1-lockport-2014.jpg",
+  "alt": "The view down a two-lane road toward a rusty steel vertical lift bridge with a control house above the roadway.",
+  "caption": "The Company Canal bridge on Louisiana Highway 1 in Lockport, Louisiana, built in 1959, seen in April 2014.",
+  "credit": "Photo: formulanone / Wikimedia Commons, CC BY-SA 2.0",
+  "license": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lockport_Company_Canal_Bridge_(33981508986).jpg",
+  "place": "Lockport, Louisiana",
+  "topic": "roads",
+  "tags": [
+   "lift bridge",
+   "movable bridge",
+   "la 1",
+   "louisiana",
+   "bridge"
+  ],
+  "year": 2014
+ },
+ {
+  "image": "/img/library/topics/hurricane-ida-damage-house-of-hope-houma-2021.jpg",
+  "alt": "A white metal building lettered House of Hope with its front wall panels peeled off, and downed poles and wires in the street.",
+  "caption": "Damaged buildings in Houma, Louisiana, the morning after Hurricane Ida made landfall, Aug. 30, 2021.",
+  "credit": "Photo: Alach11 / Wikimedia Commons, CC BY-SA 4.0",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Damage_in_Houma_Following_Hurricane_Ida.jpg",
+  "place": "Houma, Louisiana",
+  "topic": "weather",
+  "tags": [
+   "hurricane ida",
+   "houma",
+   "hurricane damage",
+   "downed power lines",
+   "louisiana"
+  ],
+  "year": 2021
+ },
+ {
+  "image": "/img/library/topics/nws-mobile-forecast-office-radar-dome-night-2014.jpg",
+  "alt": "A brick National Weather Service office at night with ground lights on and a radar dome on a tower behind it, sleet covering the ground.",
+  "caption": "The National Weather Service office at Mobile Regional Airport, Alabama, covered in sleet on Jan. 28, 2014.",
+  "credit": "Photo: National Weather Service Mobile (public domain)",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:National_Weather_Service_Mobile_Office_-_2014-01-28.jpg",
+  "place": "Mobile, Alabama",
+  "topic": "weather",
+  "tags": [
+   "national weather service",
+   "forecast office",
+   "radar",
+   "winter weather",
+   "sleet",
+   "gulf coast"
+  ],
+  "year": 2014
+ },
+ {
+  "image": "/img/library/topics/starship-liftoff-flight-11-starbase-2025.jpg",
+  "alt": "A Starship rocket climbing on a bright flame above a large cloud of orange-brown exhaust, with water in the foreground.",
+  "caption": "Starship lifts off from Starbase, Texas, on its 11th flight test, Oct. 13, 2025.",
+  "credit": "Photo: Shujianyang / Wikimedia Commons, CC BY-SA 4.0",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Starship_lifted_off_from_Starbase_during_flight_test_11.jpg",
+  "place": "Boca Chica, Texas",
+  "topic": "spacex",
+  "tags": [
+   "spacex",
+   "starbase texas",
+   "starship",
+   "launch",
+   "liftoff",
+   "flight 11"
+  ],
+  "year": 2025
  }
 ]
