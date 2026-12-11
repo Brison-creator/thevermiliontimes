@@ -4,12 +4,12 @@ deck: "The group that picked Acadiana's tracts says it looked at Kaplan, knew of
 section: government
 date: 2026-12-03
 time: 16:40
-updated: 2026-12-07
+updated: 2026-12-11
 image: /img/photos/kaplan-left-off-opportunity-zone-list-graphic.jpg
 image_alt: "A dark graphic headed Why Kaplan was left out. It lists five numbers: 7 Vermilion tracts qualified, 32.5 percent poverty rate in Kaplan, 0 requests for Kaplan, 4 people in the parish got the draft, and 10 years the list is locked. A red band at the bottom reads Senator: neither I nor my office was consulted"
 image_caption: "What the records and the written answers show."
 image_credit: "Graphic: The Vermilion Times"
-disclosure: "Disclosure: Brison McPhail, publisher of The Vermilion Times, also owns Rocket Farm, an RV park in development in Kaplan."
+disclosure: "Disclosure: Brison McPhail, publisher of The Vermilion Times, also owns Rocket Farm, rental cabins for workers planned near Kaplan."
 sources:
 - Internal Revenue Service, Notice 2018-48, list of designated Qualified Opportunity Zones, including Vermilion Parish census tract 22113950700 (tract 9507), 2018 | https://www.irs.gov/pub/irs-drop/n-18-48.pdf
 - André Breaux, VP, Policy & Strategic Initiatives, One Acadiana, written answers to The Vermilion Times, Dec. 1 and Dec. 2, 2026
@@ -22,6 +22,7 @@ sources:
 - André Breaux, One Acadiana, email to The Vermilion Times, Dec. 4, 2026
 - Sen. Bob Hensgens, email to The Vermilion Times, Dec. 4, 2026
 - The Vermilion Times, "Pecan Island and Downtown Abbeville Named Federal Opportunity Zones," Nov. 24, 2026 | https://thevermiliontimes.com/news/pecan-island-downtown-abbeville-named-federal-opportunity-zones/
+- Sara Gary, CEO, Acadiana Planning Commission, written answers to The Vermilion Times, Dec. 11, 2026, with the slide deck presented at the commission's Feb. 12, 2026 board meeting (19 slides)
 ---
 Kaplan is the closest city to Pecan Island. Its poverty rate is higher than the coast's. It qualified to be a federal Opportunity Zone.
 
@@ -196,6 +197,16 @@ Hensgens said the same: "The Legislature and state cannot add or swap tracts mid
 What can be done, he said, is to steer other state help toward Kaplan and the other places left off: "LED incentives, capital outlay, infrastructure funding, workforce programs, and local partnerships." He added: "I am open to any concrete ideas that advance that goal."
 
 Breaux said being left off does not close a door. "A tract that was not designated is still open to investment, and we will continue working to support investment across Vermilion Parish, including Kaplan."
+
+## Update, Dec. 11: the Acadiana Planning Commission answers
+
+The Times sent the Acadiana Planning Commission questions on Dec. 1 about a Feb. 12 meeting where Opportunity Zones were presented. Its chief executive, Sara Gary, answered in writing Friday afternoon, Dec. 11, and sent the slide deck.
+
+- **The presentation.** The commission, One Acadiana, UL and Louisiana Economic Development presented the deck at the commission's Feb. 12 board meeting, Gary wrote. The Times read the text of all 19 slides. The deck is a general overview of the program and the selection timeline. Its text names no census tracts.
+- **Who was there for Vermilion.** "Keith Roy attended for Vermilion Parish," she wrote. Roy is the Police Jury's parish administrator.
+- **Kaplan.** "The City of Kaplan was not in attendance at the Feb. 12th APC Board meeting," Gary wrote.
+- **Public comment.** There was a public comment period at that meeting, she wrote.
+- **Referred elsewhere.** On how tracts were chosen, whether the Vermilion list changed between February and October, and why Tract 9504 was not recommended, Gary referred the Times to One Acadiana, which she said handled that work.
 
 ## What we still do not know
 
