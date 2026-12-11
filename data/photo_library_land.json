@@ -1567,5 +1567,354 @@
    "birds"
   ],
   "year": null
+ },
+ {
+  "image": "/img/library/land/egrets-in-flooded-rice-field-louisiana.jpg",
+  "alt": "White egrets and other water birds stand in a flooded green field in front of a dark tree line.",
+  "caption": "Water birds in Louisiana farmland flooded after the rice harvest.",
+  "credit": "Photo: USDA Natural Resources Conservation Service (public domain)",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:NRCSLA00021_-_Louisiana_(4437)(NRCS_Photo_Gallery).jpg",
+  "place": "Louisiana (exact location not given by the source)",
+  "in_vermilion": false,
+  "tags": [
+   "egret",
+   "waterfowl",
+   "rice",
+   "flooded field",
+   "wildlife",
+   "birds"
+  ],
+  "year": null
+ },
+ {
+  "image": "/img/library/land/crawfish-harvest-boat-rice-field-acadia-parish-2022-1.jpg",
+  "alt": "A flat-bottomed crawfish boat with a white canopy moves through a flooded rice field, its driver seated at the stern.",
+  "caption": "Crawfish are harvested from a flooded rice field beside Interstate 10 in Acadia Parish, March 12, 2022.",
+  "credit": "Photo: Lance Cheung / USDA (public domain)",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Crawfish_Harvest_(20220312-OC-LSC-0126).jpg",
+  "place": "Acadia Parish, Louisiana",
+  "in_vermilion": false,
+  "tags": [
+   "crawfish",
+   "crawfish harvest",
+   "rice",
+   "crawfish pond",
+   "farm"
+  ],
+  "year": 2022
+ },
+ {
+  "image": "/img/library/land/crawfish-harvest-boat-rice-field-acadia-parish-2022-2.jpg",
+  "alt": "A crawfish boat with a white canopy and a steerable push wheel works through shallow water and rice stubble.",
+  "caption": "A crawfish boat works a flooded rice field beside Interstate 10 in Acadia Parish, March 12, 2022.",
+  "credit": "Photo: Lance Cheung / USDA (public domain)",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Crawfish_Harvest_(20220312-OC-LSC-0129).jpg",
+  "place": "Acadia Parish, Louisiana",
+  "in_vermilion": false,
+  "tags": [
+   "crawfish",
+   "crawfish harvest",
+   "rice",
+   "crawfish pond",
+   "farm"
+  ],
+  "year": 2022
+ },
+ {
+  "image": "/img/library/land/crawfish-boat-flooded-field-acadia-parish-2022.jpg",
+  "alt": "A canopied crawfish boat crosses a flooded field marked by small trap floats, with utility poles and trees behind.",
+  "caption": "A crawfish boat runs traps in a flooded rice field in Acadia Parish, March 12, 2022.",
+  "credit": "Photo: Lance Cheung / USDA (public domain)",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Crawfish_Harvest_(20220312-OC-LSC-0165).jpg",
+  "place": "Acadia Parish, Louisiana",
+  "in_vermilion": false,
+  "tags": [
+   "crawfish",
+   "crawfish harvest",
+   "rice",
+   "crawfish pond",
+   "farm"
+  ],
+  "year": 2022
+ },
+ {
+  "image": "/img/library/land/palmetto-island-state-park-lagoon-2011.jpg",
+  "alt": "A still lagoon reflects bare winter trees and a blue sky streaked with thin clouds.",
+  "caption": "A lagoon in Palmetto Island State Park, 2011.",
+  "credit": "Photo: mcandrus / Wikimedia Commons, CC BY 2.0",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Palmetto_Island_State_Park.jpg",
+  "place": "Palmetto Island State Park, Vermilion Parish, Louisiana",
+  "in_vermilion": true,
+  "tags": [
+   "palmetto island",
+   "lagoon",
+   "cypress",
+   "state park"
+  ],
+  "year": 2011
+ },
+ {
+  "image": "/img/library/land/richard-cattle-auction-barn-abbeville-2008.jpg",
+  "alt": "A long, weathered wooden barn with a rusted metal roof sits among green trees at the end of a gravel drive.",
+  "caption": "The Richard Cattle Auction Barn at Abbeville, built from 1937 to 1946, photographed in 2008.",
+  "credit": "Photo: Jerrye & Roy Klotz, MD / Wikimedia Commons, CC BY-SA 4.0",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:RICHARD_CATTLE_AUCTION_BARN,_ABBEVILLE,_VERMILION.jpg",
+  "place": "Abbeville, Louisiana",
+  "in_vermilion": true,
+  "tags": [
+   "cattle",
+   "auction barn",
+   "abbeville",
+   "farm"
+  ],
+  "year": 2008
+ },
+ {
+  "image": "/img/library/land/bald-cypress-lacassine-refuge.jpg",
+  "alt": "Bald cypress trees stand in calm water, some bare and some leafed out, under a cloudy sky.",
+  "caption": "Bald cypress at Lacassine National Wildlife Refuge.",
+  "credit": "Photo: Steve Hillebrand / U.S. Fish and Wildlife Service (public domain)",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Bald_cypress_-_Lacassine_National_Wildlife_Refuge.JPG",
+  "place": "Lacassine National Wildlife Refuge, Louisiana",
+  "in_vermilion": false,
+  "tags": [
+   "cypress",
+   "marsh",
+   "refuge",
+   "swamp"
+  ],
+  "year": null
+ },
+ {
+  "image": "/img/library/land/coast-guard-cutter-pelican-commissioning-abbeville-2001.jpg",
+  "alt": "A white Coast Guard patrol boat strung with signal flags and bunting is moored at a pier, with a crowd on the dock.",
+  "caption": "The Coast Guard cutter Pelican on its commissioning day at Abbeville, Jan. 8, 2001.",
+  "credit": "Photo: Patrick Montgomery / U.S. Coast Guard (public domain)",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:USCGC_Pelican,_decorated_with_flags,_on_her_commissioning_day,_2001-01-08_-a.jpg",
+  "place": "Abbeville, Louisiana",
+  "in_vermilion": true,
+  "tags": [
+   "coast guard",
+   "abbeville",
+   "boats",
+   "vermilion river"
+  ],
+  "year": 2001
+ },
+ {
+  "image": "/img/library/land/alligator-basking-cameron-prairie-refuge-1.jpg",
+  "alt": "A large alligator lies stretched along a muddy bank beside the water, with dry brush behind.",
+  "caption": "An alligator basks in the sun at Cameron Prairie National Wildlife Refuge.",
+  "credit": "Photo: U.S. Fish and Wildlife Service (public domain)",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Alligator_at_Lacassine_Pool_-_DPLA_-_d7c83ef4a7a70ac4bb23ed96ae54b858.jpg",
+  "place": "Cameron Prairie National Wildlife Refuge, Louisiana",
+  "in_vermilion": false,
+  "tags": [
+   "alligator",
+   "marsh",
+   "wildlife",
+   "refuge"
+  ],
+  "year": null
+ },
+ {
+  "image": "/img/library/land/alligator-on-shore-cameron-prairie-refuge-2.jpg",
+  "alt": "An alligator rests on a grassy bank at the water's edge among bare reed stalks, its reflection in the water.",
+  "caption": "An alligator suns by the shore at Cameron Prairie National Wildlife Refuge.",
+  "credit": "Photo: Steve Hillebrand / U.S. Fish and Wildlife Service (public domain)",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:American_Alligator_-_DPLA_-_725b2e4c5cb81e70933915fef053c730.jpg",
+  "place": "Cameron Prairie National Wildlife Refuge, Louisiana",
+  "in_vermilion": false,
+  "tags": [
+   "alligator",
+   "marsh",
+   "wildlife",
+   "refuge"
+  ],
+  "year": null
+ },
+ {
+  "image": "/img/library/land/alligator-sliding-into-water-sabine-refuge.jpg",
+  "alt": "An alligator slides from a grassy bank into brown water, its tail raised behind it.",
+  "caption": "An alligator slips into the water at Sabine National Wildlife Refuge.",
+  "credit": "Photo: Steve Hillebrand / U.S. Fish and Wildlife Service (public domain)",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:American_alligator_-_DPLA_-_222e47126d004fe67edd53e28eef131e.jpg",
+  "place": "Sabine National Wildlife Refuge, Louisiana",
+  "in_vermilion": false,
+  "tags": [
+   "alligator",
+   "marsh",
+   "wildlife",
+   "refuge"
+  ],
+  "year": null
+ },
+ {
+  "image": "/img/library/land/alligator-mouth-open-cameron-prairie-refuge.jpg",
+  "alt": "An alligator lies on a sandy bank with its jaws open, water behind it.",
+  "caption": "An alligator suns by the shore at Cameron Prairie National Wildlife Refuge.",
+  "credit": "Photo: Steve Hillebrand / U.S. Fish and Wildlife Service (public domain)",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:American_alligator_-_DPLA_-_8d67b3de4d5522ffee77c351b0699f78.jpg",
+  "place": "Cameron Prairie National Wildlife Refuge, Louisiana",
+  "in_vermilion": false,
+  "tags": [
+   "alligator",
+   "marsh",
+   "wildlife",
+   "refuge"
+  ],
+  "year": null
+ },
+ {
+  "image": "/img/library/land/spoonbills-ibises-egrets-in-flight-cameron-prairie-refuge.jpg",
+  "alt": "A crowded flock of pink roseate spoonbills and white ibises and egrets takes flight together.",
+  "caption": "Roseate spoonbills, white ibises and egrets in flight at Cameron Prairie National Wildlife Refuge.",
+  "credit": "Photo: Steve Hillebrand / U.S. Fish and Wildlife Service (public domain)",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Birds_in_flight_-_DPLA_-_7aa735c12c853dea8c043351df8726b1.jpg",
+  "place": "Cameron Prairie National Wildlife Refuge, Louisiana",
+  "in_vermilion": false,
+  "tags": [
+   "roseate spoonbill",
+   "ibis",
+   "egret",
+   "birds",
+   "wildlife",
+   "refuge"
+  ],
+  "year": null
+ },
+ {
+  "image": "/img/library/land/green-shrimp-boat-at-dock-abbeville-2022.jpg",
+  "alt": "A green steel shrimp boat is tied to a dock stacked with wooden pallets, with a man standing on the dock beside it.",
+  "caption": "A shrimp boat at the dock during turtle excluder device checks at Abbeville, March 2022.",
+  "credit": "Photo: Louisiana Sea Grant / Wikimedia Commons, CC BY 2.0",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Turtle_Excluder_Checks-Abbeville_3-15-22_-_058.jpg",
+  "place": "Abbeville, Louisiana",
+  "in_vermilion": true,
+  "tags": [
+   "shrimp boat",
+   "abbeville",
+   "dock",
+   "fishing"
+  ],
+  "year": 2022
+ },
+ {
+  "image": "/img/library/land/blue-shrimp-boat-bow-abbeville-2022.jpg",
+  "alt": "The blue bow of a shrimp boat, hung with black tire fenders and mooring lines, at a dock with nets in its rigging.",
+  "caption": "A shrimp boat at the dock during turtle excluder device checks at Abbeville, March 2022.",
+  "credit": "Photo: Louisiana Sea Grant / Wikimedia Commons, CC BY 2.0",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Turtle_Excluder_Checks-Abbeville_3-15-22_-_071.jpg",
+  "place": "Abbeville, Louisiana",
+  "in_vermilion": true,
+  "tags": [
+   "shrimp boat",
+   "abbeville",
+   "dock",
+   "fishing"
+  ],
+  "year": 2022
+ },
+ {
+  "image": "/img/library/land/shrimp-boat-and-pallets-abbeville-2022.jpg",
+  "alt": "A green shrimp boat numbered 1050023, with nets hung in its rigging and several people on deck, sits at a dock with stacks of wooden pallets in the foreground.",
+  "caption": "A shrimp boat at the dock during turtle excluder device checks at Abbeville, March 2022.",
+  "credit": "Photo: Louisiana Sea Grant / Wikimedia Commons, CC BY 2.0",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Turtle_Excluder_Checks-Abbeville_3-15-22_-_082.jpg",
+  "place": "Abbeville, Louisiana",
+  "in_vermilion": true,
+  "tags": [
+   "shrimp boat",
+   "abbeville",
+   "dock",
+   "fishing"
+  ],
+  "year": 2022
+ },
+ {
+  "image": "/img/library/land/marsh-bank-intracoastal-canal-2014.jpg",
+  "alt": "A low green marsh bank with shrubs rises from brown water under a blue sky.",
+  "caption": "A marsh bank along the water. Photographed on a Louisiana Sea Grant boat trip titled 'Intracoastal Canal,' May 19, 2014; the source does not give the exact location.",
+  "credit": "Photo: Louisiana Sea Grant / Wikimedia Commons, CC BY 2.0",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Intracoastal_Canal_-_5-19-2014_-_001.jpg",
+  "place": "Intracoastal Canal, Louisiana (exact location not given by the source)",
+  "in_vermilion": false,
+  "tags": [
+   "marsh",
+   "intracoastal waterway",
+   "canal",
+   "coast"
+  ],
+  "year": 2014
+ },
+ {
+  "image": "/img/library/land/wooded-bank-channel-marker-intracoastal-canal-2014.jpg",
+  "alt": "Green trees and tall marsh grass line the bank of a brown waterway.",
+  "caption": "A wooded bank along the water. Photographed on a Louisiana Sea Grant boat trip titled 'Intracoastal Canal,' May 19, 2014; the source does not give the exact location.",
+  "credit": "Photo: Louisiana Sea Grant / Wikimedia Commons, CC BY 2.0",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Intracoastal_Canal_-_5-19-2014_-_006.jpg",
+  "place": "Intracoastal Canal, Louisiana (exact location not given by the source)",
+  "in_vermilion": false,
+  "tags": [
+   "marsh",
+   "intracoastal waterway",
+   "canal",
+   "trees"
+  ],
+  "year": 2014
+ },
+ {
+  "image": "/img/library/land/boatyard-shrimp-boats-cranes-intracoastal-canal-2014.jpg",
+  "alt": "A boatyard seen across the water, with shrimp boats, cranes and work barges along the shore.",
+  "caption": "A boatyard seen from the water. Photographed on a Louisiana Sea Grant boat trip titled 'Intracoastal Canal,' May 19, 2014; the source does not give the exact location.",
+  "credit": "Photo: Louisiana Sea Grant / Wikimedia Commons, CC BY 2.0",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Intracoastal_Canal_-_5-19-2014_-_018.jpg",
+  "place": "Intracoastal Canal, Louisiana (exact location not given by the source)",
+  "in_vermilion": false,
+  "tags": [
+   "boatyard",
+   "shrimp boat",
+   "intracoastal waterway",
+   "port",
+   "work"
+  ],
+  "year": 2014
+ },
+ {
+  "image": "/img/library/land/crew-boat-and-quarter-barge-2014.jpg",
+  "alt": "A gray crew boat is tied alongside a long two-story quarter barge on open brown water.",
+  "caption": "A crew boat and a quarter barge. Photographed on a Louisiana Sea Grant boat trip titled 'Intracoastal Canal,' May 19, 2014; the source does not give the exact location.",
+  "credit": "Photo: Louisiana Sea Grant / Wikimedia Commons, CC BY 2.0",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Intracoastal_Canal_-_5-19-2014_-_021.jpg",
+  "place": "Intracoastal Canal, Louisiana (exact location not given by the source)",
+  "in_vermilion": false,
+  "tags": [
+   "crew boat",
+   "barge",
+   "intracoastal waterway",
+   "oil and gas",
+   "work"
+  ],
+  "year": 2014
  }
 ]
