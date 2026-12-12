@@ -1,10 +1,10 @@
 ---
 title: "Every SpaceX Job Open at Pecan Island Right Now: What Each One Requires and How to Apply"
-deck: Fifteen jobs as of Dec. 11, one of them new. One needs only a high school diploma. Five start in Texas and move here in 2027. None lists pay, and no welder, electrician, operator or laborer jobs are posted yet.
+deck: Sixteen jobs as of Dec. 12, two of them posted Friday. Two need only a high school diploma. Five start in Texas and move here in 2027. None lists pay, and no welder, electrician, operator or laborer jobs are posted yet.
 section: starbase
 date: 2026-11-21
 time: 18:30
-updated: 2026-12-11
+updated: 2026-12-12
 image: /img/photos/starbase-texas-tower-arms-construction-2021.jpg
 image_alt: Workers in hard hats stand beside the huge black steel arms of SpaceX's launch tower as they are assembled on the ground at Starbase, Texas, with cranes behind
 image_caption: "File photo: Crews assemble the launch tower's catch arms at Starbase, Texas, in September 2021. SpaceX has not started building at Pecan Island."
@@ -12,9 +12,11 @@ image_credit: "Photo: Lars Plougmann, CC BY-SA 2.0"
 image_source: https://www.flickr.com/photos/75062596@N00/51440134145
 sources:
 - SpaceX careers board, jobs listed at Pecan Island, LA, checked Nov. 21, 2026 | https://www.spacex.com/careers/jobs?location=pecan%2520island
-- SpaceX job postings data (Greenhouse), checked Nov. 21, Dec. 7, Dec. 10 and Dec. 11, 2026 | https://boards-api.greenhouse.io/v1/boards/spacex/jobs
+- SpaceX job postings data (Greenhouse), checked Nov. 21, Dec. 7, Dec. 10, Dec. 11 and Dec. 12, 2026 | https://boards-api.greenhouse.io/v1/boards/spacex/jobs
 ---
-SpaceX had 12 jobs posted for Pecan Island when we first ran this list on Saturday, Nov. 21. Fifteen are listed as of Friday, Dec. 11. Here is every one, what it asks for and where to apply.
+SpaceX had 12 jobs posted for Pecan Island when we first ran this list on Saturday, Nov. 21. Sixteen are listed as of Saturday, Dec. 12. Here is every one, what it asks for and where to apply.
+
+**Update, Dec. 12:** SpaceX posted a 16th job Friday afternoon: a security systems manager, which asks for a high school diploma and 7 or more years working on cameras, door access and alarm systems. It is listed under "Jobs that need a high school diploma" below. [Our story on it is here.](/news/spacex-posts-16th-pecan-island-job-security-technology-manager-high-school-diploma-7-years/) The older security job now carries the title Sr. Physical Security Technology Specialist on the board.
 
 **Update, Dec. 11:** SpaceX posted a 15th job late Friday morning: a sourcing manager who buys cooling equipment for data centers. The posting says the job is based at Pecan Island. It does not say a data center is planned there, and the same job was posted for Memphis, Tennessee, the same day. It is listed under "Supplier jobs" below.
 
@@ -32,9 +34,12 @@ Three things to know first:
 - **No craft jobs are posted yet.** There are no openings for welders, electricians, equipment operators, pipefitters or laborers at Pecan Island on SpaceX's board. The jobs so far are for the managers, engineers and security staff who come before construction.
 - **We check the board every day** and will report new postings as they appear.
 
-## A job that needs a high school diploma
+## Jobs that need a high school diploma
 
-**Sr. Physical Security Hardware Specialist** (posted Nov. 17)
+**Physical Security Technology Manager** (posted Dec. 11)
+High school diploma or equivalent, plus 7 or more years working with security systems such as cameras, door access, alarms or fire systems. Needs a driver's license, comfort working at heights up to 300 feet with safety gear, and travel up to 35% of the time. [Apply](https://boards.greenhouse.io/spacex/jobs/8983677002?gh_jid=8983677002)
+
+**Sr. Physical Security Technology Specialist** (posted Nov. 17; first listed as Sr. Physical Security Hardware Specialist)
 High school diploma or equivalent, plus 5 or more years working with security systems such as cameras, door access, alarms or fire systems. Needs a driver's license and comfort working at heights up to 300 feet with safety gear. [Apply](https://boards.greenhouse.io/spacex/jobs/8943802002?gh_jid=8943802002)
 
 **Sr. Physical Security Specialist** (posted Nov. 18, removed by Nov. 24)
