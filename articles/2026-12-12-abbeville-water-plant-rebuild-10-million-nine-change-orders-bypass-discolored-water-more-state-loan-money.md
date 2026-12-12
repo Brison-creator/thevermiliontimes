@@ -3,7 +3,7 @@ title: "Abbeville's Water Plant Rebuild Has Grown by $1.5 Million to $10 Million
 deck: "City records show nine change orders, a plant that has run in \"bypass mode\" since at least mid-August, and discolored water the city says passes every state test. Whether the council approved the new loan request is not yet in a published record."
 section: government
 date: 2026-12-12
-time: 15:58
+time: 16:08
 image: /img/photos/abbeville-water-plant-filter-gallery-city-photo.jpg
 image_alt: "Inside a tiled industrial building, metal walkways and railings run beside dark, water-filled basins, with three slanted control consoles on the walkway and hanging lamps overhead"
 image_caption: "Inside Abbeville's water plant, in a photo the city posted on its Public Works page in September 2025, titled \"Water Plant.\" The city does not give the date it was taken."
