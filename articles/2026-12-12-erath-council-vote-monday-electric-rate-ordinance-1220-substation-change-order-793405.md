@@ -3,7 +3,7 @@ title: "Erath Council Is Set to Vote Monday on an Electric Rate Ordinance. The T
 deck: "The agenda for Monday's 5 p.m. meeting lists the adoption of Ordinance 1220 on electrical service rates. Town minutes also show a $793,405 change order on the new electrical substation, a job awarded in August at $2,747,995."
 section: government
 date: 2026-12-12
-time: 17:40
+time: 16:05
 image: /img/photos/erath-city-hall-municipal-complex-town-photo.jpg
 image_alt: "A round, one-story brick building with a white dome and the words Municipal Complex over the entrance, behind a row of flagpoles and a blue mailbox"
 image_caption: "Erath's City Hall at 115 W. Edwards St., in a photo from the town's website. The town does not give the date."
