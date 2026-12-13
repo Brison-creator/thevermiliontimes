@@ -1,5 +1,5 @@
 ---
-title: "Mayor-Elect Efrem “Zim” Livingston"
+title: "Efrem “Zim” Livingston Wins Gueydan Mayor’s Race"
 deck: "He beat fellow alderman Jason Suire in Saturday's runoff. He takes office Jan. 1 with an all-new board and a town budget that finished 2026 in the red."
 section: government
 byline: The Vermilion Times
