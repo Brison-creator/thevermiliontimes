@@ -1,13 +1,13 @@
 ---
-title: "Mayor-Elect Efrem \"Zim\" Livingston"
+title: "Mayor-Elect Efrem “Zim” Livingston"
 deck: "He beat fellow alderman Jason Suire in Saturday's runoff. He takes office Jan. 1 with an all-new board and a town budget that finished 2026 in the red."
 section: government
 byline: The Vermilion Times
 date: 2026-12-12
 time: 21:55
 image: /img/photos/gueydan-mayor-elect-livingston-city-hall.jpg
-image_alt: "Two photos side by side. On the left, a portrait of Efrem \"Zim\" Livingston. On the right, Gueydan City Hall, a cream-colored 1936 building with a red tile roof and flags on the lawn."
-image_caption: "Efrem \"Zim\" Livingston, left, and Gueydan City Hall, where the new mayor takes office Jan. 1."
+image_alt: "Two photos side by side. On the left, a portrait of Efrem “Zim” Livingston. On the right, Gueydan City Hall, a cream-colored 1936 building with a red tile roof and flags on the lawn."
+image_caption: "Efrem “Zim” Livingston, left, and Gueydan City Hall, where the new mayor takes office Jan. 1."
 image_credit: "Portrait: from his campaign. City Hall: Brison McPhail / The Vermilion Times"
 sources:
 - Jason Suire, text message to The Vermilion Times, Dec. 12, 2026
