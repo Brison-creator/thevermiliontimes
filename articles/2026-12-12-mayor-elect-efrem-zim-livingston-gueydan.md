@@ -10,7 +10,7 @@ image_alt: "Two photos side by side. On the left, a portrait of Efrem “Zim” 
 image_caption: "Efrem “Zim” Livingston, left, and Gueydan City Hall, where the new mayor takes office Jan. 1."
 image_credit: "Portrait: from his campaign. City Hall: Brison McPhail / The Vermilion Times"
 sources:
-- Jason Suire, text message to The Vermilion Times, Dec. 12, 2026
+- Jason Suire, text message to The Vermilion Times, Dec. 12, 2026, and statement to the Times, Dec. 14, 2026
 - Louisiana Secretary of State, election results portal (count not complete at publication) | https://voterportal.sos.la.gov
 - The Vermilion Times, "What You Are Voting For Saturday," Dec. 9, 2026 | https://thevermiliontimes.com/news/gueydan-mayor-runoff-what-you-are-voting-for-saturday/
 - The Vermilion Times, "Gueydan Mayor, Side by Side," Dec. 10, 2026, updated Dec. 11 | https://thevermiliontimes.com/news/gueydan-mayor-side-by-side-livingston-suire-10-questions-in-their-own-words/
@@ -20,7 +20,9 @@ Efrem "Zim" Livingston will be Gueydan's next mayor.
 
 The Democratic alderman beat fellow alderman Jason Suire, a Republican, in Saturday's runoff. Suire conceded in a text message to the Times Saturday night: "I lost this one, I'll be back though."
 
-The state had not posted a complete count when this story was published. The Times will add the final numbers when it does.
+Suire told the Times on Monday that he finished three votes short. The Times has not confirmed that margin against the state's posted count and will add the official numbers when it does.
+
+*Updated Dec. 14 with the margin as Suire described it.*
 
 
 ## How the race got here
