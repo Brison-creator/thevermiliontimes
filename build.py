@@ -629,6 +629,14 @@ about_body=f'''<article class="page">
   <h1>Of the Parish, for the Parish</h1>
   <p class="deck">The Vermilion Times is an independent digital news outlet covering Vermilion Parish, Louisiana, and Starbase Louisiana: {TAGLINE}.</p>
   <p class="dropcap">We started this paper because Vermilion Parish deserves steady, local coverage: of its government, its schools, its businesses and its people. We are independent, we are not owned by any company or political group, and we answer to our readers.</p>
+  <h2 id="mission">Why We&rsquo;re Here</h2>
+  <p>We want financial success for everyone willing to work for it. We want unity, not division. Most of us want the same things in life: to be happy, to prosper, and to have a chance to do something great or make a difference.</p>
+  <p>We believe in the freedom to speak and write with conviction. Politics can be a lot of noise. What matters is the policies that are enacted and what they actually accomplish.</p>
+  <p>A stronger community comes from knowing the facts, understanding them, and knowing what to do with them. We hope that, somewhere along the way, we get past our differences because we worked together.</p>
+  <p>You have a voice, and you have power. You should never feel helpless about making a difference in your own community.</p>
+  <p>Facts, with the paperwork provided. Opinions, labeled as such. It&rsquo;s really that simple.</p>
+  <p>That&rsquo;s what we believe. That&rsquo;s why we&rsquo;re here.</p>
+  <p><i>Brison McPhail, publisher</i></p>
   <h2>What We Cover</h2>
   <p>Local government and public meetings, schools and sports, business, faith and community life, agriculture and the coast, and the changes coming to the parish, including the announced Starbase Louisiana launch site at Pecan Island.</p>
   <h2 id="standards">Our Standards</h2>
