@@ -629,6 +629,9 @@ about_body=f'''<article class="page">
   <h1>Of the Parish, for the Parish</h1>
   <p class="deck">The Vermilion Times is an independent digital news outlet covering Vermilion Parish, Louisiana, and Starbase Louisiana: {TAGLINE}.</p>
   <h2 id="mission">Why We&rsquo;re Here</h2>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kalam:wght@400&display=swap">
+  <style>.hand-note{{background:#fffdf6;border:1px solid #e3dcc6;box-shadow:0 2px 8px rgba(0,0,0,.08);padding:22px 24px 14px;margin:14px 0 30px;color:#1b2a4a}}.hand-note p{{font-family:'Kalam','Segoe Print','Bradley Hand',cursive;font-size:1.22rem;line-height:1.5;margin:0 0 .8em}}.hand-note .note-sig{{margin-top:1em}}</style>
+  <div class="hand-note">
   <p>People,</p>
   <p>We want financial success for everyone willing to work for it. We want unity, not division. Most of us want the same things in life: to be happy, to prosper, and to have a chance to do something great or make a difference.</p>
   <p>We believe in the freedom to speak and write with conviction. Politics can be a lot of noise. What matters is the policies that are enacted and what they actually accomplish.</p>
@@ -636,7 +639,8 @@ about_body=f'''<article class="page">
   <p>You have a voice, and you have power. You should never feel helpless about making a difference in your own community.</p>
   <p>Facts, with the paperwork provided. Opinions, labeled as such. It&rsquo;s really that simple.</p>
   <p>That&rsquo;s what we believe. That&rsquo;s why we&rsquo;re here.</p>
-  <p><i>Brison McPhail, publisher</i></p>
+  <p class="note-sig">&mdash; Brison, The VT</p>
+  </div>
   <p class="dropcap">We started this paper because Vermilion Parish deserves steady, local coverage: of its government, its schools, its businesses and its people. We are independent, we are not owned by any company or political group, and we answer to our readers.</p>
   <h2>What We Cover</h2>
   <p>Local government and public meetings, schools and sports, business, faith and community life, agriculture and the coast, and the changes coming to the parish, including the announced Starbase Louisiana launch site at Pecan Island.</p>
