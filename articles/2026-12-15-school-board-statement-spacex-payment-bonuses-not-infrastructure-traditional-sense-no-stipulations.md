@@ -4,10 +4,10 @@ deck: "The lease calls the first $20 million a Community Infrastructure Investme
 section: schools
 date: 2026-12-15
 time: 15:08
-image: /img/docs/school-board-statement-spacex-payment-2026-12-15.jpg
-image_alt: "A one-page statement on Vermilion Parish School Board letterhead addressed to Brison McPhail of the Vermilion Times, giving the board's official statement on the one-time employee stipends paid from SpaceX funds"
-image_caption: "The School Board's statement to the Times, received Dec. 15, 2026."
-image_credit: "Record: Vermilion Parish School Board"
+image: /img/docs/superintendent-byler-and-school-board-statement-2026-12-15.jpg
+image_alt: "Superintendent Thomas J. Byler, in a white shirt and red tie, beside the one-page statement the Vermilion Parish School Board sent to the Vermilion Times"
+image_caption: "Superintendent Thomas J. Byler, who sent the School Board's statement to the Times on Dec. 15, 2026."
+image_credit: "Photo and record: Vermilion Parish School Board"
 sources:
 - Vermilion Parish School Board, official statement to The Vermilion Times, sent by Superintendent Thomas J. Byler, Dec. 15, 2026
 - Vermilion Parish School System, Superintendent Thomas J. Byler, emails to The Vermilion Times, Dec. 8 and Dec. 14, 2026
@@ -31,6 +31,8 @@ On Dec. 11 the Times asked Superintendent Thomas J. Byler: "Does the School Boar
 ## The board's answer
 
 Byler sent the board's statement Tuesday morning, a day before the deadline the Times had given. He had written Monday that he would consult the board's president first, because the board is "nine elected officials and I am the representative of the school system."
+
+[[img: /img/docs/school-board-statement-spacex-payment-2026-12-15.jpg | A one-page statement on Vermilion Parish School Board letterhead addressed to Brison McPhail of the Vermilion Times | The School Board's statement to the Times, received Dec. 15, 2026. Record: Vermilion Parish School Board]]
 
 The statement, in full:
 
