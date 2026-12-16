@@ -34,7 +34,7 @@ Since then, SpaceX has paid its first $20 million to parish public bodies and ha
 
 ## How a cheerleader became the woman who runs a rocket company
 
-Shotwell was born in Evanston, Illinois, and raised mostly in the Chicago suburb of Libertyville. She was a straight-A student and a cheerleader who, by her own account, had no idea what she wanted to do.
+Shotwell was born in Evanston, Illinois, and raised mostly in the Chicago suburb of Libertyville. She was a straight-A student and a cheerleader who, by her own account, had not picked a career.
 
 Her mother did. She "dragged" her teenage daughter to a Society of Women Engineers panel one weekend, Shotwell told Northwestern Magazine in 2012. One of the speakers was a mechanical engineer.
 
@@ -50,8 +50,8 @@ One woman engineer in a good suit changed what a teenage girl thought she could 
 
 The gift goes into Trump Accounts, the federal investment accounts for children under 18 that opened July 4. Shotwell described two rounds, according to her posts as reported by Fortune and other outlets:
 
-- **First round:** children ages 11 to 17 who live in ZIP codes where the median family income is $57,000 or less, plus ZIP codes too small for the Census Bureau to report an income figure.
-- **Second round:** children ages 11 to 17 in military families serving overseas, children in foster care, and more children in counties near the couple's home in central Texas where the median family income is $90,000 or less.
+- **First round:** kids 11 through 17 whose ZIP code has a median family income at or under $57,000. ZIP codes so small that the Census Bureau publishes no income figure for them count too.
+- **Second round:** the same age group in three more places: families of service members stationed abroad, the foster care system, and counties around the Shotwells' central Texas home, where the cutoff rises to a $90,000 median family income.
 
 Shotwell said families in the first round would be notified. She said in late October that the shares were "transferring to escrow as we speak."
 
@@ -61,11 +61,11 @@ SpaceX became a publicly traded company in June. One share has traded between ab
 
 The stock is about one-fifth of the ordinary SpaceX shares Shotwell owns or has the right to buy, Semafor reported.
 
-Money in a Trump Account generally cannot be taken out before the year the child turns 18. For a 12-year-old, that is six years for a share to grow or shrink with the company.
+A child generally has to wait until the year of their 18th birthday to take money out of a Trump Account. For a 12-year-old, that is six years for a share to grow or shrink with the company.
 
 ## Why older kids
 
-Children born from 2025 through 2028 can get $1,000 from the federal government to start a Trump Account. Older children do not. Shotwell's gift is aimed at the 11-to-17 group that the federal money leaves out.
+The federal government puts $1,000 into a Trump Account for babies born in 2025, 2026, 2027 or 2028. Children born earlier get nothing from that program. Shotwell's gift is aimed at the 11-to-17 group that the federal money leaves out.
 
 ## Does it reach Vermilion Parish?
 
