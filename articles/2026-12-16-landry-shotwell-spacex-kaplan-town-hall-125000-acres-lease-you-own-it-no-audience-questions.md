@@ -36,7 +36,7 @@ The conversation then turned to who holds that land.
 
 "It refers to lease," Ms. Shotwell said, and added that the distinction was probably "legal mumbo jumbo."
 
-"You own it," Mr. Landry told her.
+"You own it," Mr. Landry told her. He went on: "We're taking the money and using it around the coast." The Times' video shows the governor speaking those words into his microphone.
 
 The answer matters to taxpayers. Whether a company owns or leases the ground under a project can decide what property tax is owed on it and who holds the land when the project ends.
 
