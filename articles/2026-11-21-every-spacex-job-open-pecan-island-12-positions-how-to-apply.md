@@ -1,10 +1,10 @@
 ---
 title: "Every SpaceX Job Open at Pecan Island Right Now: What Each One Requires and How to Apply"
-deck: Fifteen jobs as of Dec. 15, after SpaceX took one down. One needs only a high school diploma. Five start in Texas and move here in 2027. None lists pay, and no welder, electrician, operator or laborer jobs are posted yet.
+deck: Sixteen jobs as of Dec. 16, after SpaceX posted a recruiter job. One needs only a high school diploma. Five start in Texas and move here in 2027. None lists pay, and no welder, electrician, operator or laborer jobs are posted yet.
 section: starbase
 date: 2026-11-21
 time: 18:30
-updated: 2026-12-15
+updated: 2026-12-16
 image: /img/photos/starbase-texas-tower-arms-construction-2021.jpg
 image_alt: Workers in hard hats stand beside the huge black steel arms of SpaceX's launch tower as they are assembled on the ground at Starbase, Texas, with cranes behind
 image_caption: "File photo: Crews assemble the launch tower's catch arms at Starbase, Texas, in September 2021. SpaceX has not started building at Pecan Island."
@@ -14,7 +14,7 @@ sources:
 - SpaceX careers board, jobs listed at Pecan Island, LA, checked Nov. 21, 2026 | https://www.spacex.com/careers/jobs?location=pecan%2520island
 - SpaceX job postings data (Greenhouse), checked Nov. 21, Dec. 7, Dec. 10, Dec. 11 and Dec. 12, 2026 | https://boards-api.greenhouse.io/v1/boards/spacex/jobs
 ---
-SpaceX had 12 jobs posted for Pecan Island when we first ran this list on Saturday, Nov. 21. Fifteen are listed as of Tuesday, Dec. 15, after SpaceX took down a security manager job it had posted Dec. 11. Here is every one, what it asks for and where to apply.
+SpaceX had 12 jobs posted for Pecan Island when we first ran this list on Saturday, Nov. 21. Sixteen are listed as of Wednesday, Dec. 16. SpaceX took down a security manager job on Dec. 15 that it had posted Dec. 11, then posted a recruiter job the next day. Here is every one, what it asks for and where to apply.
 
 **Update, Dec. 12:** SpaceX posted a 16th job Friday afternoon: a security systems manager, which asks for a high school diploma and 7 or more years working on cameras, door access and alarm systems. It is listed under "Jobs that need a high school diploma" below. [Our story on it is here.](/news/spacex-posts-16th-pecan-island-job-security-technology-manager-high-school-diploma-7-years/) The older security job now carries the title Sr. Physical Security Technology Specialist on the board.
 
@@ -93,6 +93,11 @@ Environmental or chemical engineering degree and 7 or more years getting major a
 
 **Communications Lead** (posted Nov. 2)
 Bachelor's degree and 5 or more years in communications, events or content. On site at Pecan Island full time. [Apply](https://boards.greenhouse.io/spacex/jobs/8926138002?gh_jid=8926138002)
+
+## Hiring
+
+**Technical Recruiter** (posted Dec. 16)
+A bachelor's degree plus 1 year of experience, an associate degree plus 2 years, or 3 years as a recruiter with no degree. Travel of 50% or more. [Apply](https://boards.greenhouse.io/spacex/jobs/8989035002?gh_jid=8989035002)
 
 ## Who can apply
 
