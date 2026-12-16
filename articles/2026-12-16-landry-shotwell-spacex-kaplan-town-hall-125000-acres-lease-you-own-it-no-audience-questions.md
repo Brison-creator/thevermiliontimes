@@ -31,11 +31,9 @@ She put the industrial area at roughly 5 percent of the land.
 
 The conversation then turned to who holds that land.
 
-"It refers to lease," Ms. Shotwell said.
+"It refers to lease," Ms. Shotwell said, and added that the distinction was probably "legal mumbo jumbo."
 
 "You own it," Mr. Landry told her.
-
-Ms. Shotwell brushed the difference aside as a legal technicality. The Times is reporting that last part from its reporter's notes; the recording is not clear enough at that point to quote her.
 
 The answer matters to taxpayers. Whether a company owns or leases the ground under a project can decide what property tax is owed on it and who holds the land when the project ends.
 
@@ -71,6 +69,6 @@ Reporters checked in at the parking lot, were escorted inside and worked from a 
 
 ## What comes next
 
-The Times recorded parts of the conversation and will add fuller quotations to this story as it reviews them.
+The Times recorded parts of the conversation and will add fuller quotations to this story as it reviews them. More to follow.
 
 *The Vermilion Times attended as credentialed media.*
