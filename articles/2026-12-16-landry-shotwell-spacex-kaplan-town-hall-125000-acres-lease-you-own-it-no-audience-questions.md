@@ -8,7 +8,7 @@ featured: yes
 image: /img/photos/spacex-town-hall-kaplan-shotwell-landry-stage-2026-12-16.jpg
 image_alt: "A woman with long blond hair holds a microphone and gestures from a white armchair while a man in a dark jacket and jeans laughs in the chair beside her, in front of a large screen showing launch towers at sunset"
 image_caption: "SpaceX President Gwynne Shotwell speaks as Gov. Jeff Landry laughs during their on-stage conversation in Kaplan on Wednesday, Dec. 16, 2026."
-image_credit: "Photo: Brison McPhail / The Vermilion Times"
+image_credit: "Photo: Brison McPhail / © 2026 The Vermilion Times"
 image_source: https://thevermiliontimes.com/
 sources:
 - The Vermilion Times attended the event as credentialed media on Dec. 16, 2026, and recorded parts of it; quotations are from that recording
@@ -40,7 +40,7 @@ The conversation then turned to who holds that land.
 
 The answer matters to taxpayers. Whether a company owns or leases the ground under a project can decide what property tax is owed on it and who holds the land when the project ends.
 
-[[img: /img/photos/spacex-town-hall-kaplan-room-2026-12-16.jpg | Rows of people in wooden chairs face a stage with two white armchairs and a huge screen showing the SpaceX logo over a marsh at sunrise, under crystal chandeliers and a wood-plank ceiling | The room before the conversation began. SpaceX called the event a fireside chat. Photo: Brison McPhail / The Vermilion Times]]
+[[img: /img/photos/spacex-town-hall-kaplan-room-2026-12-16.jpg | Rows of people in wooden chairs face a stage with two white armchairs and a huge screen showing the SpaceX logo over a marsh at sunrise, under crystal chandeliers and a wood-plank ceiling | The room before the conversation began. SpaceX called the event a fireside chat. Photo: Brison McPhail / © 2026 The Vermilion Times]]
 
 ## Police, fire and hunting land
 
@@ -64,11 +64,11 @@ SpaceX held the event at a private venue on Shelly Road outside Kaplan. The comp
 
 Guests were there by invitation. Louisiana State Police units, including a K-9 unit, and Vermilion Parish sheriff's vehicles were parked outside. A bar with the SpaceX logo stood on the patio.
 
-[[img: /img/photos/spacex-town-hall-kaplan-spacex-bar-chapel-2026-12-16.jpg | A white bar with the SpaceX logo and wine bottles on it stands on a patio beside wine barrels, with a white chapel behind it | A bar with the SpaceX logo on the patio outside the event. The Times blurred a worker's face. Photo: Brison McPhail / The Vermilion Times]]
+[[img: /img/photos/spacex-town-hall-kaplan-spacex-bar-chapel-2026-12-16.jpg | A white bar with the SpaceX logo and wine bottles on it stands on a patio beside wine barrels, with a white chapel behind it | A bar with the SpaceX logo on the patio outside the event. The Times blurred a worker's face. Photo: Brison McPhail / © 2026 The Vermilion Times]]
 
 Reporters checked in at the parking lot, were escorted inside and worked from a roped-off area behind the last row of chairs.
 
-[[img: /img/photos/spacex-town-hall-kaplan-state-police-k9-2026-12-16.jpg | A white Louisiana State Police sport utility vehicle marked Caution K-9, seen from behind, parked on gravel beside open farmland | A Louisiana State Police K-9 unit parked outside the event. The Times blurred the license plate. Photo: Brison McPhail / The Vermilion Times]]
+[[img: /img/photos/spacex-town-hall-kaplan-state-police-k9-2026-12-16.jpg | A white Louisiana State Police sport utility vehicle marked Caution K-9, seen from behind, parked on gravel beside open farmland | A Louisiana State Police K-9 unit parked outside the event. The Times blurred the license plate. Photo: Brison McPhail / © 2026 The Vermilion Times]]
 
 ## What comes next
 
