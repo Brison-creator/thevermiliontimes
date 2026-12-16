@@ -12,6 +12,7 @@ image_credit: "Photo: Brison McPhail / The Vermilion Times"
 image_source: https://thevermiliontimes.com/
 sources:
 - The Vermilion Times attended the event as credentialed media on Dec. 16, 2026, and recorded parts of it; quotations are from that recording
+- The Vermilion Times, video of the event | https://youtu.be/cEE3T_31K9Q
 - SpaceX, media schedule for the Dec. 16, 2026 event in Kaplan
 - SpaceX lease, section on the Community Infrastructure Investment Payment, as reported by the Times on Dec. 15, 2026 | https://thevermiliontimes.com/news/school-board-statement-spacex-payment-bonuses-not-infrastructure-traditional-sense-no-stipulations/
 ---
@@ -20,6 +21,8 @@ KAPLAN — The president of SpaceX told an invitation-only crowd here Wednesday 
 Gwynne Shotwell, who runs the rocket company day to day, said it from a white armchair on a stage, next to Gov. Jeff Landry, in front of a wall-size screen and roughly 100 invited guests.
 
 The governor asked the questions. Nobody in the audience was given the microphone.
+
+**Watch:** [The Times' video of the conversation, on YouTube](https://youtu.be/cEE3T_31K9Q)
 
 ## The acreage
 
@@ -69,6 +72,6 @@ Reporters checked in at the parking lot, were escorted inside and worked from a 
 
 ## What comes next
 
-The Times recorded parts of the conversation and will add fuller quotations to this story as it reviews them. More to follow.
+The Times recorded the conversation and has posted video. It will add fuller quotations to this story as it reviews the recording. More to follow.
 
 *The Vermilion Times attended as credentialed media.*
