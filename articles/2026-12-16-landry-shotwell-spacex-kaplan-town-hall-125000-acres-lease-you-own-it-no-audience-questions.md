@@ -1,5 +1,5 @@
 ---
-title: "“You Own the Land”: Governor Corrects SpaceX President on Who Holds 125,000 Acres. She Agrees, and Says the Paperwork Calls It a Lease."
+title: "“You Own the Land,” Governor Tells SpaceX President. She Says the Paperwork Calls It a Lease."
 deck: "Gov. Jeff Landry interviewed Gwynne Shotwell before about 100 invited guests in Kaplan on Wednesday. She said SpaceX will build on fewer than 6,000 acres. The governor asked the questions. The audience asked none."
 section: starbase
 date: 2026-12-16
