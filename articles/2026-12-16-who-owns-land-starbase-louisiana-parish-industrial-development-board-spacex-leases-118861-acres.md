@@ -26,7 +26,7 @@ On Wednesday in Kaplan, Gov. Jeff Landry described it differently.
 
 "You own it," the governor said again.
 
-[[img: /img/photos/landry-you-own-the-land-gesture-kaplan-2026-12-16.jpg | A man in a dark jacket and light blue shirt holds a microphone and waves his other hand across his body, seated in a white armchair in front of a screen showing launch towers at sunset | Gov. Jeff Landry gestures as he tells SpaceX's president she owns the land, in Kaplan on Dec. 16, 2026. Frame from the Times' video. Photo: Brison McPhail / © 2026 The Vermilion Times]]
+[[img: /img/photos/shotwell-landry-land-exchange-frames-kaplan-2026-12-16.jpg | Two video frames side by side: a woman with long blond hair speaks into a microphone and gestures with her other hand; a man in a dark jacket holds a microphone and waves his hand across his body | Two frames from the Times' video of the exchange over who owns the land, in Kaplan on Dec. 16, 2026. Left, SpaceX President Gwynne Shotwell. Right, Gov. Jeff Landry. Photos: Brison McPhail / © 2026 The Vermilion Times]]
 
 ## What the records show
 
