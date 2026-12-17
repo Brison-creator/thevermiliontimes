@@ -4,11 +4,11 @@ deck: "One Acadiana says it chose tracts with 'a specific project or site.' Its 
 section: starbase
 date: 2026-12-17
 time: 08:31
-image: /img/docs/one-acadiana-memo-2026-05-14-vermilion-tracts.jpg
-image_alt: "A page of One Acadiana's May 14, 2026 memo. Under Vermilion Parish, Census Tract 9507 in Abbeville is described with a rice mill hotel project; Census Tract 9511 at Pecan Island is described as recommended by UL Lafayette, with no project named"
-image_caption: "The Vermilion Parish section of One Acadiana's May 14, 2026 memo to the state. Abbeville gets a named project. Pecan Island does not. Record: One Acadiana."
-image_credit: "Record: One Acadiana"
-image_source: https://thevermiliontimes.com/docs/2026-05-14-one-acadiana-opportunity-zone-recommendations-memo.pdf
+image: /img/photos/la-3147-freshwater-city-road-sign.jpg
+image_alt: "A black and white Louisiana highway marker for LA 3147 on a post beside a field of dry marsh grass and scrub trees under a gray sky"
+image_caption: "LA 3147, Freshwater City Road, near Pecan Island, inside the coastal tract One Acadiana recommended for the Opportunity Zone list."
+image_credit: "Photo: Brison McPhail / © 2026 The Vermilion Times"
+image_source: https://thevermiliontimes.com/
 sources:
 - One Acadiana, "Opportunity Zones 2.0 – Regional Recommendations," submitted May 14, 2026 | https://thevermiliontimes.com/docs/2026-05-14-one-acadiana-opportunity-zone-recommendations-memo.pdf
 - UL Lafayette, letter to One Acadiana, March 31, 2026 | https://thevermiliontimes.com/docs/2026-03-31-ul-lafayette-letter-one-acadiana-opportunity-zone-tracts.pdf
@@ -34,7 +34,7 @@ Two Vermilion Parish tracts made the list. Here is how the memo described each.
 
 One has a named project and a plan. The other has neither.
 
-[[img: /img/docs/one-acadiana-memo-2026-05-14-vermilion-tracts.jpg | The Vermilion Parish section of One Acadiana's May 14, 2026 memo | The Vermilion Parish section of the memo. [Read all seven pages.](/docs/2026-05-14-one-acadiana-opportunity-zone-recommendations-memo.pdf) Record: One Acadiana.]]
+[[img: /img/docs/one-acadiana-memo-abbeville-vs-pecan-island.png | Two passages from One Acadiana's May 14, 2026 memo, labeled: Abbeville, a named project (the rice mill hotel); Pecan Island, no project named | The Vermilion Parish section of the memo. [Read all seven pages.](/docs/2026-05-14-one-acadiana-opportunity-zone-recommendations-memo.pdf) Record: One Acadiana.]]
 
 ## The standard Kaplan was held to
 
