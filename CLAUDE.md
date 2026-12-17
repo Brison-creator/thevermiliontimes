@@ -230,7 +230,7 @@ slow day; zero if nothing can be verified).
 ## Copyright notice on the Times' own photos (publisher, Dec. 16, 2026: "All of our image need copyright notice for us")
 
 - Every photo the Times itself took (Brison or staff, e.g. the Dec. 16, 2026 SpaceX event in Kaplan) carries a notice in two places: stamped on the image with `tools/copyright_mark.py img/photos/<file>.jpg` (bottom-right, "© <year> The Vermilion Times"), and in the credit: `Photo: Brison McPhail / © <year> The Vermilion Times`. Use the same credit on the Facebook card.
-- Stamp the .jpg, delete its old `-1280.webp` and `-640.webp`, then run `tools/webp.py` again.
+- Style (Brison, Dec. 16, 2026: didn't like the first font, "Just pick a Tesla style"): thin, wide-spaced white capitals, no box. The tool does this and rewrites the `-1280.webp` and `-640.webp` copies itself. Run it once, on an unstamped file.
 - NEVER stamp or claim copyright on a photo the Times does not own: government, NASA, SpaceX, Wikimedia Commons, an organization's own photo, or a "Submitted photo." Those keep their own credit and license exactly as before.
 
 ## No engravings (Brison, Nov. 14, 2026: "Not the ... images again. We have connectors, use them")
