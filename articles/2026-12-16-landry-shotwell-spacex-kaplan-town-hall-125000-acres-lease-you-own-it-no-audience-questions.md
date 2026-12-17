@@ -1,6 +1,6 @@
 ---
-title: "SpaceX's President Says the Company Has 125,000 Acres and Will Build on Fewer Than 6,000. She Called It a Lease. The Governor Said, “You Own It.”"
-deck: "Gov. Jeff Landry interviewed Gwynne Shotwell before about 100 invited guests in Kaplan on Wednesday. The governor asked the questions. The audience asked none."
+title: "“You Own the Land”: Governor Corrects SpaceX President on Who Holds 125,000 Acres. She Agrees, and Says the Paperwork Calls It a Lease."
+deck: "Gov. Jeff Landry interviewed Gwynne Shotwell before about 100 invited guests in Kaplan on Wednesday. She said SpaceX will build on fewer than 6,000 acres. The governor asked the questions. The audience asked none."
 section: starbase
 date: 2026-12-16
 time: 16:25
@@ -32,15 +32,19 @@ She put the industrial area at roughly 5 percent of the land.
 
 ## "Lease" or "own"
 
-The conversation then turned to who holds that land.
+The conversation then turned to who holds that land, after Ms. Shotwell referred to leasing.
 
-"It refers to lease," Ms. Shotwell said, and added that the distinction was probably "legal mumbo jumbo."
+"Oh, you own the land," Mr. Landry told her.
 
-"You own it," Mr. Landry told her.
+"Oh, we own it. We own the land. Sorry," Ms. Shotwell said. "It refers to a lease, but I think it's probably legal mumbo jumbo. Sorry to the lawyers in the room."
 
-Ms. Shotwell started back in on her number, "five percent," and the governor kept talking over her: "We're taking the money and using it around the coast."
+"You own it," the governor said again.
 
-He did not say in that exchange which money he meant. The Times' video shows the governor speaking those words into his microphone.
+He then said the state is "taking the money and using it" on the coast. He did not say in that exchange which money he meant.
+
+Ms. Shotwell returned to her figure: "So 5 percent of the land will be used as the industrial area, roughly, based on what our current plans are."
+
+The exchange is on the Times' video.
 
 The answer matters to taxpayers. Whether a company owns or leases the ground under a project can decide what property tax is owed on it and who holds the land when the project ends.
 
@@ -79,3 +83,5 @@ Reporters checked in at the parking lot, were escorted inside and worked from a 
 The Times recorded the conversation and has posted video. It will add fuller quotations to this story as it reviews the recording. More to follow.
 
 *The Vermilion Times attended as credentialed media.*
+
+*Updated Dec. 16, 2026: After reviewing its video, the Times added Ms. Shotwell's statement that SpaceX owns the land and her full remark about the lease, put the exchange in the order it happened, and changed the headline to match. An earlier version quoted her saying "lease" without her statement that the company owns the land.*
