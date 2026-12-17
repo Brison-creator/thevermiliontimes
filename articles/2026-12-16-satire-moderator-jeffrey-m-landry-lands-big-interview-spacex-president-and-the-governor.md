@@ -1,13 +1,13 @@
 ---
-title: "Moderator Jeffrey M. Landry Lands Big Interview With SpaceX's President and the Governor"
+title: "Moderator Jeffrey M. Landry Lands Exclusive Interview With the Governor of Louisiana and SpaceX President"
 deck: "Opinion and satire. One Christmas carol, a fat part of the hour on waterfowl and no questions from anyone else."
 section: opinion
 byline: Brison McPhail, Founder and Editor
 date: 2026-12-16
 time: 22:14
 image: /img/photos/satire-ai-illustration-moderator-landry-2026-12-16.jpg
-image_alt: "AI-generated satire illustration, labeled SATIRE, AI-GENERATED IMAGE, NOT A REAL PHOTO: three people in white chairs on a stage with name plates reading Gwynne Shotwell, Jeffrey M. Landry Moderator, and Governor Jeff M. Landry; the moderator wears a large fake mustache and holds a clipboard"
-image_caption: "AI-generated satire illustration. Not a real photo. The real photo from the event is below."
+image_alt: "AI-generated satire illustration, labeled SATIRE, AI-GENERATED IMAGE, NOT A REAL PHOTO: three people in white chairs on a stage under a mock breaking news banner; the man in the middle wears a large mustache and holds a clipboard. A caption bar reads: There is only one Jeff Landry. The man with the mustache is the same governor, added for effect."
+image_caption: "AI-generated satire illustration. Not an actual photograph of the event."
 image_credit: "Illustration: AI-generated for The Vermilion Times (satire)"
 image_source: https://thevermiliontimes.com/
 sources:
@@ -16,85 +16,202 @@ sources:
 ---
 **OPINION | SATIRE**
 
-KAPLAN — Hard-hitting moderator Jeffrey M. Landry pulled off the get of the year Wednesday: a sit-down with SpaceX President Gwynne Shotwell and Gov. Jeff M. Landry, together, on one stage.
+KAPLAN — Independent journalist and moderator Jeffrey M. Landry landed the interview of his career Wednesday, securing a sit-down with the governor of Louisiana and SpaceX President and COO Gwynne Shotwell.
 
-Jeffrey M. Landry is no relation to Jeff M. Landry, and he'd like that in writing. The two men just happen to share a first name, a middle initial, a last name, a haircut, a jacket, a wristwatch and a microphone. They have never been seen in the same room. On Wednesday, in a room built for about 100 people, they managed it again.
+Getting the governor to agree to the interview was reportedly the easiest part.
 
-There were only two chairs on stage. Ms. Shotwell had one. The other held either a fearless journalist or the governor of Louisiana, depending on whether it was asking a question or answering one. It did a lot more asking.
+Jeffrey M. Landry, recognizable by his distinguished mustache, is not to be confused with Governor Jeff M. Landry. The two men share a name, a haircut, a driver’s license and a bathroom.
 
-The audience had been searched, badged, escorted and seated. They had driven in from across the parish. They had questions about roads, taxes, water and 125,000 acres of coast.
+Despite having three distinguished personalities at the event, organizers were able to save money by renting only two chairs.
 
-The moderator had a different question.
+## The hard-hitting journalism begins
 
-"What," he asked, "is your favorite Christmas carol?"
+Security was exceptionally tight. Guests were searched, issued credentials and escorted into the building.
 
-The room went still. A wine glass stopped halfway to a mouth. Somewhere outside, a State Police K-9 sat up.
+With only an hour allotted for the interview, moderator Jeffrey M. Landry wasted no time getting straight to the hard-hitting questions.
 
-"Jingle Bells," she said.
+“Ms. Shotwell, what is your favorite Christmas carol?”
 
-The moderator nodded slowly, the way Mike Wallace used to nod right before he ruined somebody. Then he did not ruin anybody. Sources close to the wine bar say he had follow-ups ready:
+Jingle Bells.
 
-- Real tree or fake?
-- Is "Die Hard" a Christmas movie?
-- Eggnog: yes or no? Be honest, you're not under oath.
-- Dasher or Dancer, and why?
-- Has SpaceX ever considered launching Santa, and is that something the state could help with?
+The information has since been declassified.
 
-## The ducks
+Some poor bastard probably had to leave his pocketknife in the truck for this.
 
-Then the moderator turned to the issue that, by the clock, weighs heaviest on the governor's administration: waterfowl.
+Interestingly, the moderator never pressed Governor Jeff Landry on what his favorite Christmas carol was.
 
-A fat part of the hour went to hunting. A company is building a rocket site on the Louisiana coast, the biggest project in the history of the parish, and the residents of Vermilion Parish now know more about the governor's position on ducks than on property tax.
+The Vermilion Times will reach out to the governor’s office for comment and will update this story as more information becomes available.
 
-He came back to it once. Then again. By the third lap, at least one member of the press had stopped taking notes and started wondering whether SpaceX was building a launch pad or a blind.
+With that matter settled, the moderator could finally dedicate a portion of the remaining time to the governor’s extensive knowledge of migratory waterfowl.
 
-Then came the story from his time in Congress. Back then, a freshly elected Congressman Landry was excited to get to Washington, D.C. Not for the votes. Not for the monuments. Not for the Constitution, which is right there. For the geese by the airport, which he let the room know he wouldn't have minded getting out there after.
+The governor appreciated the moderator’s ability to prioritize.
 
-The moderator told the story in the first person. Remarkable research. Truly, he becomes his subjects.
+The moderator appreciated the governor’s appreciation.
 
-The goose, reached at an undisclosed pond near Reagan National Airport, declined to comment. Sources say it has been keeping a low profile since 2011 and would like the record to show that it does not own the pond. It leases.
+It was going to be a hell of an hour.
 
-We are not saying the moderator has a one-track mind. We are saying the track has decoys on it.
+## A masterclass in moderating
 
-## The one hard moment
+Jeffrey did an exceptional job managing everyone’s speaking time.
 
-It came by accident, which is the only way anything hard was going to come up.
+Whenever Ms. Shotwell began explaining something, the moderator would interrupt her to give Governor Landry an opportunity to speak.
 
-Ms. Shotwell, explaining her own company's deal, said "lease."
+Interestingly, the governor was never interrupted by the moderator, demonstrating the remarkable professional chemistry between the two men.
 
-Up went the hand. Not a wave. The hand. The flat, open-palm hand that every Louisiana child knows from the back seat of a car.
+At one point, Ms. Shotwell appeared dangerously close to completing a sentence, but Jeffrey was able to intervene.
 
-"You own it," he told her.
+## Houston, we have a duck
 
-This was a historic moment in American journalism: the first time a moderator corrected a guest on behalf of the governor sitting in the moderator's chair.
+The conversation eventually turned toward things that fly.
 
-Ms. Shotwell has helped run a rocket company for more than two decades. She has put people into orbit. She knows what her company signed. But the moderator had spoken, so she said sorry, agreed she owns it, and called the whole thing "legal mumbo jumbo."
+Unfortunately, most of them had feathers.
 
-Public records say a parish board owns the land.
+The governor shared his enthusiasm for hunting, a subject the moderator also appeared to be extremely passionate about.
 
-So the afternoon produced exactly one correction, and it went to the only person on stage who had it right.
+The two agreed on virtually everything.
 
-[[img: /img/photos/spacex-town-hall-kaplan-shotwell-landry-stage-2026-12-16.jpg | A woman with long blond hair holds a microphone and gestures from a white armchair while a man in a dark jacket and jeans laughs in the chair beside her, in front of a large screen showing launch towers at sunset | Gov. Jeff Landry, right, with SpaceX President Gwynne Shotwell in Kaplan on Dec. 16, 2026. This photo is real and has not been altered. Photo: Brison McPhail / © 2026 The Vermilion Times]]
+Jeffrey even recalled the governor’s experience arriving in Washington, D.C., as a newly elected congressman and noticing the geese near the airport.
 
-## Questions from the audience
+He told the governor’s story in the first person. That’s how thoroughly this journalist researches his subjects.
 
-There were none. Not one. Not from the mayor, not from the fire department, not from the man in the cowboy hat who looked like he had at least four.
+Imagine being elected to the United States Congress, arriving in the nation’s capital, and immediately scouting a place to put a duck blind.
 
-The moderator handles all the questions himself. It's a whole thing.
+The Vermilion Times reached out to the geese at Reagan National Airport for comment.
 
-So here are four the audience would have asked, free of charge:
+The geese declined to discuss the governor but did indicate that they just wanted to move on with their lives.
 
-1. Who owns the land when this is over?
-2. What does the parish get in year 20?
-3. If it's a lease, where's the rent?
-4. Can we ask the next one, or does Jeffrey?
+Out of respect for the geese, we decided to let it go.
 
-## In closing
+## SpaceX acquires land through conversation
 
-"Jingle Bells" is a fine answer. It is just not the one we drove to Kaplan for.
+In perhaps the fastest real estate closing in Louisiana history, Ms. Shotwell referred to the property as a lease.
 
-Moderator Jeffrey M. Landry could not be reached for comment. The governor's office did not respond to questions about him, possibly because we didn't ask any, possibly because the moderator was busy.
+Up went the moderator’s hand.
 
-Next time, we'd suggest a different moderator. We hear there were about 100 available.
+“You own it.”
 
-*Satire and opinion. The "moderator" is the joke: there was no separate moderator. Gov. Jeff Landry asked every question himself. Also real: the carol question and answer; a long stretch on hunting and waterfowl; the governor's story about geese near the Washington airport from his time in Congress; the "lease" and "you own it" exchange and the raised hand; "legal mumbo jumbo"; State Police K-9 units outside; and no questions from the audience. Invented: the follow-up questions, the "sources close to the wine bar," the wine glass, the K-9 sitting up, "by the third lap," "not for the votes, not for the monuments," everything the goose said, and the top image, which is AI-generated. The goose is also invented. As far as we know.*
+And just like that, apparently, she did.
+
+No closing attorney. No title search. No trip to the courthouse.
+
+Just Jeffrey and a microphone.
+
+Ms. Shotwell apologized and referred to the matter as legal mumbo jumbo.
+
+The courthouse will be notified in the morning.
+
+## Pressure mounts
+
+The only time the moderator put any real pressure on Governor Landry was when Ms. Shotwell began discussing leases and legal documents.
+
+Unfortunately, that pressure was applied directly to the leather of one of the beautiful chairs provided by the venue.
+
+The governor could be seen pinching the leather as Ms. Shotwell continued.
+
+Sensing trouble, the moderator quickly steered the conversation back toward duck hunting.
+
+The governor immediately released the leather.
+
+For the remainder of the interview, duck hunting served as the emergency exit whenever the conversation got too close to a legal document.
+
+## The future of Louisiana’s coastline
+
+Governor Landry appeared particularly excited about the possibility of Elon Musk helping address Louisiana’s coastal erosion problem.
+
+Apparently, putting a man on Mars wasn’t a big enough assignment. Elon may have to put Louisiana back together first.
+
+The governor did inquire about when SpaceX would begin investing enormous sums of money into what Ms. Shotwell had mistakenly referred to earlier as rental property.
+
+She began explaining something about permits and regulatory approvals, but the moderator needed to get back to a more immediate concern.
+
+Where the hell are we going to hunt ducks when these people start launching rockets?
+
+The Vermilion Times will continue monitoring this developing situation throughout duck season.
+
+## The astronaut shortage
+
+The governor asked the crowd if anybody had ever wanted to be an astronaut.
+
+Apparently, nobody did.
+
+Judging by the crowd, there appeared to be considerably more interest in the SpaceX accounting department than the astronaut program.
+
+The governor then appeared to make a pitch for additional money for the sheriff’s office and fire departments.
+
+One can only imagine Elon texting Gwynne:
+
+“Jesus Christ, Gwynne. Get out of there. Tell them you’ve got another meeting.”
+
+## A missed opportunity
+
+The moderator also failed to ask why Kaplan was left out of the Opportunity Zone selection, leaving the governor with absolutely no opportunity to explain the Opportunity Zones.
+
+The moderator instead returned to a considerably more familiar zone.
+
+The duck hunting zone.
+
+In fairness to the governor, he never had to duck a single question.
+
+Which is remarkable considering how much time the interview was devoted to ducks.
+
+## Questions that didn’t make the cut
+
+“Governor, do you believe Louisiana’s small towns can survive on the 1% sales tax they retain, and are you willing to find a way to reduce the state’s 5% sales tax and other tax burdens to help these communities survive?”
+
+Unfortunately, the moderator had to cut that question due to time constraints.
+
+The geese in Washington required a follow-up.
+
+“Ms. Shotwell, why did SpaceX choose to lease the land rather than purchase it outright, and what financial advantages does that arrangement provide?”
+
+This question was also removed after the moderator determined that SpaceX already owned the land.
+
+The closing apparently took place on stage.
+
+With those two questions safely out of the way, Jeffrey could return to his hard-hitting investigative journalism.
+
+Perhaps next time:
+
+“Ms. Shotwell, what’s your favorite color?”
+
+“And if you don’t mind a follow-up, what’s your favorite food?”
+
+The governor would undoubtedly nod approvingly.
+
+The moderator would nod back.
+
+Both men would be extremely pleased with themselves, despite occupying the same chair.
+
+## Audience participation
+
+The audience Q&A went remarkably smoothly, primarily because there wasn’t one.
+
+Imagine driving across Vermilion Parish, putting on your good jeans, going through security and sitting there with a question about the future of your community.
+
+You finally get home.
+
+Your wife asks how it went.
+
+“Well, honey, I don’t know about the taxes, but she likes Jingle Bells.”
+
+“Did you ask about the roads?”
+
+“No, but apparently there’s a shitload of geese up in Washington.”
+
+## Looking ahead
+
+Moderator Jeffrey M. Landry would like to thank the governor for his transparency and willingness to sit down with independent journalists.
+
+The moderator looks forward to having himself back on the program.
+
+The Vermilion Times attempted to schedule a separate interview with both men, but unfortunately, their schedules are identical.
+
+Jeffrey was unavailable for further comment Wednesday evening.
+
+He was reportedly shaving before returning to his duties as governor.
+
+Duck season permitting, of course.
+
+Merry Christmas, Vermilion Parish.
+
+*Editor’s note: This article is satire and opinion. The fictional moderator, mustache, imagined dialogue, interviews with geese and comedic scenarios are intended as humor.*
