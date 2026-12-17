@@ -1,5 +1,5 @@
 ---
-title: "The Top 10: Who Gets the Biggest Public Pay Packages in Vermilion Parish, From Their Own Audits"
+title: "Ballin' in the Parish: The 10 Biggest Public Pay Packages in Vermilion Parish, From Their Own Audits"
 deck: "A hospital CEO tops the list at $387,058. The Clerk of Court is second, with a $25,389 auto allowance. Here is every top-10 package, line by line, with the audit page that shows it."
 section: government
 date: 2026-12-15
