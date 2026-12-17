@@ -13,6 +13,7 @@ image_source: https://thevermiliontimes.com/
 sources:
 - The Vermilion Times attended the event as credentialed media on Dec. 16, 2026, and recorded parts of it; quotations are from that recording
 - The Vermilion Times, video of the event | https://youtu.be/cEE3T_31K9Q
+- Vermilion Parish Sheriff's Office, "How the 2026 SpaceX PILOT and Infrastructure Payment Are Distributed," updated Dec. 3, 2026 | https://vermilionsheriff.gov/transparency/spacex-pilot
 - SpaceX, media schedule for the Dec. 16, 2026 event in Kaplan
 - SpaceX lease, section on the Community Infrastructure Investment Payment, as reported by the Times on Dec. 15, 2026 | https://thevermiliontimes.com/news/school-board-statement-spacex-payment-bonuses-not-infrastructure-traditional-sense-no-stipulations/
 ---
@@ -45,6 +46,12 @@ He then said the state is "taking the money and using it" on the coast. He did n
 Ms. Shotwell returned to her figure: "So 5 percent of the land will be used as the industrial area, roughly, based on what our current plans are."
 
 The exchange is on the Times' video.
+
+## What the record says
+
+On paper, the land belongs to a public body. The Vermilion Parish Sheriff's Office, which collects SpaceX's payments, says on its website that the company pays "for the land it leases from the Industrial Development Board of the Parish of Vermilion," and refers to "the land conveyed to the IDB."
+
+So the board is the owner and SpaceX is its tenant. That is why SpaceX makes payments in lieu of taxes: property held by a public board is not on the regular tax roll.
 
 The answer matters to taxpayers. Whether a company owns or leases the ground under a project can decide what property tax is owed on it and who holds the land when the project ends.
 
