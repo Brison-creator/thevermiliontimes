@@ -28,14 +28,12 @@ Two payments are on the books for 2026: a one-time $20 million "Community Infras
 
 [[img: /img/docs/spacex-45-million-split-by-recipient-2026.png | Bar chart of SpaceX's first $45 million by recipient: Police Jury $19.78 million, School Board $17.58 million, Sheriff $4.37 million, Abbeville Harbor and Terminal District $1.38 million, Assessor $1.23 million, Teche-Vermilion Fresh Water District $652,259 | The split of the $20 million paid in November and the $25 million due Dec. 31. Source: Vermilion Parish Sheriff's Office. Chart: The Vermilion Times]]
 
-| Recipient | Share | $20 million (paid) | $25 million (due Dec. 31) | Total |
-|---|---|---|---|---|
-| Police Jury | 43.96% | $8,792,046 | $10,990,057 | $19,782,103 |
-| School Board | 39.06% | $7,812,816 | $9,766,020 | $17,578,836 |
-| Sheriff | 9.72% | $1,943,506 | $2,429,384 | $4,372,890 |
-| Abbeville Harbor and Terminal District | 3.07% | $614,617 | $768,271 | $1,382,888 |
-| Assessor | 2.74% | $547,122 | $683,902 | $1,231,024 |
-| Teche-Vermilion Fresh Water District | 1.45% | $289,893 | $362,366 | $652,259 |
+- **Police Jury, 43.96%:** $8,792,046 paid, $10,990,057 due. Total: **$19,782,103**.
+- **School Board, 39.06%:** $7,812,816 paid, $9,766,020 due. Total: **$17,578,836**.
+- **Sheriff, 9.72%:** $1,943,506 paid, $2,429,384 due. Total: **$4,372,890**.
+- **Abbeville Harbor and Terminal District, 3.07%:** $614,617 paid, $768,271 due. Total: **$1,382,888**.
+- **Assessor, 2.74%:** $547,122 paid, $683,902 due. Total: **$1,231,024**.
+- **Teche-Vermilion Fresh Water District, 1.45%:** $289,893 paid, $362,366 due. Total: **$652,259**.
 
 The Police Jury's share includes six bodies the lease counts as part of it: the Pecan Island and 7th Ward fire districts, the Kaplan hospital district, the parish library and two drainage districts.
 
