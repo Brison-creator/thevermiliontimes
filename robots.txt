@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /admin/
 
 Sitemap: https://thevermiliontimes.com/sitemap.xml
 Sitemap: https://thevermiliontimes.com/news-sitemap.xml

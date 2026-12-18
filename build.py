@@ -205,6 +205,16 @@ def inline_figures(body):
                 f'<figcaption>{html.escape(cap)}</figcaption></figure>')
     return _re.sub(r'<p(?: class="dropcap")?>\[\[img:(.*?)\]\]</p>',rep,body)
 
+def ad_after(body,n=3):
+    # one labeled ad slot after the nth paragraph, only in longer stories; hidden unless an ad is active
+    idx=-1
+    for _ in range(n):
+        idx=body.find('</p>',idx+1)
+        if idx<0: return body
+    if body.count('</p>')<n+3: return body
+    idx+=4
+    return body[:idx]+'\n<div class="ad-slot ad-wide ad-inline" data-ad-slot="in-article" aria-label="Advertisement"></div>'+body[idx:]
+
 def article_body(a):
     def src_item(n,u):
         if not u: return f'<li>{html.escape(n)}</li>'
@@ -221,8 +231,9 @@ def article_body(a):
   <p class="deck">{inline(a["deck"])}</p>
   <p class="byline with-photo"><img class="pub-photo" src="/img/publisher.png" width="44" height="44" alt=""><span>{("By "+html.escape(a["byline"])) if a.get("byline") else "By The Vermilion Times"} &middot; Published by <a class="pub-name" href="/about/#publisher">Brison McPhail</a><br>{stamp(a,True)}{upd}</span></p>
   {figure(a,lazy=False)}
+  <div class="ad-slot ad-side" data-ad-slot="article-sidebar" aria-label="Advertisement"></div>
   <div class="article-body">
-{inline_figures(map_embed(a, a["body_html"]))}
+{ad_after(inline_figures(map_embed(a, a["body_html"])))}
   </div>
   <img class="article-mark" src="/img/brand/mosquito-cane-mark.png" width="72" height="65" alt="" aria-hidden="true">
   {disc}
@@ -261,7 +272,7 @@ def news_index_body():
 
 def page(path,title,desc,body,h1_is_plate=False,ld=None,image='/img/og-nameplate.png',art=None):
     cur_attr=' aria-current="page"'
-    NAV=[('/news/','Latest Stories'),('/starbase/','Starbase'),('/government/','Government'),('/safety/','Public Safety'),('/world/','Nation &amp; World'),('/business/','Business'),('/sports/','Sports'),('/schools/','Schools'),('/local/','Community'),('/opinion/','Opinion')]
+    NAV=[('/news/','Latest Stories'),('/starbase/','Starbase'),('/government/','Government'),('/safety/','Public Safety'),('/world/','Nation &amp; World'),('/business/','Business'),('/sports/','Sports'),('/schools/','Schools'),('/local/','Community'),('/opinion/','Opinion'),('/advertise/','Advertise')]
     secnav=''.join(f'<li><a href="{h}"{cur_attr if path==h else ""}>{t}</a></li>' for h,t in NAV)
     np='The <span class="red">Vermilion</span> Times'
     plate=(f'<h1 class="nameplate"><a href="/">{np}</a></h1>' if h1_is_plate
@@ -302,7 +313,7 @@ def page(path,title,desc,body,h1_is_plate=False,ld=None,image='/img/og-nameplate
 <a class="skip" href="#main">Skip to the news</a>
 <div class="topbar"><div class="wrap topbar-in">
   <p class="tb-left"><span>{TAGLINE}</span><span class="tb-sep" aria-hidden="true">|</span><span id="today">Vermilion Parish, Louisiana</span></p>
-  <nav class="tb-right" aria-label="Utility"><a href="/about/">About Us</a><a href="/#brief">Subscribe</a><a href="/about/#contact">Contact</a><a href="/send-news/#advertise">Advertise</a><a class="tb-fb" href="{FACEBOOK}" rel="noopener" aria-label="The Vermilion Times on Facebook"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg></a><a class="tb-fb" href="{TIKTOK}" rel="noopener" aria-label="The Vermilion Times on TikTok"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48z"/></svg></a></nav>
+  <nav class="tb-right" aria-label="Utility"><a href="/about/">About Us</a><a href="/#brief">Subscribe</a><a href="/about/#contact">Contact</a><a href="/advertise/">Advertise</a><a class="tb-fb" href="{FACEBOOK}" rel="noopener" aria-label="The Vermilion Times on Facebook"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg></a><a class="tb-fb" href="{TIKTOK}" rel="noopener" aria-label="The Vermilion Times on TikTok"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48z"/></svg></a></nav>
 </div></div>
 <header class="wrap mast">
   {plate}
@@ -321,7 +332,7 @@ def page(path,title,desc,body,h1_is_plate=False,ld=None,image='/img/og-nameplate
       <nav aria-label="News sections"><h3>News</h3><ul>{news}</ul></nav>
       <nav aria-label="Life sections"><h3>Life &amp; Opinion</h3><ul>{life}</ul></nav>
       <nav aria-label="Contribute"><h3>Contribute</h3><ul>{li('/send-news/','Send a Tip')}{li('/send-news/#announcements','Announcements')}{li('/send-news/#letters','Letters to the Editor')}{li('/send-news/#write','Write for the Times')}</ul></nav>
-      <nav aria-label="Business"><h3>Business</h3><ul>{li('/send-news/#advertise','Advertise')}{li('/send-news/#advertise','Classifieds')}{li('/send-news/#advertise','Public Notices')}</ul></nav>
+      <nav aria-label="Business"><h3>Business</h3><ul>{li('/advertise/','Advertise')}{li('/send-news/#advertise','Classifieds')}{li('/send-news/#advertise','Public Notices')}</ul></nav>
       <nav aria-label="About"><h3>The Times</h3><ul>{li('/about/','About Us')}{li('/about/#standards','Our Standards')}{li('/about/#corrections','Corrections')}{li('/about/#press','Press &amp; Credentials')}{li('/about/#contact','Contact')}</ul></nav>
     </div>
   </div>
@@ -332,6 +343,7 @@ def page(path,title,desc,body,h1_is_plate=False,ld=None,image='/img/og-nameplate
   </div></div>
 </footer>
 <script src="/assets/times.js" defer></script>
+<script src="/assets/ads.js" defer></script>
 </body>
 </html>
 '''
@@ -578,7 +590,8 @@ def home_body_html():
     feat=pick_featured(); rest=[a for a in FRONT if a is not feat]
     rail=rest[:5]; top=rest[5:11]
     TOPS=(f'<section class="top-stories" aria-labelledby="top-h"><h2 id="top-h" class="label">More Stories</h2><div class="ts-grid">'+''.join(top_item(a) for a in top)+'</div></section>') if top else ''
-    return f'''<div class="front">
+    return f'''<div class="ad-slot ad-wide" data-ad-slot="home-banner" aria-label="Advertisement"></div>
+<div class="front">
   <section class="featured" aria-labelledby="feat-h">
     <div class="feat-text">
       <p class="label">Latest</p>
@@ -601,6 +614,7 @@ def home_body_html():
     <span class="fb-band-btn">Follow</span>
   </a>
 </section>
+<section class="ad-slot ad-spotwrap" data-ad-slot="spotlight" aria-label="Sponsored business spotlight"></section>
 {TOPS}
 <section class="watch-band" aria-labelledby="watch-h">
   <div>
@@ -621,7 +635,7 @@ def home_body_html():
   <div class="grid3">
     <article><h3 class="h-2"><a href="/send-news/">Send a Tip</a></h3><p>Know something the parish should know? We read everything, and we will ask before we name you.</p></article>
     <article><h3 class="h-2"><a href="/send-news/#write">Write for the Times</a></h3><p>We want a correspondent in every town: meetings, scores, openings and the people behind them.</p></article>
-    <article><h3 class="h-2"><a href="/send-news/#advertise">Advertise</a></h3><p>Get custom ads, sponsored mentions and business promotions. <a href="/send-news/#advertise">Request a free advertising proposal.</a></p></article>
+    <article><h3 class="h-2"><a href="/advertise/">Advertise</a></h3><p>Get custom ads, sponsored mentions and business promotions. <a href="/advertise/">Request a free advertising proposal.</a></p></article>
   </div>
 </section>'''
 RECENT=''.join(f'<li><a href="{a["url"]}">{html.escape(a["title"])}</a> <span class="meta">{stamp(a)}</span></li>' for a in FRONT[:8])
@@ -739,6 +753,76 @@ send_body=f'''<article class="page">
   <p>Questions? Email <a href="mailto:{EMAIL}">{EMAIL}</a>. Paid placements are labeled as advertising or sponsored content. Advertising does not buy news coverage or influence editorial decisions.</p>
 </article>'''
 
+def advertise_body():
+    ads=json.load(io.open(R+'data/ads.json',encoding='utf-8'))
+    aud=json.load(io.open(R+'data/audience.json',encoding='utf-8'))
+    e=html.escape
+    stats=''.join(f'<div><b>{e(x["value"])}</b><span>{e(x["label"])}</span></div>' for x in aud['stats'])
+    def pkg(p):
+        per='/month' if p['per']=='month' else ' one-time'
+        items=''.join(f'<li>{e(d)}</li>' for d in p['deliverables'])
+        tag='<p class="pkg-tag">Recommended</p>' if p.get('featured') else ''
+        btn=(f'<a class="btn" href="#ad-request" data-pick="{e(p["name"])}">Choose this package</a>' if p.get('available',True)
+             else '<p class="pkg-sold">Currently unavailable</p>')
+        return (f'<article class="pkg{" pkg-feat" if p.get("featured") else ""}" data-pkg="{e(p["id"])}">{tag}<h3>{e(p["name"])}</h3>'
+                f'<p class="pkg-price">${p["price"]:,}<span>{per}</span></p><ul>{items}</ul>{btn}</article>')
+    pk=''.join(pkg(x) for x in ads['packages'])
+    opts=''.join(f'<option>{e(x["name"])}</option>' for x in ads['packages'])
+    plc=''.join(f'<li><b>{e(x["name"])}</b>: {e(x["where"])}. <span class="meta">Creative: {e(x["size"])}</span></li>' for x in ads['placements'])
+    note=f'{e(aud["period"])}, as of {ap_date(datetime.date.fromisoformat(aud["as_of"]))}. Source: {e(aud["source"])}. Views count each time content was shown and include repeat views; they are not a guarantee of ad results.'
+    return f"""<article class="page adv" data-adv-page>
+  <p class="kicker">Advertising</p>
+  <h1>Advertise with The Vermilion Times</h1>
+  <p class="deck">Put your business in front of Vermilion Parish and the communities around Starbase Louisiana.</p>
+  <section class="aud" aria-label="Audience"><div class="aud-grid" data-aud>{stats}</div><p class="meta" data-aud-note>{note}</p></section>
+  <h2 class="label">Packages</h2>
+  <div class="pkgs" data-pkgs>{pk}</div>
+  <p class="meta">Introductory rates. We guarantee the number of placements, not the number of views or clicks.</p>
+  <h2 class="label">Where your ad appears</h2>
+  <div class="mock" aria-label="Diagram of advertising placements">
+    <figure class="mock-pane"><figcaption>Homepage</figcaption>
+      <div class="mk-plate">The <span class="red">Vermilion</span> Times</div><div class="mk-nav"></div>
+      <div class="mk-ad mk-banner" data-for="premium exclusive">Homepage banner</div>
+      <div class="mk-row"><div class="mk-photo"></div><div class="mk-lines"><i></i><i></i><i></i><i></i></div></div>
+      <div class="mk-ad mk-spot" data-for="spotlight premium exclusive">Sponsored business spotlight</div>
+      <div class="mk-lines"><i></i><i></i><i></i></div>
+    </figure>
+    <figure class="mock-pane"><figcaption>Article</figcaption>
+      <div class="mk-plate">The <span class="red">Vermilion</span> Times</div><div class="mk-nav"></div>
+      <div class="mk-art"><div class="mk-col"><div class="mk-h"></div><div class="mk-photo"></div><div class="mk-lines"><i></i><i></i><i></i></div>
+        <div class="mk-ad mk-banner" data-for="monthly premium exclusive">In-article banner</div><div class="mk-lines"><i></i><i></i><i></i></div></div>
+        <div class="mk-ad mk-side" data-for="premium exclusive">Desktop sidebar</div></div>
+    </figure>
+    <figure class="mock-pane mock-phone"><figcaption>Mobile</figcaption>
+      <div class="mk-plate sm">The <span class="red">Vermilion</span> Times</div><div class="mk-h"></div><div class="mk-photo"></div><div class="mk-lines"><i></i><i></i></div>
+      <div class="mk-ad mk-banner" data-for="monthly premium exclusive">Mobile banner</div><div class="mk-lines"><i></i><i></i><i></i></div>
+    </figure>
+    <figure class="mock-pane mock-phone"><figcaption>Facebook</figcaption>
+      <div class="mk-fb"><b>The Vermilion Times</b><span>Sponsored</span></div><div class="mk-photo tall"></div>
+      <div class="mk-ad mk-banner" data-for="fb-post spotlight monthly premium exclusive">Sponsored post and story</div>
+    </figure>
+  </div>
+  <p class="meta">Tap a package above to highlight its placements. Every placement is labeled &ldquo;Advertisement&rdquo; or &ldquo;Sponsored.&rdquo;</p>
+  <ul class="plc">{plc}</ul>
+  <h2 class="label" id="ad-request">Request advertising</h2>
+  <form class="vt-form" action="{FORM_URL}" method="post" enctype="multipart/form-data">{form_hidden('Advertising request: The Vermilion Times')}
+    <div class="form-row"><div><label for="ad-business">Business name (required)</label><input id="ad-business" name="business" required autocomplete="organization" maxlength="160"></div>
+    <div><label for="ad-name">Contact name (required)</label><input id="ad-name" name="name" required autocomplete="name" maxlength="120"></div></div>
+    <div class="form-row"><div><label for="ad-email">Email (required)</label><input id="ad-email" type="email" name="email" required autocomplete="email" maxlength="254"></div>
+    <div><label for="ad-phone">Phone (optional)</label><input id="ad-phone" name="phone" type="tel" autocomplete="tel" maxlength="40"></div></div>
+    <div class="form-row"><div><label for="ad-package">Package</label><select id="ad-package" name="package"><option>Not sure, help me decide</option>{opts}</select></div>
+    <div><label for="ad-date">Preferred start date (optional)</label><input id="ad-date" name="start_date" type="date"></div></div>
+    <label for="ad-site">Website or social page (optional)</label><input id="ad-site" name="website" maxlength="300">
+    <label for="ad-file">Logo or ad creative (optional; JPG, PNG or PDF, up to 5 MB)</label><input id="ad-file" name="attachment" type="file" accept=".jpg,.jpeg,.png,.pdf,image/jpeg,image/png,application/pdf">
+    <label for="ad-message">What would you like to promote? (required)</label><textarea id="ad-message" name="message" rows="5" required maxlength="4000"></textarea>
+    <button class="btn" type="submit">Send My Request</button><p class="form-msg" role="status" hidden></p>
+    <p class="meta">We reply with a proposal before anything runs. No obligation. See our <a href="/privacy/">Privacy Policy</a>.</p>
+  </form>
+  <h2 class="label" id="separation">Advertising and the newsroom</h2>
+  <p>Advertising is sold separately from our reporting. Advertisers do not get coverage, review stories before they run, or influence what we report, including about themselves. Every paid placement is labeled &ldquo;Advertisement&rdquo; or &ldquo;Sponsored.&rdquo; We decline ads that are misleading, and we may decline any ad.</p>
+  <p>Questions? Email <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
+</article>"""
+
 nf_body='''<article class="page" style="text-align:center">
   <p class="kicker">Page Not Found</p>
   <h1>This Page Has Gone to Press Elsewhere</h1>
@@ -756,6 +840,8 @@ files={
    'About The Vermilion Times, an independent newspaper for Vermilion Parish, Louisiana: what we cover, our standards, corrections and how to reach us.',about_body),
  'send-news/index.html':page('/send-news/','Send Us News | The Vermilion Times',
    'Send news, tips, announcements and obituaries to The Vermilion Times, write for the paper as a town correspondent, or advertise with us.',send_body),
+ 'advertise/index.html':page('/advertise/','Advertise | The Vermilion Times',
+   'Advertise with The Vermilion Times: packages, pricing and placements on the website and Facebook, for businesses in Vermilion Parish and around Starbase Louisiana.',advertise_body()),
  '404.html':page('/404.html','Page Not Found | The Vermilion Times','That page is not in this edition of The Vermilion Times.',nf_body),
  'news/index.html':page('/news/','Latest News | The Vermilion Times',
    'The latest news from Vermilion Parish, Louisiana, from The Vermilion Times: government, schools, sports, business, the coast and Starbase Louisiana.',news_index_body()),
@@ -797,7 +883,7 @@ for d in glob.glob(R+'news/*/'):
         import shutil; shutil.rmtree(d)
 for p,s in files.items():
     os.makedirs(os.path.dirname(R+p) or R,exist_ok=True); io.open(R+p,'w',encoding='utf-8').write(s)
-io.open(R+'robots.txt','w').write(f'User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\nSitemap: {SITE}/news-sitemap.xml\n')
+io.open(R+'robots.txt','w').write(f'User-agent: *\nAllow: /\nDisallow: /admin/\n\nSitemap: {SITE}/sitemap.xml\nSitemap: {SITE}/news-sitemap.xml\n')
 # Google News sitemap: stories from the last 48 hours (Google's rule), newest first
 _now=datetime.datetime.now(CT)
 _recent=[x for x in ARTICLES if (_now-x['pub']).total_seconds()<48*3600] or ARTICLES[:1]

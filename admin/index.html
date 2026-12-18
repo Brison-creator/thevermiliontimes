@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Ad Manager | The Vermilion Times</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Source+Serif+4:wght@700&display=swap">
+<style>
+:root{--ink:#111;--muted:#666;--rule:#d9d9d9;--red:#b5121b;--panel:#f6f6f4;--ok:#1d6b3a;--warn:#9a5b00}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif}
+header{background:#000;color:#fff;padding:14px 20px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+header h1{margin:0;font:700 22px/1 "Source Serif 4",Georgia,serif}
+header h1 span{color:#ff5a5f}
+main{max-width:1180px;margin:0 auto;padding:18px 16px 60px}
+h2{font:700 13px/1.2 Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;border-bottom:2px solid var(--ink);padding-bottom:6px;margin:28px 0 12px}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 6px}
+.tabs button,.btn{font:700 12px/1 Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:10px 12px;min-height:40px;border:1px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer;border-radius:2px}
+.tabs button[aria-selected=true],.btn.primary{background:var(--red);border-color:var(--red);color:#fff}
+.btn.danger{border-color:var(--red);color:var(--red)}
+.btn:disabled{opacity:.5;cursor:default}
+label{display:block;font:600 12px/1.3 Inter,sans-serif;margin:8px 0 3px}
+input,select,textarea{width:100%;padding:8px;border:1px solid #999;border-radius:2px;font:15px/1.3 Inter,sans-serif;background:#fff;color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0 14px}
+.card{border:1px solid var(--rule);padding:14px;margin:0 0 12px;background:#fff}
+.card h3{margin:0 0 4px;font:700 18px/1.2 "Source Serif 4",Georgia,serif}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+.pill{display:inline-block;padding:2px 8px;border-radius:10px;font:700 11px/1.6 Inter,sans-serif;text-transform:uppercase;letter-spacing:.05em;background:var(--panel)}
+.pill.paid{background:#e3f3e8;color:var(--ok)}.pill.unpaid{background:#fdecec;color:var(--red)}.pill.partial{background:#fff3df;color:var(--warn)}
+.pill.active{background:#e3f3e8;color:var(--ok)}.pill.paused,.pill.draft{background:#eee;color:#555}.pill.ended{background:#eee;color:#888}
+.note{color:var(--muted);font-size:13px}
+.warn{color:var(--red);font-weight:600}
+.status{position:sticky;top:0;z-index:5;background:var(--panel);border-bottom:1px solid var(--rule);padding:8px 16px;font-size:13px}
+.table{width:100%;border-collapse:collapse;font-size:14px}
+.table th,.table td{text-align:left;padding:7px 6px;border-bottom:1px solid var(--rule);vertical-align:top}
+.wrapx{overflow-x:auto}
+.checks{display:flex;flex-wrap:wrap;gap:6px 14px}
+.checks label{display:flex;gap:6px;align-items:center;font-weight:400;margin:4px 0}
+.checks input{width:auto}
+.thumb{max-width:220px;max-height:90px;border:1px solid var(--rule);display:block;margin-top:6px}
+[hidden]{display:none!important}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.kpi div{background:var(--panel);padding:12px;border-top:3px solid var(--red)}
+.kpi b{display:block;font:700 24px/1.1 "Source Serif 4",Georgia,serif}
+.kpi span{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+</style>
+</head>
+<body>
+<header><h1>The <span>Vermilion</span> Times &middot; Ad Manager</h1><span class="note" style="color:#ccc">Private tool. Not linked from the site.</span></header>
+<div class="status" id="status">Not connected.</div>
+<main>
+<section id="connect" class="card">
+  <h3>Connect</h3>
+  <p class="note">This page saves to the site through GitHub. Paste a fine-grained GitHub token with <b>Contents: read and write</b> access to <code>Brison-creator/thevermiliontimes</code> (and to your private ads repo, if you set one). The token is kept only in this browser.</p>
+  <div class="grid">
+    <div><label for="tok">GitHub token</label><input id="tok" type="password" autocomplete="off"></div>
+    <div><label for="priv">Private ads repo (optional, e.g. Brison-creator/vt-ads-private)</label><input id="priv" placeholder="owner/repo — keep blank to store private data in this browser only"></div>
+  </div>
+  <div class="row"><button class="btn primary" id="go">Connect and load</button><button class="btn" id="forget">Forget token</button></div>
+  <p class="note">Public file: <code>data/ads.json</code> holds only what the website needs to show an ad (advertiser name, creative, link, placements, dates, status). Contacts, prices paid, payment status, impressions, clicks and notes are <b>private</b> and are never written to the public site.</p>
+</section>
+
+<div id="app" hidden>
+  <div class="tabs" role="tablist">
+    <button role="tab" data-tab="overview" aria-selected="true">Overview</button>
+    <button role="tab" data-tab="campaigns">Campaigns</button>
+    <button role="tab" data-tab="advertisers">Advertisers</button>
+    <button role="tab" data-tab="availability">Availability</button>
+    <button role="tab" data-tab="packages">Packages &amp; pricing</button>
+    <button role="tab" data-tab="audience">Audience stats</button>
+  </div>
+  <div class="row"><button class="btn primary" id="save">Save all changes</button><button class="btn" id="export">Download private backup</button><label class="btn" style="margin:0">Import backup<input id="import" type="file" accept="application/json" hidden></label></div>
+
+  <section data-panel="overview"><h2>Overview</h2><div class="kpi" id="kpi"></div><h2>Running today</h2><div id="today"></div></section>
+
+  <section data-panel="campaigns" hidden><h2>Campaigns</h2><button class="btn" id="addCamp">Add campaign</button><div id="camps"></div></section>
+
+  <section data-panel="advertisers" hidden><h2>Advertisers</h2><button class="btn" id="addAdv">Add advertiser</button><div id="advs"></div></section>
+
+  <section data-panel="availability" hidden><h2>Availability</h2>
+    <div class="grid"><div><label for="avFrom">From</label><input id="avFrom" type="date"></div><div><label for="avTo">To</label><input id="avTo" type="date"></div></div>
+    <div class="wrapx"><table class="table" id="avTable"></table></div>
+    <p class="note">A placement can rotate more than one ad, but each extra campaign lowers every advertiser's share. Exclusive Industry Sponsors block other active campaigns in the same industry.</p>
+  </section>
+
+  <section data-panel="packages" hidden><h2>Packages &amp; pricing</h2><div id="pkgs"></div></section>
+
+  <section data-panel="audience" hidden><h2>Audience stats (Advertise page)</h2>
+    <div class="grid"><div><label for="auAsOf">As of</label><input id="auAsOf" type="date"></div><div><label for="auPeriod">Period</label><input id="auPeriod"></div><div><label for="auSource">Source</label><input id="auSource"></div></div>
+    <div id="auStats"></div><button class="btn" id="addStat">Add a stat</button>
+    <p class="note">Use numbers from your Meta Business Suite or analytics dashboard, for the period stated. The page shows the source and date.</p>
+  </section>
+</div>
+</main>
+<script>
+{
+const REPO='Brison-creator/thevermiliontimes', BR='main';
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const uid=p=>p+'-'+Math.random().toString(36).slice(2,8);
+let TOK='',PRIV='',pub=null,pubSha=null,aud=null,audSha=null,priv={advertisers:{},campaigns:{}},privSha=null,dirty=false;
+const ls={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}},del(k){try{localStorage.removeItem(k)}catch(e){}}};
+function status(t,bad){const s=$('#status');s.textContent=t;s.style.color=bad?'#b5121b':''}
+function b64e(str){return btoa(unescape(encodeURIComponent(str)))}
+function b64d(str){return decodeURIComponent(escape(atob(str.replace(/\n/g,''))))}
+async function gh(path,opt={},repo=REPO){
+  const r=await fetch('https://api.github.com/repos/'+repo+'/contents/'+path+(opt.method?'':'?ref='+BR),{...opt,headers:{'Authorization':'Bearer '+TOK,'Accept':'application/vnd.github+json',...(opt.headers||{})}});
+  if(!r.ok){const t=await r.text();throw new Error(r.status+' '+t.slice(0,160))}
+  return r.json();
+}
+async function getJSON(path,repo){const j=await gh(path,{},repo);return {data:JSON.parse(b64d(j.content)),sha:j.sha}}
+async function putFile(path,b64,msg,sha,repo){return gh(path,{method:'PUT',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:msg,content:b64,branch:BR,...(sha?{sha}:{})})},repo)}
+function mark(){dirty=true;status('Unsaved changes.')}
+window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue=''}});
+
+$('#tok').value=ls.get('vt_tok')||'';$('#priv').value=ls.get('vt_priv')||'';
+$('#forget').onclick=()=>{ls.del('vt_tok');$('#tok').value='';status('Token removed from this browser.')};
+$('#go').onclick=async()=>{
+  TOK=$('#tok').value.trim();PRIV=$('#priv').value.trim();if(!TOK){status('Paste a token first.',1);return}
+  ls.set('vt_tok',TOK);ls.set('vt_priv',PRIV);status('Loading…');
+  try{
+    ({data:pub,sha:pubSha}=await getJSON('data/ads.json'));
+    ({data:aud,sha:audSha}=await getJSON('data/audience.json'));
+    if(PRIV){try{({data:priv,sha:privSha}=await getJSON('ads-private.json',PRIV))}catch(e){if(!String(e).startsWith('404'))throw e;priv={advertisers:{},campaigns:{}};privSha=null}}
+    else{try{priv=JSON.parse(ls.get('vt_priv_data')||'')||priv}catch(e){}}
+    pub.advertisers=pub.advertisers||[];pub.campaigns=pub.campaigns||[];priv.advertisers=priv.advertisers||{};priv.campaigns=priv.campaigns||{};
+    $('#connect').hidden=true;$('#app').hidden=false;render();status('Loaded. '+(PRIV?'Private data: '+PRIV:'Private data: this browser only (download a backup regularly).'));
+  }catch(e){status('Could not load: '+e.message,1)}
+};
+$$('[data-tab]').forEach(b=>b.onclick=()=>{$$('[data-tab]').forEach(x=>x.setAttribute('aria-selected',x===b));$$('[data-panel]').forEach(p=>p.hidden=p.dataset.panel!==b.dataset.tab);render()});
+
+const PL=()=>pub.placements||[];
+const advName=id=>(pub.advertisers.find(a=>a.id===id)||{}).name||'(no advertiser)';
+const isLive=c=>c.status==='active'&&(!c.start||c.start<=today())&&(!c.end||c.end>=today());
+function render(){renderOverview();renderCamps();renderAdvs();renderAvail();renderPkgs();renderAud()}
+
+function renderOverview(){
+  const live=pub.campaigns.filter(isLive), pc=Object.values(priv.campaigns);
+  const unpaid=pub.campaigns.filter(c=>(priv.campaigns[c.id]||{}).payment!=='paid'&&c.status!=='draft');
+  const mrr=live.reduce((s,c)=>s+(Number((priv.campaigns[c.id]||{}).price)||0),0);
+  const imp=pc.reduce((s,c)=>s+(Number(c.impressions)||0),0), clk=pc.reduce((s,c)=>s+(Number(c.clicks)||0),0);
+  $('#kpi').innerHTML=[[live.length,'Running today'],[pub.advertisers.length,'Advertisers'],['$'+mrr.toLocaleString(),'Value of running campaigns'],[unpaid.length,'Not fully paid'],[imp.toLocaleString(),'Impressions logged'],[clk.toLocaleString(),'Clicks logged']].map(([v,l])=>`<div><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join('');
+  $('#today').innerHTML=live.length?live.map(c=>`<p><b>${esc(advName(c.advertiser))}</b> · ${esc((c.placements||[]).map(p=>(PL().find(x=>x.id===p)||{}).name||p).join(', '))} · until ${esc(c.end||'open')}</p>`).join(''):'<p class="note">No campaigns running. Empty ad spaces stay hidden on the site.</p>';
+}
+
+function renderAdvs(){
+  $('#advs').innerHTML=pub.advertisers.map(a=>{const p=priv.advertisers[a.id]||{};return `<div class="card" data-adv="${esc(a.id)}">
+   <div class="grid"><div><label>Business name</label><input data-f="name" value="${esc(a.name)}"></div><div><label>Industry</label><input data-f="industry" value="${esc(a.industry)}"></div><div><label>Website</label><input data-f="url" value="${esc(a.url)}"></div></div>
+   <div class="grid"><div><label>Contact name (private)</label><input data-p="contact" value="${esc(p.contact)}"></div><div><label>Contact email (private)</label><input data-p="email" value="${esc(p.email)}"></div><div><label>Phone (private)</label><input data-p="phone" value="${esc(p.phone)}"></div></div>
+   <label>Notes (private)</label><textarea data-p="notes" rows="2">${esc(p.notes)}</textarea>
+   <div class="row"><button class="btn danger" data-del-adv>Delete advertiser</button></div></div>`}).join('')||'<p class="note">No advertisers yet.</p>';
+  $$('[data-adv]').forEach(el=>{const id=el.dataset.adv,a=pub.advertisers.find(x=>x.id===id);
+    el.querySelectorAll('[data-f]').forEach(i=>i.oninput=()=>{a[i.dataset.f]=i.value;mark()});
+    el.querySelectorAll('[data-p]').forEach(i=>i.oninput=()=>{(priv.advertisers[id]=priv.advertisers[id]||{})[i.dataset.p]=i.value;mark()});
+    el.querySelector('[data-del-adv]').onclick=()=>{if(pub.campaigns.some(c=>c.advertiser===id)){alertBox('Remove this advertiser’s campaigns first.');return}pub.advertisers=pub.advertisers.filter(x=>x.id!==id);delete priv.advertisers[id];mark();render()};
+  });
+}
+$('#addAdv').onclick=()=>{pub.advertisers.push({id:uid('adv'),name:'New advertiser',industry:'',url:''});mark();renderAdvs()};
+
+function conflicts(c){
+  const out=[], adv=pub.advertisers.find(a=>a.id===c.advertiser)||{};
+  pub.campaigns.forEach(o=>{if(o===c||o.status!=='active'||c.status!=='active')return;
+    const overlap=(!o.end||!c.start||o.end>=c.start)&&(!c.end||!o.start||c.end>=o.start); if(!overlap)return;
+    const oa=pub.advertisers.find(a=>a.id===o.advertiser)||{};
+    if((c.package==='exclusive'||o.package==='exclusive')&&adv.industry&&oa.industry&&adv.industry.toLowerCase()===oa.industry.toLowerCase()&&o.advertiser!==c.advertiser)out.push('Industry exclusivity conflict with '+(oa.name||'another advertiser'));
+  });return out;
+}
+function renderCamps(){
+  const advOpts=id=>pub.advertisers.map(a=>`<option value="${esc(a.id)}"${a.id===id?' selected':''}>${esc(a.name)}</option>`).join('');
+  const pkgOpts=id=>(pub.packages||[]).map(p=>`<option value="${esc(p.id)}"${p.id===id?' selected':''}>${esc(p.name)}</option>`).join('');
+  const sel=(v,opts)=>opts.map(o=>`<option${o===v?' selected':''}>${o}</option>`).join('');
+  $('#camps').innerHTML=pub.campaigns.map(c=>{const p=priv.campaigns[c.id]||{};const cf=conflicts(c);return `<div class="card" data-camp="${esc(c.id)}">
+   <h3>${esc(advName(c.advertiser))}</h3><span class="pill ${esc(c.status)}">${esc(c.status)}</span> <span class="pill ${esc(p.payment||'unpaid')}">${esc(p.payment||'unpaid')}</span> ${isLive(c)?'<span class="pill active">on the site now</span>':''}
+   ${cf.map(x=>`<p class="warn">${esc(x)}</p>`).join('')}
+   <div class="grid">
+    <div><label>Advertiser</label><select data-f="advertiser">${advOpts(c.advertiser)}</select></div>
+    <div><label>Package</label><select data-f="package"><option value="">Custom</option>${pkgOpts(c.package)}</select></div>
+    <div><label>Status</label><select data-f="status">${sel(c.status,['draft','active','paused','ended'])}</select></div>
+    <div><label>Start</label><input type="date" data-f="start" value="${esc(c.start)}"></div>
+    <div><label>End</label><input type="date" data-f="end" value="${esc(c.end)}"></div>
+    <div><label>Click-through link</label><input data-f="url" value="${esc(c.url)}" placeholder="https://"></div>
+   </div>
+   <label>Placements</label><div class="checks">${PL().map(pl=>`<label><input type="checkbox" data-pl="${esc(pl.id)}"${(c.placements||[]).includes(pl.id)?' checked':''}> ${esc(pl.name)}</label>`).join('')}</div>
+   <div class="grid"><div><label>Creative (image)</label><input type="file" accept="image/png,image/jpeg,image/webp" data-upload>${c.creative?`<img class="thumb" src="${esc(c.creative)}" alt="">`:''}</div>
+    <div><label>Image description (alt text)</label><input data-f="alt" value="${esc(c.alt)}"></div></div>
+   <label>Spotlight text (40 words; spotlight placement only)</label><textarea data-f="text" rows="2">${esc(c.text)}</textarea>
+   <div class="grid">
+    <div><label>Price (private)</label><input type="number" min="0" step="1" data-p="price" value="${esc(p.price)}"></div>
+    <div><label>Payment status (private)</label><select data-p="payment">${sel(p.payment||'unpaid',['unpaid','partial','paid','waived'])}</select></div>
+    <div><label>Amount paid (private)</label><input type="number" min="0" step="1" data-p="paid" value="${esc(p.paid)}"></div>
+    <div><label>Impressions (private)</label><input type="number" min="0" step="1" data-p="impressions" value="${esc(p.impressions)}"></div>
+    <div><label>Clicks (private)</label><input type="number" min="0" step="1" data-p="clicks" value="${esc(p.clicks)}"></div>
+    <div><label>Invoice # (private)</label><input data-p="invoice" value="${esc(p.invoice)}"></div>
+   </div>
+   <label>Notes (private)</label><textarea data-p="notes" rows="2">${esc(p.notes)}</textarea>
+   <div class="row"><button class="btn danger" data-del-camp>Delete campaign</button></div></div>`}).join('')||'<p class="note">No campaigns yet. Add an advertiser first.</p>';
+  $$('[data-camp]').forEach(el=>{const id=el.dataset.camp,c=pub.campaigns.find(x=>x.id===id);
+    el.querySelectorAll('[data-f]').forEach(i=>i.onchange=i.oninput=()=>{c[i.dataset.f]=i.value;mark()});
+    el.querySelectorAll('[data-p]').forEach(i=>i.onchange=i.oninput=()=>{(priv.campaigns[id]=priv.campaigns[id]||{})[i.dataset.p]=i.value;mark()});
+    el.querySelectorAll('[data-pl]').forEach(i=>i.onchange=()=>{c.placements=[...el.querySelectorAll('[data-pl]:checked')].map(x=>x.dataset.pl);mark()});
+    el.querySelector('[data-upload]').onchange=async e=>{const f=e.target.files[0];if(!f)return;if(f.size>2e6){alertBox('Keep creative under 2 MB.');return}
+      const ext=(f.name.split('.').pop()||'png').toLowerCase().replace(/[^a-z]/g,'');const path='img/ads/'+id+'-'+Date.now()+'.'+ext;
+      status('Uploading creative…');const b=await new Promise(r=>{const fr=new FileReader();fr.onload=()=>r(String(fr.result).split(',')[1]);fr.readAsDataURL(f)});
+      try{await putFile(path,b,'Add ad creative '+path,null);c.creative='/'+path;mark();renderCamps();status('Creative uploaded. Save to publish the campaign.')}catch(err){status('Upload failed: '+err.message,1)}};
+    el.querySelector('[data-del-camp]').onclick=()=>{pub.campaigns=pub.campaigns.filter(x=>x.id!==id);delete priv.campaigns[id];mark();render()};
+  });
+}
+$('#addCamp').onclick=()=>{if(!pub.advertisers.length){alertBox('Add an advertiser first.');return}pub.campaigns.push({id:uid('cmp'),advertiser:pub.advertisers[0].id,package:'monthly',status:'draft',start:today(),end:'',placements:[],creative:'',url:'',alt:'',text:''});mark();renderCamps()};
+
+function renderAvail(){
+  if(!$('#avFrom').value){$('#avFrom').value=today()}
+  if(!$('#avTo').value){const d=new Date();d.setDate(d.getDate()+30);$('#avTo').value=d.toISOString().slice(0,10)}
+  const f=$('#avFrom').value,t=$('#avTo').value;
+  const rows=PL().map(pl=>{const cs=pub.campaigns.filter(c=>c.status==='active'&&(c.placements||[]).includes(pl.id)&&(!c.end||c.end>=f)&&(!c.start||c.start<=t));
+    return `<tr><th>${esc(pl.name)}</th><td>${cs.length?cs.map(c=>esc(advName(c.advertiser))+' ('+esc(c.start||'?')+' to '+esc(c.end||'open')+')').join('<br>'):'<b style="color:#1d6b3a">Open</b>'}</td></tr>`}).join('');
+  $('#avTable').innerHTML='<tr><th>Placement</th><th>Booked in this window</th></tr>'+rows;
+}
+$('#avFrom').onchange=$('#avTo').onchange=renderAvail;
+
+function renderPkgs(){
+  $('#pkgs').innerHTML=(pub.packages||[]).map((p,i)=>`<div class="card" data-pk="${i}"><div class="grid">
+    <div><label>Name</label><input data-f="name" value="${esc(p.name)}"></div>
+    <div><label>Price ($)</label><input type="number" min="0" data-f="price" value="${esc(p.price)}"></div>
+    <div><label>Billing</label><select data-f="per"><option value="month"${p.per==='month'?' selected':''}>per month</option><option value="one-time"${p.per!=='month'?' selected':''}>one-time</option></select></div></div>
+    <div class="checks"><label><input type="checkbox" data-b="available"${p.available!==false?' checked':''}> Available</label><label><input type="checkbox" data-b="featured"${p.featured?' checked':''}> Recommended</label></div>
+    <label>Deliverables (one per line)</label><textarea data-f="deliverables" rows="5">${esc((p.deliverables||[]).join('\n'))}</textarea></div>`).join('');
+  $$('[data-pk]').forEach(el=>{const p=pub.packages[+el.dataset.pk];
+    el.querySelectorAll('[data-f]').forEach(i=>i.oninput=i.onchange=()=>{p[i.dataset.f]=i.dataset.f==='price'?Number(i.value):i.dataset.f==='deliverables'?i.value.split('\n').map(s=>s.trim()).filter(Boolean):i.value;mark()});
+    el.querySelectorAll('[data-b]').forEach(i=>i.onchange=()=>{p[i.dataset.b]=i.checked;mark()});});
+}
+
+function renderAud(){
+  $('#auAsOf').value=aud.as_of||'';$('#auPeriod').value=aud.period||'';$('#auSource').value=aud.source||'';
+  $('#auStats').innerHTML=(aud.stats||[]).map((s,i)=>`<div class="grid" data-st="${i}"><div><label>Number</label><input data-k="value" value="${esc(s.value)}"></div><div><label>Label</label><input data-k="label" value="${esc(s.label)}"></div><div><label>&nbsp;</label><button class="btn danger" data-rm>Remove</button></div></div>`).join('');
+  $$('[data-st]').forEach(el=>{const s=aud.stats[+el.dataset.st];el.querySelectorAll('[data-k]').forEach(i=>i.oninput=()=>{s[i.dataset.k]=i.value;mark()});el.querySelector('[data-rm]').onclick=()=>{aud.stats.splice(+el.dataset.st,1);mark();renderAud()}});
+}
+['auAsOf','auPeriod','auSource'].forEach(k=>$('#'+k).oninput=()=>{aud[{auAsOf:'as_of',auPeriod:'period',auSource:'source'}[k]]=$('#'+k).value;mark()});
+$('#addStat').onclick=()=>{aud.stats.push({value:'',label:''});mark();renderAud()};
+
+function alertBox(t){status(t,1)}
+$('#save').onclick=async()=>{
+  $('#save').disabled=true;status('Saving…');
+  try{
+    pub.advertisers=pub.advertisers.map(({id,name,industry,url})=>({id,name,industry,url}));
+    let r=await putFile('data/ads.json',b64e(JSON.stringify(pub,null,2)+'\n'),'Ad manager: update ads',pubSha);pubSha=r.content.sha;
+    r=await putFile('data/audience.json',b64e(JSON.stringify(aud,null,2)+'\n'),'Ad manager: update audience stats',audSha);audSha=r.content.sha;
+    if(PRIV){r=await putFile('ads-private.json',b64e(JSON.stringify(priv,null,2)+'\n'),'Ad manager: update private ad records',privSha,PRIV);privSha=r.content.sha}
+    else ls.set('vt_priv_data',JSON.stringify(priv));
+    dirty=false;status('Saved. The site updates within a few minutes.');
+  }catch(e){status('Save failed: '+e.message+' (reload to get the latest version, then try again)',1)}
+  $('#save').disabled=false;
+};
+$('#export').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({priv,pub,aud},null,2)],{type:'application/json'}));a.download='vt-ads-backup-'+today()+'.json';a.click()};
+$('#import').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const j=JSON.parse(await f.text());if(j.priv){priv=j.priv;mark();render();status('Private records imported. Save to keep them.')}}catch(err){status('That file is not a valid backup.',1)}};
+}
+</script>
+</body>
+</html>

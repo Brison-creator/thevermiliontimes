@@ -1,0 +1,22 @@
+{
+  "packages": [
+    {"id": "fb-post", "name": "Sponsored Facebook Post", "price": 150, "per": "one-time", "featured": false, "available": true,
+     "deliverables": ["One sponsored post on The Vermilion Times Facebook Page, labeled Sponsored", "Custom post design", "Performance summary after 7 days"]},
+    {"id": "spotlight", "name": "Business Spotlight", "price": 350, "per": "one-time", "featured": false, "available": true,
+     "deliverables": ["Sponsored business spotlight on the website for 30 days", "One sponsored Facebook post", "One Facebook story mention", "Custom design"]},
+    {"id": "monthly", "name": "Monthly Advertiser", "price": 500, "per": "month", "featured": true, "available": true,
+     "deliverables": ["Website banner between article paragraphs for 30 days", "Responsive mobile placements", "4 sponsored Facebook posts", "4 Facebook story mentions", "4 news graphic sponsorships", "Custom ad design", "Monthly performance report"]},
+    {"id": "premium", "name": "Premium Sponsor", "price": 1000, "per": "month", "featured": false, "available": true,
+     "deliverables": ["Homepage banner beneath the main navigation", "Article banners and desktop article sidebar", "1 sponsored business spotlight", "8 sponsored Facebook posts", "8 Facebook story mentions", "8 news graphic sponsorships", "Custom ad design", "Monthly performance report"]},
+    {"id": "exclusive", "name": "Exclusive Industry Sponsor", "price": 1500, "per": "month", "featured": false, "available": true,
+     "deliverables": ["Everything in Premium Sponsor", "Industry exclusivity: no competing advertiser in your category", "12 sponsored Facebook posts", "12 Facebook story mentions", "12 news graphic sponsorships", "Priority placement", "Subject to availability"]}
+  ],
+  "placements": [
+    {"id": "home-banner", "name": "Homepage banner", "where": "Beneath the main navigation on the homepage", "size": "1200 x 200 (mobile 600 x 300)"},
+    {"id": "in-article", "name": "In-article banner", "where": "Between article paragraphs", "size": "1200 x 200 (mobile 600 x 300)"},
+    {"id": "article-sidebar", "name": "Desktop article sidebar", "where": "Beside articles on wide screens", "size": "300 x 600"},
+    {"id": "spotlight", "name": "Sponsored business spotlight", "where": "Homepage spotlight section", "size": "800 x 500 photo, 40-word description"}
+  ],
+  "advertisers": [],
+  "campaigns": []
+}

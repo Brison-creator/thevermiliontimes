@@ -1,0 +1,10 @@
+{
+  "as_of": "2026-12-17",
+  "period": "Last 30 days on Facebook",
+  "source": "Meta Business Suite, The Vermilion Times Facebook Page",
+  "stats": [
+    {"value": "1.8 million", "label": "Views"},
+    {"value": "165,886", "label": "Engagements"},
+    {"value": "1,925", "label": "New follows"}
+  ]
+}
