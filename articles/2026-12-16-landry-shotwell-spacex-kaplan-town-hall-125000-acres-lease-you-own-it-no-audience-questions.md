@@ -4,7 +4,6 @@ deck: "SpaceX President Gwynne Shotwell called it a lease, then told Gov. Jeff L
 section: starbase
 date: 2026-12-16
 time: 16:25
-featured: yes
 image: /img/photos/spacex-town-hall-kaplan-shotwell-landry-stage-2026-12-16.jpg
 image_alt: "A woman with long blond hair holds a microphone and gestures from a white armchair while a man in a dark jacket and jeans laughs in the chair beside her, in front of a large screen showing launch towers at sunset"
 image_caption: "SpaceX President Gwynne Shotwell speaks as Gov. Jeff Landry laughs during their on-stage conversation in Kaplan on Wednesday, Dec. 16, 2026."
