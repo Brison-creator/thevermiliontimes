@@ -3,6 +3,7 @@ title: "SpaceX's $25 Million 'Donation' Goes to a Private Lafayette Foundation. 
 deck: "The Starbase Louisiana lease sends $25 million to the Community Foundation of Acadiana, not the parish. The foundation's own filings show where its money went last year: $4 million to a Wall Street donor fund, and about $159,000 to Vermilion Parish."
 section: starbase
 date: 2026-12-17
+updated: 2026-12-18
 time: 18:12
 image: /img/docs/community-foundation-acadiana-spacex-25-million-announcement-page.jpg
 image_alt: "The Community Foundation of Acadiana's website, with its blue logo and a banner headline reading SpaceX Commits $25 Million Charitable Gift to CFA"
@@ -21,6 +22,8 @@ sources:
 - The Advocate, Aug. 25, 2026 | https://www.theadvocate.com/acadiana/news/business/space-x-reaction-louisiana/article_006d2424-c746-452c-9777-d77c54d883ad.html
 ---
 SpaceX's lease for Starbase Louisiana requires two big payments on top of its yearly payments in place of taxes. One goes to the parish's governments. The other goes to a private foundation in Lafayette.
+
+**Not to be confused with the Dec. 31 payment:** SpaceX also owes a $25 million payment in place of taxes by Dec. 31, 2026, and that money goes to the parish's taxing bodies, including the Police Jury, the School Board and the Sheriff's Office. This story is about a different $25 million, which the lease sends to the Community Foundation of Acadiana by 2030.
 
 The first, $20 million, is a "Community Infrastructure Investment Payment" that must be paid through the tax collector to "local governmental bodies," the lease says. SpaceX paid it this fall.
 
