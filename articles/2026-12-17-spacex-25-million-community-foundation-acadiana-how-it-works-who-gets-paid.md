@@ -21,9 +21,11 @@ sources:
 - Raymond James Charitable Endowment Fund, Form 990, fiscal year ending March 2025 (via ProPublica Nonprofit Explorer) | https://projects.propublica.org/nonprofits/organizations/593652538
 - The Advocate, Aug. 25, 2026 | https://www.theadvocate.com/acadiana/news/business/space-x-reaction-louisiana/article_006d2424-c746-452c-9777-d77c54d883ad.html
 ---
+**Clarification, Dec. 18, 2026:** An earlier version of this story did not mention SpaceX's separate $25 million payment in place of taxes, due Dec. 31 to the parish's taxing bodies under Section 4.04(c) and Exhibit K of the lease. That payment is different from the $25 million the lease sends to the Community Foundation of Acadiana under Section 4.04(f)(iv). We added a paragraph explaining the difference.
+
 SpaceX's lease for Starbase Louisiana requires two big payments on top of its yearly payments in place of taxes. One goes to the parish's governments. The other goes to a private foundation in Lafayette.
 
-**Not to be confused with the Dec. 31 payment:** SpaceX also owes a $25 million payment in place of taxes by Dec. 31, 2026, and that money goes to the parish's taxing bodies, including the Police Jury, the School Board and the Sheriff's Office. This story is about a different $25 million, which the lease sends to the Community Foundation of Acadiana by 2030.
+**Not to be confused with the Dec. 31 payment:** SpaceX also owes a $25 million payment in place of taxes by Dec. 31, 2026 (Section 4.04(c) and Exhibit K of the lease), and that money goes to the parish's taxing bodies, including the Police Jury, the School Board and the Sheriff's Office. This story is about a different $25 million, which the lease sends to the Community Foundation of Acadiana by 2030.
 
 The first, $20 million, is a "Community Infrastructure Investment Payment" that must be paid through the tax collector to "local governmental bodies," the lease says. SpaceX paid it this fall.
 
