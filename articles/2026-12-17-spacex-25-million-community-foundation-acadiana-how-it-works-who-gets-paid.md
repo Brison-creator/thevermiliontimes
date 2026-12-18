@@ -2,11 +2,11 @@
 title: "SpaceX's $25 Million 'Donation' Goes to a Private Lafayette Foundation. Here's How That Money Works, and Who Gets Paid"
 deck: "The Starbase Louisiana lease sends $25 million to the Community Foundation of Acadiana, not the parish. The foundation's own filings show where its money went last year: $4 million to a Wall Street donor fund, and about $159,000 to Vermilion Parish."
 section: starbase
-date: 2026-12-18
+date: 2026-12-17
 time: 18:12
 image: /img/docs/community-foundation-acadiana-spacex-25-million-announcement-page.jpg
 image_alt: "The Community Foundation of Acadiana's website, with its blue logo and a banner headline reading SpaceX Commits $25 Million Charitable Gift to CFA"
-image_caption: "The Community Foundation of Acadiana's announcement of SpaceX's $25 million commitment, as it appeared on the foundation's website Dec. 18, 2026."
+image_caption: "The Community Foundation of Acadiana's announcement of SpaceX's $25 million commitment, as it appeared on the foundation's website Dec. 17, 2026."
 image_credit: "Record: Community Foundation of Acadiana website (screenshot)"
 image_source: https://www.cfacadiana.org/spacex-commits-25-million-charitable-gift-to-cfa/
 sources:
@@ -99,4 +99,4 @@ The Times has asked the Community Foundation of Acadiana:
 - what One Acadiana did for its contracts;
 - what the $4 million grant to the Raymond James fund was for.
 
-The questions went to the foundation on Dec. 18. Its answers will be added when it replies. The Times is also asking Louisiana Economic Development, through a public records request, for records showing who proposed the foundation.
+The questions went to the foundation on Dec. 17. Its answers will be added when it replies. The Times is also asking Louisiana Economic Development, through a public records request, for records showing who proposed the foundation.
