@@ -1,12 +1,13 @@
 ---
 title: "Haul Pass Required: School Board Land Sits Inside SpaceX's Starbase Site, One Tract About 2½ Miles From Its Proposed Gulf Wharf"
-deck: "The state's sale to SpaceX skips Section 16 in nearly every township it covers. Those one-square-mile tracts are public school trust land. One sits on the Gulf front, near where SpaceX wants to build a wharf and run a heavy-haul road."
+deck: "The state's sale to SpaceX skips Section 16, the old school trust land, in nearly every township it covers. The School Board is appraising six of those tracts, including one on the Gulf front near where SpaceX wants to build a wharf and run a heavy-haul road."
 section: starbase
 date: 2026-12-18
 time: 21:30
+updated: 2026-12-19
 image: /img/photos/starbase-louisiana-school-zone-hall-pass-byler-map.jpg
 image_alt: "Graphic headed School Zone: on the right, Superintendent Tommy Byler with his arms crossed and, below him, the words Haul pass required? No rockets on school property! On the left, a satellite map of southern Vermilion Parish headed School Zone, showing SpaceX deed sections in orange, ten green School Board tracts, main roads in teal, a dashed line for SpaceX's proposed heavy-haul road from Pecan Island to a Gulf wharf, a blue 6,000-acre square at the wharf with a pink ring 3 miles out, a pink dot for the old Pecan Island School, an outline of Grand Isle to scale in White Lake, and dots for oil and gas wells. An arrow points to the green school tract beside the square with the words Haul pass required."
-image_caption: "Orange: sections in the state's Aug. 25, 2026 sale to SpaceX. Green: Section 16 school land the sale leaves out. Dashed line: SpaceX's proposed heavy-haul road, from the two end points in its coastal permit application; the real route is not public. Blue: 6,000 acres, the size SpaceX says it will build on, drawn beside the road near the wharf for scale only; SpaceX has not said where it will build. Pink ring: 3 miles from that square. White dotted line: about 6 miles, straight line, from the old Pecan Island School to the nearest corner of that square. Grand Isle's town limits are drawn to scale inside White Lake for comparison. Approximate."
+image_caption: "Orange: sections in the state's Aug. 25, 2026 sale to SpaceX. Green: Section 16 tracts the sale leaves out; the School Board lists six of them for appraisal. Dashed line: SpaceX's proposed heavy-haul road, from the two end points in its coastal permit application; the real route is not public. Blue: 6,000 acres, the size SpaceX says it will build on, drawn beside the road near the wharf for scale only; SpaceX has not said where it will build. Pink ring: 3 miles from that square. White dotted line: about 6 miles, straight line, from the old Pecan Island School to the nearest corner of that square. Grand Isle's town limits are drawn to scale inside White Lake for comparison. Approximate."
 image_credit: "Map: The Vermilion Times, from the deed (Vermilion Parish Clerk of Court), SpaceX coastal permit application No. 36343, BLM survey data, La. Dept. of Conservation and Energy well data, U.S. Census tracts and roads, and USGS imagery. Photo of Superintendent Tommy Byler at SpaceX's Kaplan town hall, Dec. 16, 2026: Brison McPhail / © 2026 The Vermilion Times"
 sources:
 - Vermilion Parish Clerk of Court, Act of Cash Sale, State of Louisiana to Space Exploration Technologies Corp., recorded Aug. 25, 2026, Exhibit A (legal description)
@@ -17,6 +18,7 @@ sources:
 - Vermilion Parish School Board, board members page, vpsb.net, checked Dec. 19, 2026
 - Louisiana Department of Conservation and Energy, SONRIS GIS oil and gas well locations, checked Dec. 18, 2026
 - U.S. Census Bureau, TIGERweb census tracts (Opportunity Zone tracts 22113951100 and 22113950700)
+- Superintendent Tommy Byler, Vermilion Parish School System, email to The Vermilion Times, Dec. 18, 2026
 - Vermilion Parish Assessor, parcel map (Vermilion Parish School Board tract), checked Dec. 18, 2026
 - The Vermilion Times, "School Board Orders Appraisal of 4,000 Acres Next to Starbase Louisiana Ahead of SpaceX Talks," Oct. 31, 2026 | https://thevermiliontimes.com/news/school-board-spacex-land-appraisal/
 ---
@@ -28,7 +30,9 @@ The 125,000 acres the state sold SpaceX near Pecan Island have holes in them, an
 
 The Times mapped every survey section named in the Aug. 25, 2026 deed. The sale skips Section 16 in nearly every township it covers. Ten of those one-square-mile tracts sit inside or on the edge of the land SpaceX bought, from the east shore of White Lake to the Gulf.
 
-Section 16 is school land. When the federal government surveyed Louisiana in the early 1800s, Section 16 of every township was set aside for public schools. The state holds it in trust, and the parish school board manages it and keeps the income. The School Board never bought these tracts; it has held them since the survey, and they were never part of the ExxonMobil holdings the state passed to SpaceX.
+Section 16 is school land. When the federal government surveyed Louisiana in the early 1800s, Section 16 of every township was set aside for public schools. The state holds it in trust, and the parish school board manages it and keeps the income. The School Board never bought its tracts; it has held them since the survey, and they were never part of the ExxonMobil holdings the state passed to SpaceX.
+
+The School Board has listed seven of its Section 16 tracts, about 4,100 acres, for appraisal, Superintendent Tommy Byler told the Times on Dec. 18. Six of them are among the 10 on the Times map, including the one on the Gulf front. The seventh, in Township 17 South, Range 1 West, lies just outside the land SpaceX bought. Byler did not list the other four tracts on the map, in the northern and eastern parts of the site, and the Times has not confirmed who owns them.
 
 The parish Assessor's map lists the Vermilion Parish School Board as owner of the tract the Times checked, a square mile of marsh with the Industrial Development Board of the Parish, which holds the title to SpaceX's land under its lease, on both sides.
 
@@ -59,6 +63,22 @@ The deed does not take in the beach below it. Sections 20, 21 and 22, which run 
 ## What the board has done
 
 The School Board voted in October to have about 4,000 acres of its land near White Lake appraised, ahead of talks with SpaceX. Superintendent Tommy Byler said then that the land earns $20,000 to $30,000 a year from hunting leases and that a deal could help pay teachers more. He said the appraisal would take several weeks.
+
+It is not done yet. "Only 7 tracts of land are part of the initial appraisal being done. At this time the appraisal is not complete," Byler told the Times on Dec. 18.
+
+Once it is finished, he said, it will go to the School Board for acceptance, and "at that point it will be public for all. We are hoping for this to happen in January."
+
+"Once accepted by the board, they will give me the direction to pursue with any further talks with Space X," Byler said.
+
+The seven tracts, as Byler listed them, are Section 16 in:
+
+- Township 15 South, Range 1 East: 1,169 acres
+- Township 15 South, Range 2 East: 640 acres
+- Township 16 South, Range 2 East: 640 acres
+- Township 16 South, Range 1 East: 327 acres
+- Township 16 South, Range 1 West: 420 acres
+- Township 17 South, Range 1 West: 282 acres
+- Township 17 South, Range 1 East: 640 acres, the Gulf-front tract
 
 [[img: /img/photos/superintendent-byler-kaplan-spacex-town-hall-arms-crossed.jpg | Superintendent Tommy Byler, in a dark blazer with his arms crossed, stands at a high-top table in a crowded room | Superintendent Tommy Byler at SpaceX's town hall in Kaplan on Dec. 16, 2026. Photo: Brison McPhail / © 2026 The Vermilion Times]]
 
