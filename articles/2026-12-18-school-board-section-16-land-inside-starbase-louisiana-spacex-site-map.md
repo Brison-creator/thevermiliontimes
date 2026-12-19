@@ -22,6 +22,10 @@ sources:
 ---
 The 125,000 acres the state sold SpaceX near Pecan Island have holes in them, and the Vermilion Parish School Board owns at least one.
 
+[[img: /img/photos/starbase-louisiana-school-zone-full-map.jpg | Full satellite map of southern Vermilion Parish headed School Zone, with SpaceX deed sections, ten green School Board tracts, main roads, the proposed heavy-haul road to a Gulf wharf, a 6,000-acre square beside the road with a 3-mile ring, the old Pecan Island School, Grand Isle drawn to scale in White Lake, oil and gas wells, and a map key | The full School Zone map. Tap the link below to open it full size and zoom in. Map: The Vermilion Times.]]
+
+**[Open the full-size map](/img/photos/starbase-louisiana-school-zone-full-map.jpg)** to zoom in on the school tracts, the road and the wells.
+
 The Times mapped every survey section named in the Aug. 25, 2026 deed. The sale skips Section 16 in nearly every township it covers. Ten of those one-square-mile tracts sit inside or on the edge of the land SpaceX bought, from the east shore of White Lake to the Gulf.
 
 Section 16 is school land. When the federal government surveyed Louisiana in the early 1800s, Section 16 of every township was set aside for public schools. The state holds it in trust, and the parish school board manages it and keeps the income. The School Board never bought these tracts; it has held them since the survey, and they were never part of the ExxonMobil holdings the state passed to SpaceX.
