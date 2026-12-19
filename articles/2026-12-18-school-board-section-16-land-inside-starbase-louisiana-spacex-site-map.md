@@ -1,17 +1,20 @@
 ---
-title: "Ten Squares SpaceX Doesn't Own: School Board Land Sits Inside the Starbase Louisiana Site, Map Shows"
-deck: "The state's sale to SpaceX skips Section 16 in nearly every township it covers. Those one-square-mile tracts are public school trust land. One sits on the Gulf front, and the beach below it is not in the deed either."
+title: "Haul Pass Required: School Board Land Sits Inside SpaceX's Starbase Site, One Tract About 2½ Miles From Its Proposed Gulf Wharf"
+deck: "The state's sale to SpaceX skips Section 16 in nearly every township it covers. Those one-square-mile tracts are public school trust land. One sits on the Gulf front, near where SpaceX wants to build a wharf and run a heavy-haul road."
 section: starbase
 date: 2026-12-18
 time: 21:30
-image: /img/photos/starbase-louisiana-school-zone-map.jpg
-image_alt: "Satellite map of southern Vermilion Parish headed School Zone, showing an orange grid of SpaceX deed sections, ten green Section 16 school tracts inside it, a yellow Opportunity Zone outline, a blue 6,000-acre square on the coast, and dots for hundreds of oil and gas wells"
-image_caption: "Orange: sections in the state's Aug. 25, 2026 sale to SpaceX. Green: Section 16 school land the sale leaves out. Yellow: Opportunity Zone tract 9511. Blue: 6,000 acres drawn to scale for size only; SpaceX has not said where it will build. Dots: oil and gas wells on state records. Approximate."
-image_credit: "Map: The Vermilion Times, from the deed (Vermilion Parish Clerk of Court), BLM survey data, La. Dept. of Conservation and Energy well data, U.S. Census tracts and USGS imagery"
+image: /img/photos/starbase-louisiana-school-zone-hall-pass-byler-map.jpg
+image_alt: "Graphic headed School Zone: on the right, Superintendent Tommy Byler with his arms crossed and, below him, the words Haul pass required? No rockets on school property! On the left, a satellite map of southern Vermilion Parish headed School Zone, showing SpaceX deed sections in orange, ten green School Board tracts, main roads in teal, a dashed line for SpaceX's proposed heavy-haul road from Pecan Island to a Gulf wharf, a blue 6,000-acre square at the wharf with a pink ring 3 miles out, a pink dot for the old Pecan Island School, an outline of Grand Isle to scale in White Lake, and dots for oil and gas wells. An arrow points to the green school tract beside the square with the words Haul pass required."
+image_caption: "Orange: sections in the state's Aug. 25, 2026 sale to SpaceX. Green: Section 16 school land the sale leaves out. Dashed line: SpaceX's proposed heavy-haul road, from the two end points in its coastal permit application; the real route is not public. Blue: 6,000 acres, the size SpaceX says it will build on, drawn beside the road near the wharf for scale only; SpaceX has not said where it will build. Pink ring: 3 miles from that square. Grand Isle's town limits are drawn to scale inside White Lake for comparison. Approximate."
+image_credit: "Map: The Vermilion Times, from the deed (Vermilion Parish Clerk of Court), SpaceX coastal permit application No. 36343, BLM survey data, La. Dept. of Conservation and Energy well data, U.S. Census tracts and roads, and USGS imagery. Photo of Superintendent Tommy Byler at SpaceX's Kaplan town hall, Dec. 16, 2026: Brison McPhail / © 2026 The Vermilion Times"
 sources:
 - Vermilion Parish Clerk of Court, Act of Cash Sale, State of Louisiana to Space Exploration Technologies Corp., recorded Aug. 25, 2026, Exhibit A (legal description)
 - U.S. Bureau of Land Management, Public Land Survey System (CadNSDI) section boundaries
 - U.S. Geological Survey, The National Map, imagery
+- Louisiana Department of Conservation and Energy and U.S. Army Corps of Engineers, Joint Permit Application No. 36343 (permit no. P20260831), Space Exploration Technologies Corp., received Sept. 25, 2026 (road and wharf end points)
+- U.S. Census Bureau, TIGERweb roads and Grand Isle town boundary; Census Geocoder (28902 LA Hwy 82)
+- Vermilion Parish School Board, board members page, vpsb.net, checked Dec. 19, 2026
 - Louisiana Department of Conservation and Energy, SONRIS GIS oil and gas well locations, checked Dec. 18, 2026
 - U.S. Census Bureau, TIGERweb census tracts (Opportunity Zone tracts 22113951100 and 22113950700)
 - Vermilion Parish Assessor, parcel map (Vermilion Parish School Board tract), checked Dec. 18, 2026
@@ -33,6 +36,14 @@ The board has a few ways to deal. It can lease the land, as it already does for 
 
 SpaceX President Gwynne Shotwell said at the company's town hall in Kaplan on Dec. 16 that SpaceX has access to 125,000 acres and expects to build on fewer than 6,000. The company has not published a site plan showing where its launch pads, plant and port will go, so it is not yet clear whether any school tract stands in the way.
 
+## Where SpaceX's road would end
+
+SpaceX's first coastal permit application, filed Sept. 25, proposes a 15.75-mile heavy-haul road from LA 82 at Pecan Island south to a Gulf wharf below the Freshwater City lock, with barge docks and canal dredging. [Read that story.](/news/spacex-permit-coastal-infrastructure-improvement-project-freshwater-bayou/) The application gives the road's two end points but not its route, so the Times map draws a straight line between them.
+
+The closest school tract, the Gulf-front Section 16 described below, is about 2½ miles from the wharf site, measured on the Times map. The old Pecan Island School, which UL Lafayette is leasing to SpaceX for 40 years, sits on LA 82 about 5 miles west of the road's northern end. [Read that story.](/news/spacex-leasing-pecan-island-school-ul-lafayette-40-years-10-million/)
+
+Shotwell said SpaceX expects to build on fewer than 6,000 acres. That is about 9.4 square miles, more than the 6.4 square miles of land inside Grand Isle's town limits, according to the Census Bureau. The map shows a 6,000-acre square drawn against the road near the wharf, and a ring 3 miles out from it, to give a sense of scale, not to show where SpaceX will build. A square that size, placed there, takes in the Gulf-front school tract. Inside the ring are two of the school tracts and 95 oil and gas wells on state records, 13 of them listed as active or shut in.
+
 ## The square on the Gulf
 
 [[img: /img/photos/starbase-louisiana-gulf-front-school-section-16-map.jpg | Close-up satellite view of the Gulf coast south of Pecan Island with numbered survey sections outlined in orange, one green square labeled School Sec. 16 on the southern edge of the grid, and a beach strip below it labeled not in deed | The Gulf front, in Township 17 South, Range 1 East. School Section 16 sits on the southern edge of the SpaceX land. The beach below it, Sections 20 to 22, is not in the deed. Map: The Vermilion Times, from the deed, BLM survey data and USGS imagery.]]
@@ -45,7 +56,11 @@ The deed does not take in the beach below it. Sections 20, 21 and 22, which run 
 
 The School Board voted in October to have about 4,000 acres of its land near White Lake appraised, ahead of talks with SpaceX. Superintendent Tommy Byler said then that the land earns $20,000 to $30,000 a year from hunting leases and that a deal could help pay teachers more. He said the appraisal would take several weeks.
 
-The Times has asked the School Board for the appraisal and whether talks with SpaceX have begun. We will add its answers when we receive them.
+[[img: /img/photos/superintendent-byler-kaplan-spacex-town-hall-arms-crossed.jpg | Superintendent Tommy Byler, in a dark blazer with his arms crossed, stands at a high-top table in a crowded room | Superintendent Tommy Byler at SpaceX's town hall in Kaplan on Dec. 16, 2026. Photo: Brison McPhail / © 2026 The Vermilion Times]]
+
+The board's nine elected members would vote on any lease or trade with SpaceX. Nick Touchet of District I is the board president, and Dr. David Dupuis of District A is vice president, according to the School Board's website.
+
+The Times emailed Byler on Dec. 18 asking what the appraisal found and whether talks with SpaceX about the Section 16 tracts have begun. We will add his answers when we receive them.
 
 ## How we made the map
 
