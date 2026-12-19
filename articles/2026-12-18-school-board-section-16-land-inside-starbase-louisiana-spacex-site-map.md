@@ -19,28 +19,32 @@ sources:
 - Louisiana Department of Conservation and Energy, SONRIS GIS oil and gas well locations, checked Dec. 18, 2026
 - U.S. Census Bureau, TIGERweb census tracts (Opportunity Zone tracts 22113951100 and 22113950700)
 - Superintendent Tommy Byler, Vermilion Parish School System, email to The Vermilion Times, Dec. 18, 2026
+- Louisiana Revised Statutes 41:924 and 41:961 (Section 16 lands held by the state in trust for public schools) | https://legis.la.gov/Legis/LawPrint.aspx?d=99182
+- Louisiana Revised Statutes 41:761 through 41:763 (sale of Section 16 in swamp or sea marsh townships) | https://legis.la.gov/Legis/LawPrint.aspx?d=99149
 - Vermilion Parish Assessor, parcel map (Vermilion Parish School Board tract), checked Dec. 18, 2026
 - The Vermilion Times, "School Board Orders Appraisal of 4,000 Acres Next to Starbase Louisiana Ahead of SpaceX Talks," Oct. 31, 2026 | https://thevermiliontimes.com/news/school-board-spacex-land-appraisal/
 ---
-The 125,000 acres the state sold SpaceX near Pecan Island have holes in them, and the Vermilion Parish School Board owns at least one.
+**Clarification, Dec. 19, 2026:** An earlier version of this story said the School Board owns a Section 16 tract. The state of Louisiana holds title to Section 16 lands in trust for public schools; the parish School Board manages them on the state's behalf and keeps the income. We corrected the wording and added the state law on selling Section 16 in marsh townships.
 
-[[img: /img/photos/starbase-louisiana-school-zone-full-map.jpg | Full satellite map of southern Vermilion Parish headed School Zone, with SpaceX deed sections, ten green School Board tracts, main roads, the proposed heavy-haul road to a Gulf wharf, a 6,000-acre square beside the road with a 3-mile ring, the old Pecan Island School, Grand Isle drawn to scale in White Lake, oil and gas wells, and a map key | The full School Zone map. Tap the link below to open it full size and zoom in. Map: The Vermilion Times.]]
+The 125,000 acres the state sold SpaceX near Pecan Island have holes in them, and the Vermilion Parish School Board controls at least six.
+
+[[img: /img/photos/starbase-louisiana-school-zone-full-map.jpg | Full satellite map of southern Vermilion Parish headed School Zone, with SpaceX deed sections, ten green Section 16 school trust tracts, main roads, the proposed heavy-haul road to a Gulf wharf, a 6,000-acre square beside the road with a 3-mile ring, the old Pecan Island School, Grand Isle drawn to scale in White Lake, oil and gas wells, and a map key | The full School Zone map. Tap the link below to open it full size and zoom in. Map: The Vermilion Times.]]
 
 **[Open the full-size map](/img/photos/starbase-louisiana-school-zone-full-map.jpg)** to zoom in on the school tracts, the road and the wells.
 
 The Times mapped every survey section named in the Aug. 25, 2026 deed. The sale skips Section 16 in nearly every township it covers. Ten of those one-square-mile tracts sit inside or on the edge of the land SpaceX bought, from the east shore of White Lake to the Gulf.
 
-Section 16 is school land. When the federal government surveyed Louisiana in the early 1800s, Section 16 of every township was set aside for public schools. The state holds it in trust, and the parish school board manages it and keeps the income. The School Board never bought its tracts; it has held them since the survey, and they were never part of the ExxonMobil holdings the state passed to SpaceX.
+Section 16 is school land. When the federal government surveyed Louisiana in the early 1800s, Section 16 of every township was set aside for public schools. The state still holds the title, in trust for public schools, and the parish school board manages the land on the state's behalf and keeps the income. The School Board never bought these tracts; it has managed them since the survey, and they were never part of the ExxonMobil holdings the state passed to SpaceX.
 
 The School Board has listed seven of its Section 16 tracts, about 4,100 acres, for appraisal, Superintendent Tommy Byler told the Times on Dec. 18. Six of them are among the 10 on the Times map, including the one on the Gulf front. The seventh, in Township 17 South, Range 1 West, lies just outside the land SpaceX bought. Byler did not list the other four tracts on the map, in the northern and eastern parts of the site, and the Times has not confirmed who owns them.
 
-The parish Assessor's map lists the Vermilion Parish School Board as owner of the tract the Times checked, a square mile of marsh with the Industrial Development Board of the Parish, which holds the title to SpaceX's land under its lease, on both sides.
+The parish Assessor's map lists the Vermilion Parish School Board as the owner of record of the tract the Times checked, a square mile of marsh with the Industrial Development Board of the Parish, which holds the title to SpaceX's land under its lease, on both sides.
 
 ## Why it matters
 
 SpaceX can build anywhere on the land it bought. It cannot build on a school square, or run a road, pipeline or channel through one, without the School Board's agreement.
 
-The board has a few ways to deal. It can lease the land, as it already does for hunting. It can trade it for property of equal value. It cannot sell it without approval from the Legislature, the Times reported in October.
+The board has a few ways to deal. It can lease the land, as it already does for hunting. It can trade it for property of equal value. Selling it generally takes the Legislature's approval, the Times reported in October. State law also sets out another route for marsh country: a school board may order the sale of a Section 16 in a township that is "not habitable" because it is "swamp or sea marsh," if owners of more than half the land in the township petition for it. That sale must be a public auction at the courthouse, advertised for 30 days, "with appraisement, to the last and highest bidder." Whether that law would apply to any of these tracts has not been tested.
 
 SpaceX President Gwynne Shotwell said at the company's town hall in Kaplan on Dec. 16 that SpaceX has access to 125,000 acres and expects to build on fewer than 6,000. The company has not published a site plan showing where its launch pads, plant and port will go, so it is not yet clear whether any school tract stands in the way.
 
