@@ -1,5 +1,5 @@
 ---
-title: "Landry Says the SpaceX Money Goes '100%' to the Coast. State Law Sends the $100 Million Land Payment to an Economic Development Fund."
+title: "What Are 'Industrial Sites'? By Law, That's Where the $100 Million SpaceX Paid for the Land Goes. The Governor Said the Coast."
 deck: "The governor told SpaceX's town hall the state is 'taking the money and using it on the coast.' The deed and state law put the $100 million SpaceX paid for 125,000 acres in a Louisiana Economic Development fund that may be used only for industrial sites and infrastructure. SpaceX's president described a separate $100 million shoreline pledge."
 section: starbase
 date: 2026-12-18
@@ -24,6 +24,10 @@ KAPLAN — On stage at SpaceX's invitation-only town hall on Dec. 16, Gov. Jeff 
 The Vermilion Times recorded the exchange.
 
 The largest payment the state has received from SpaceX so far is the $100 million the company paid for about 125,000 acres of former ExxonMobil land near Pecan Island. State law and the deed send that money somewhere else: a Louisiana Economic Development fund that, by law, may be used only for industrial site and infrastructure work.
+
+## What "industrial sites" means
+
+An industrial site, in LED's programs, is a piece of land made ready for a plant, factory, warehouse or other commercial project before a company commits to it: cleared and drained, with roads, water, sewer, power, rail spurs or docks brought to the edge of the property. LED's FastSites program pays for that kind of work so the state can offer companies land they can build on quickly. That is what the fund holding the $100 million is for.
 
 On Dec. 17, the Times asked the governor's press office which money the governor was referring to and how much. The office had not responded by publication. We will add its answer when we receive it.
 
