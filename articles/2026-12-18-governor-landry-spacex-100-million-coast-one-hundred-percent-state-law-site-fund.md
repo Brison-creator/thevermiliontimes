@@ -1,5 +1,5 @@
 ---
-title: "What Are 'Industrial Sites'? By Law, That's Where the $100 Million SpaceX Paid for the Land Goes. The Governor Said the Coast."
+title: "'You Own It': Landry Told SpaceX the Money Goes '100%' to the Coast. The Law Sends the $100 Million Land Payment to LED."
 deck: "The governor told SpaceX's town hall the state is 'taking the money and using it on the coast.' The deed and state law put the $100 million SpaceX paid for 125,000 acres in a Louisiana Economic Development fund that may be used only for industrial sites and infrastructure. SpaceX's president described a separate $100 million shoreline pledge."
 section: starbase
 date: 2026-12-18
@@ -17,9 +17,9 @@ sources:
 - Video recorded by The Vermilion Times at SpaceX's Louisiana town hall near Kaplan, Dec. 16, 2026
 - The Vermilion Times, written questions to the governor's press office, Dec. 17, 2026
 ---
-KAPLAN — On stage at SpaceX's invitation-only town hall on Dec. 16, Gov. Jeff Landry told the audience where the state's money from the deal is going.
+KAPLAN — On stage at SpaceX's invitation-only town hall on Dec. 16, Gov. Jeff Landry told SpaceX President Gwynne Shotwell the company owns the land, then told the audience where the money from the deal is going.
 
-"We're taking the money and using it on the coast," Landry said. "One hundred percent."
+"You own it," Landry told Shotwell, after she referred to the agreement as a lease. "We're taking the money and using it on the coast. One hundred percent."
 
 The Vermilion Times recorded the exchange.
 
