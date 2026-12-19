@@ -32,6 +32,8 @@ When I started building here, I asked simple questions. Where does the money go?
 
 So I stopped knocking quietly. I started The Vermilion Times.
 
+[[img: /img/photos/brison-mcphail-founder-editor-watergate-2026.jpg | A man in a navy suit, white shirt, red socks and white sneakers sits with his legs crossed on a quilted velvet couch beside a tall window and a white sculpture | At the Watergate Hotel in Washington, D.C., on July 4, 2026. Photo: courtesy of Brison McPhail]]
+
 [[img: /img/photos/brison-mcphail-founder-editor-trail-2026.jpg | A smiling man in a gray backward cap and a gray T-shirt takes a selfie on a wooded trail, resting his arm on a red wooden trail sign | On the trail. Photo: courtesy of Brison McPhail]]
 
 Lately, some people have asked where I live, what degree I hold, what qualifies me, and whether I have the right to publish at all.
