@@ -64,7 +64,7 @@ The School Board voted in October to have about 4,000 acres of its land near Whi
 
 The board's nine elected members would vote on any lease or trade with SpaceX. Nick Touchet of District I is the board president, and Dr. David Dupuis of District A is vice president, according to the School Board's website.
 
-The Times emailed Byler and Touchet on Dec. 18 asking what the appraisal found and whether talks with SpaceX about the Section 16 tracts have begun. We will add their answers when we receive them.
+The Times emailed Byler, Touchet and the other seven board members on Dec. 18 asking what the appraisal found and whether talks with SpaceX about the Section 16 tracts have begun. We will add their answers when we receive them.
 
 ## How we made the map
 
