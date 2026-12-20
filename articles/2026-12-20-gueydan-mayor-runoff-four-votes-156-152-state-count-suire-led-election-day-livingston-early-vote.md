@@ -3,7 +3,7 @@ title: "State's Count: Livingston Won Gueydan's Mayor Runoff by Four Votes, 156-
 deck: "The Secretary of State's precinct results show Jason Suire carried Election Day by five votes and Efrem “Zim” Livingston took the early and mail ballots by nine. The state still lists the count as unofficial."
 section: government
 date: 2026-12-20
-time: 16:20
+time: 16:04
 image: /img/photos/gueydan-mayor-runoff-secretary-of-state-count-156-152-record.jpg
 image_alt: "The Louisiana Secretary of State's results page for the Dec. 12, 2026 election, Vermilion Parish tab, showing Mayor, Town of Gueydan: Efrem Zim Livingston, Democrat, 156 votes, 51 percent; Jason Suire, Republican, 152 votes, 49 percent; total 308; unofficial turnout 41.2 percent"
 image_caption: "Record: The Secretary of State's results page for the Gueydan mayor's runoff, as it read Sunday afternoon, Dec. 20, 2026. Both precincts and the early and mail ballots are counted; the state still calls the results unofficial."
