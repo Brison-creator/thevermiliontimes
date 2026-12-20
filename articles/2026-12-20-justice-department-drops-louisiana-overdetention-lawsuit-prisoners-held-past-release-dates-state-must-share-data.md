@@ -3,7 +3,7 @@ title: "Justice Department Drops Its Suit Over Louisiana Keeping Prisoners Past 
 deck: "Federal civil rights lawyers say Louisiana has fixed how it tracks time served and will check the state's numbers. Their 2024 lawsuit said more than a quarter of people due for release each year were held too long, and it blamed slow sentencing paperwork from parish jails."
 section: louisiana
 date: 2026-12-20
-time: 08:40
+time: 06:05
 image: /img/photos/justice-department-building-washington-dc-2014.jpg
 image_alt: "A long, gray stone government building with tall columns and an American flag over a metal-paneled corner door, seen across a wide, empty intersection under an overcast sky"
 image_caption: "File photo: The Robert F. Kennedy Department of Justice Building in Washington, April 4, 2014."

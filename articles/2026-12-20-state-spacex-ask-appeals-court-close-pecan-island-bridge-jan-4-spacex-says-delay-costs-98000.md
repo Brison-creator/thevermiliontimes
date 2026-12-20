@@ -3,7 +3,7 @@ title: "State and SpaceX Ask Appeals Court to Let the Pecan Island Bridge Close 
 deck: "DOTD wants the Third Circuit to rule by Dec. 30 on the order keeping the LA 3147 pontoon bridge open until Jan. 18. SpaceX's filing says it plans to bring in 35 to 50 crane and piling rigs and up to 200 pieces of heavy equipment. The hunters who won the order answered Friday."
 section: starbase
 date: 2026-12-20
-time: 07:20
+time: 05:55
 image: /img/photos/humble-canal-pontoon-bridge-la-3147-fender-tender-house-mcphail-2026.jpg
 image_alt: "A two-lane concrete roadway with gray barriers leads onto a low steel bridge span, with a steel lift tower, a white bridge tender's house on stilts, a wooden fender lined with dark birds and a shrimp boat in the canal at left, under a cloudy sky"
 image_caption: "The LA 3147 pontoon bridge over the Humble Canal near Pecan Island, photographed in fall 2026. The bridge tender's house is at right; the wooden fender in the canal at left guides boats past the floating span."

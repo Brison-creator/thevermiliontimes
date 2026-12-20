@@ -3,7 +3,7 @@ title: "Five-Year Farm Bill Heads to the President After an 88-9 Senate Vote; Ke
 deck: "The Senate passed the House version unchanged on Dec. 18, so it goes straight to the White House. It runs farm, conservation and food stamp programs through 2031, pushes back the states' share of food stamp costs and opens the door to summer sales of E15 gasoline."
 section: world
 date: 2026-12-20
-time: 08:05
+time: 06:00
 image: /img/photos/sugarcane-harvester-houma-louisiana-usda-2021.jpg
 image_alt: "Seen from above with a wide-angle lens, the green cutting head of a sugarcane harvester pushes into tall green cane while a worker in a light blue shirt and cap raises a long-bladed cane knife on the dirt row beside it"
 image_caption: "File photo: The cutting head of a sugarcane harvester and a worker with a cane knife during a harvest at the U.S. Department of Agriculture's sugarcane research unit in Houma, Louisiana, Dec. 13, 2021."
