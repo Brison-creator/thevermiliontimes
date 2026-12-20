@@ -3,7 +3,7 @@ title: "Rain Loosens the Drought's Grip on Vermilion Parish: Severe Drought Fall
 deck: "About 3 inches fell at Abbeville the weekend of Dec. 12-13, after an October with less than an inch, weather records show. A drainage board's salt readings near the coast were already dropping."
 section: land-water
 date: 2026-12-20
-time: 12:45
+time: 12:04
 image: /img/photos/vermilion-river-abbeville-2006-boyd.jpg
 image_alt: "The wide, brown-green Vermilion River at Abbeville with thick stands of trees on both banks and a lawn opening in the middle distance under a sky of white clouds"
 image_caption: "File photo: The Vermilion River at Abbeville on July 4, 2006. It was not taken during this year's drought."

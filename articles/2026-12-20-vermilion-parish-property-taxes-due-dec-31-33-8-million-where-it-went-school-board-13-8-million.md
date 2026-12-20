@@ -3,7 +3,7 @@ title: "Vermilion Parish Property Taxes Are Due Dec. 31. The Last Bills on Recor
 deck: "The Sheriff, who is the parish's tax collector, split the 2024 property taxes among 25 accounts, his audit shows. Under state law, a bill paid after Dec. 31 starts drawing 1% interest a month."
 section: government
 date: 2026-12-20
-time: 12:30
+time: 12:03
 image: /img/photos/vermilion-sheriff-audit-2025-property-taxes-collected-by-taxing-body-record.jpg
 image_alt: "A typed page from the Vermilion Parish Sheriff's audit listing 25 taxing bodies, from Abbeville Harbor and Terminal to the Vermilion Parish Sheriff's Office, with the property taxes collected for each and a total of $33,816,345"
 image_caption: "Record: The page of the Sheriff's audit for the year ended June 30, 2025, that lists the property taxes collected for each taxing body. A sworn statement in the same report says the figures are for tax year 2024."
