@@ -3,7 +3,7 @@ title: "Tornado Watch for All of Vermilion Parish Until 9 Tonight: A Few Tornado
 deck: The National Weather Service put Abbeville, Kaplan, Intracoastal City and the rest of the parish, plus Vermilion Bay and nearby Gulf waters, under a tornado watch Tuesday afternoon. Forecasters expect a second line of storms late tonight and a hard frost Christmas Eve night.
 section: local
 date: 2026-12-22
-time: 16:15
+time: 16:03
 image: /img/photos/storm-clouds-tallulah-louisiana-2026.jpg
 image_alt: Dark gray storm clouds fill the sky above a light blue water tower, power lines and a utility pole in a small Louisiana town
 image_caption: "File photo: Storm clouds over Tallulah, in northeast Louisiana, on June 22, 2026. This is not Vermilion Parish."
