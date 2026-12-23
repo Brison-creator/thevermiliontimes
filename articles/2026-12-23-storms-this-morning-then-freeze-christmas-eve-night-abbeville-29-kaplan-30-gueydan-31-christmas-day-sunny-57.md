@@ -4,6 +4,7 @@ deck: "A cold front crosses Vermilion Parish before 11 a.m. with a last chance o
 section: local
 date: 2026-12-23
 time: 06:02
+updated: 2026-12-23
 image: /img/photos/frost-on-grass-nilsson.jpg
 image_alt: Blades of grass and seed heads coated in white frost, with early sunlight sparkling on the ice crystals
 image_caption: "File photo: Frost on grass. Not taken in Vermilion Parish."
@@ -15,9 +16,20 @@ sources:
 - National Weather Service Lake Charles, hour-by-hour forecast for Abbeville, read 5:55 a.m. CST Dec. 23, 2026 | https://api.weather.gov/gridpoints/LCH/101,84/forecast/hourly
 - National Weather Service, active alerts for Abbeville, checked 5:50 a.m. CST Dec. 23, 2026 | https://api.weather.gov/alerts/active?point=29.97,-92.13
 - National Weather Service, observations at Abbeville Chris Crusta Memorial Airport (KIYA), Dec. 22-23, 2026 | https://api.weather.gov/stations/KIYA/observations
+- National Weather Service Lake Charles, Area Forecast Discussion, 1:37 p.m. CST Dec. 23, 2026, and forecasts for Abbeville, Kaplan and Gueydan updated 1:45 p.m. | https://forecast.weather.gov/product.php?site=LCH&issuedby=LCH&product=AFD
+- National Weather Service, active alerts for Vermilion Parish and for Vermilion Bay (small craft advisory issued 12:14 p.m.), checked 3:50 p.m. CST Dec. 23, 2026 | https://api.weather.gov/alerts/active/zone/GMZ435
 - Iowa State University, Iowa Environmental Mesonet, archive of National Weather Service local storm reports, 6 a.m. Dec. 22 to 6 a.m. Dec. 23, 2026 | https://mesonet.agron.iastate.edu/lsr/
 ---
 Vermilion Parish has one more round of storms to get through this morning. After that the week turns dry, windy and cold, with a freeze on the way for Christmas morning.
+
+**Update, 4 p.m. Wednesday:** The front is through, and the afternoon forecast makes Christmas Eve night a little colder in Abbeville.
+
+- **New lows for Thursday night:** about 28 in Abbeville, down a degree from this morning's forecast. Kaplan is still near 30 and Gueydan near 31. Widespread frost is in the forecast for all three.
+- **Still no freeze warning here.** No watch or warning covered Vermilion Parish at 3:50 p.m. In their 1:37 p.m. discussion, the Lake Charles forecasters wrote that parts of their area that "have not yet experienced freezing temperatures" may need a freeze watch or warning. Abbeville's airport already dropped below freezing on Dec. 16.
+- **An advisory is possible.** The forecasters called temperatures and wind chills "borderline" for a cold weather advisory and wrote that one "cannot be entirely ruled out" for part of their region. They do not expect the cold to last long enough to be a major threat to pipes but still urged people to take precautions.
+- **On the water:** a small craft advisory covers Vermilion Bay until 6 a.m. Thursday, with northwest winds of 15 to 25 knots and gusts to 30. For the coastal waters out to 20 nautical miles it runs until noon Thursday.
+
+The rest of this story is the forecast as it stood before sunrise.
 
 No watch or warning was in effect for the parish at 5:50 a.m. Wednesday, according to the National Weather Service's alert feed. Here is what its Lake Charles office was forecasting before sunrise.
 
