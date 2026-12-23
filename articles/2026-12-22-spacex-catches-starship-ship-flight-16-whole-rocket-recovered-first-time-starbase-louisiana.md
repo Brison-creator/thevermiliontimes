@@ -4,11 +4,11 @@ deck: SpaceX says Starship's upper stage came home Tuesday after about 22 hours 
 section: starbase
 date: 2026-12-22
 time: 16:08
-image: /img/photos/starship-booster-tower-arms-after-catch-2024.jpg
-image_alt: A tall steel Super Heavy booster hangs in the two arms of the launch tower at Starbase, Texas, under a pink sky, with marsh and water in the foreground
-image_caption: "File photo: A Super Heavy booster hangs in the tower's arms at Starbase, Texas, after SpaceX's first catch on Oct. 13, 2024. On Tuesday, SpaceX says, the tower's arms caught the ship."
-image_credit: "Photo: Steve Jurvetson, CC BY 2.0"
-image_source: https://commons.wikimedia.org/wiki/File:SpaceX_Starship_Booster_Back_at_its_Perch_IFT-5.jpg
+image: /img/photos/spacex-starship-booster-flying-back-to-tower-arms-flight-5-2024.jpg
+image_alt: A Super Heavy booster descends tail-first on a column of engine flame toward the launch tower and its two catch arms at Starbase, Texas, under a pink evening sky
+image_caption: "File photo: A Super Heavy booster flies back toward the launch tower's catch arms at Starbase, Texas, on Starship Flight 5, Oct. 13, 2024. On Monday and Tuesday, SpaceX says, its tower arms caught both halves of Flight 16."
+image_credit: "Photo: Steve Jurvetson / Wikimedia Commons, CC BY 2.0"
+image_source: https://commons.wikimedia.org/wiki/File:SpaceX_Starship_booster_landing_approach_IFT-5.jpg
 sources:
 - SpaceX, "Starship Flight 16" mission page and flight timeline, read Dec. 22, 2026 | https://www.spacex.com/launches/starship-flight-16
 - Federal Aviation Administration, Air Traffic Control System Command Center, operations plan advisory 076, 2:47 p.m. CST Dec. 22, 2026 | https://www.fly.faa.gov/adv/adv_spt
