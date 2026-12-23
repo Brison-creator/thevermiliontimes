@@ -1,13 +1,14 @@
 ---
-title: "Ballin' in the Parish: The 10 Biggest Public Pay Packages in Vermilion Parish, From Their Own Audits"
+title: "Ballin' in the Parish: The 10 Biggest Pay Packages in Vermilion Parish's Local Audits"
 deck: "A hospital CEO tops the list at $387,058. The Clerk of Court is second, with a $25,389 auto allowance. Here is every top-10 package, line by line, with the audit page that shows it."
 section: government
 date: 2026-12-15
+updated: 2026-12-23
 time: 15:13
 image: /img/docs/top-10-public-pay-packages-chart-2026.png
-image_alt: "A bar chart ranking the ten largest public pay packages in Vermilion Parish, from 387,058 dollars for the Abbeville General Hospital CEO to 136,850 dollars for the Abbeville City Judge, with a dashed line marking the average private-sector job at 49,819 dollars"
-image_caption: "The ten largest packages, drawn to scale. The dashed line is the average private-sector job in the parish."
-image_credit: "Chart: The Vermilion Times. Data: Louisiana Legislative Auditor; U.S. Bureau of Labor Statistics"
+image_alt: "A bar chart ranking the ten largest pay packages in the audits of Vermilion Parish's local public bodies, from 387,058 dollars for the Abbeville General Hospital CEO to 136,850 dollars for the Abbeville City Judge, with a dashed line marking the average private-sector job at 49,819 dollars and a note that three judges paid by the state were paid more than either city judge"
+image_caption: "The ten largest packages in local audits, drawn to scale. The dashed line is the average private-sector job in the parish. Judges paid by the state are not in these audits."
+image_credit: "Chart: The Vermilion Times. Data: Louisiana Legislative Auditor; Louisiana Supreme Court; U.S. Bureau of Labor Statistics"
 sources:
 - Vermilion Parish Hospital Service District No. 2 (Abbeville General Hospital), audit for 2025, schedule on printed p. 42 | https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72250625APPP-DWFJZG
 - Vermilion Parish Clerk of Court, audit for the year ended June 30, 2025, Note 12, printed p. 39 | https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251300APPP-DS3RTE
@@ -20,10 +21,14 @@ sources:
 - Vermilion Parish Police Jury, audit for 2025, printed p. 97 | https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72250911APPP-DVRMVW
 - U.S. Bureau of Labor Statistics, Quarterly Census of Employment and Wages, Vermilion Parish, 2025 annual averages | https://www.bls.gov/cew/
 - Abbeville City Court, review report for 2025, printed p. 19 | https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72250789APPP-DWFJWN
+- Louisiana Supreme Court, Judicial Financial Disclosure Statements for 2025 of Judge Jonathan W. Perry (3rd Circuit Court of Appeal) and Judges Thomas J. Frederick and Laurie A. Hulin (15th Judicial District Court), read Dec. 23, 2026 | https://www.lasc.org/JudicialFinancialDisclosure
+- Kaplan City Judge F. Stanton Hardee III, email to The Vermilion Times, Dec. 19, 2026
 ---
 Every public body in Louisiana has to show, in its yearly audit, everything it paid the person at the top: salary, insurance, retirement, cars, travel and anything else. The audits are posted by the Legislative Auditor.
 
-The Vermilion Times read the latest audit of all 73 public bodies in the parish that filed one in 2025 or 2026. These are the 10 biggest packages.
+The Vermilion Times read the latest audit of all 73 public bodies in the parish that filed one in 2025 or 2026. These are the 10 biggest packages in those audits.
+
+The list does not cover officials paid directly by the state, such as district and appeals court judges. Three of them were paid more than either city judge here. Their pay is listed below.
 
 The fiscal years are not all the same. Each one is listed. Where an audit printed no total, the Times added the printed lines, and says so.
 
@@ -45,6 +50,26 @@ The fiscal years are not all the same. Each one is listed. Where an audit printe
 The average private-sector job in Vermilion Parish paid $49,819 in 2025, according to the U.S. Bureau of Labor Statistics. The average local government job in the parish paid $47,027.
 
 Those figures are pay only. The packages on this list include insurance, retirement and other payments, so the fairest comparison is salary to salary. Each salary is listed below.
+
+## Not on this list: judges paid by the state
+
+The audits behind this list are filed by local public bodies. District and appeals court judges are paid by the state's judicial branch, so no local audit shows their pay.
+
+Kaplan City Judge F. Stanton Hardee III wrote to the Times about that gap. "There are three Vermilion Parish judges that make more than Judge Putnam and me: Perry, Frederick and Hulin," he wrote.
+
+The record he pointed to backs him up. Every Louisiana judge files a yearly financial disclosure statement with the state Supreme Court, which posts them. For 2025, the three judges reported this pay from the state's judicial branch:
+
+- **Judge Jonathan Perry, 3rd Circuit Court of Appeal:** $192,237.34
+- **Judge Thomas "Tommy" Frederick, 15th Judicial District Court:** $183,723.58
+- **Judge Laurie Hulin, 15th Judicial District Court:** $183,723.58
+
+The statements do not list insurance or retirement, so these are not full packages. Even so, each is more than the full package of either city judge on this list: $141,839 for Hardee and $136,850 for Abbeville City Judge Richard J. Putnam III.
+
+Salary to salary, the gap is wider. The city courts' audits show a salary of $105,814 for Putnam and $92,806 for Hardee.
+
+Counting those three judges, the two city judges and the parish administrator would fall out of the top 10.
+
+The 15th Judicial District covers Lafayette, Acadia and Vermilion parishes. The 3rd Circuit hears appeals from that district.
 
 ## Line by line
 
@@ -195,8 +220,11 @@ The schedule prints no total.
 - **These are the offices' own figures,** reported in audits done by outside accountants and posted by the state.
 - **Fiscal years differ.** Some run on the calendar year and some end June 30.
 - **Some offices are paid from fees, not only taxes.** The Clerk of Court, for example, runs largely on court and recording fees.
+- **State-paid officials are not here.** The list covers local bodies that file audits. It leaves out district and appeals court judges and anyone else paid directly by the state.
 - **Mayors are much lower.** Abbeville's mayor's package was $89,910. Delcambre's mayor was paid $7,200.
 
 The full list of all 73 bodies, with every audit page, is coming in a later story.
 
-*Every number here is from a public audit. If you lead one of these offices and want to explain a line, write to news@thevermiliontimes.com. We will print your answer in full.*
+*Every number in the list is from a public audit. If you lead one of these offices and want to explain a line, write to news@thevermiliontimes.com. We will print your answer in full.*
+
+*Correction, Dec. 23, 2026: An earlier version of this story and its chart called these the 10 biggest public pay packages in Vermilion Parish. The list covers only the heads of local public bodies that file audits. It left out judges paid by the state. Three of them, 3rd Circuit Judge Jonathan Perry and 15th Judicial District Judges Tommy Frederick and Laurie Hulin, were paid more in 2025 than either city judge on the list, their financial disclosure statements show. The headline, the chart and the story now say so.*
