@@ -4,11 +4,11 @@ deck: "Kathryn Grace Touchet, a UL Lafayette sophomore from Erath, is one of nin
 section: local
 date: 2026-12-23
 time: 05:58
-image: /img/photos/rose-parade-flower-float-pasadena-california-2013-highsmith-loc.jpg
-image_alt: A parade float covered in bright flowers, with a woman riding in a flower-decked toy airplane, passes crowds seated along a street in Pasadena
-image_caption: "File photo: A flower-covered float in the 2013 Rose Parade in Pasadena, California. It is not Louisiana's float, which is 45th in the lineup for the Jan. 1 parade."
-image_credit: "Photo: Carol M. Highsmith / Library of Congress"
-image_source: https://www.loc.gov/item/2013631329/
+image: /img/photos/louisiana-bienvenue-en-louisiane-pelican-king-rose-parade-float-2027-rendering.jpg
+image_alt: An artist's rendering of a parade float with a giant white pelican wearing a gold crown and a purple, green and gold cape, flanked by an alligator, a Mardi Gras mask, street lamps and magnolias, with the words Bienvenue en Louisiane
+image_caption: "A rendering of Louisiana's \"Bienvenue en Louisiane\" float, with its crowned Pelican King, for the Jan. 1 Rose Parade in Pasadena, California."
+image_credit: "Rendering: Pasadena Tournament of Roses / Explore Louisiana"
+image_source: https://tournamentofroses.com/about/2027-parade-lineup/
 sources:
 - University of Louisiana at Lafayette, "Education student Touchet to represent state in Rose Parade on New Year's Day," Dec. 17, 2026 | https://louisiana.edu/news/education-student-touchet-represent-state-rose-parade-new-years-day
 - Pasadena Tournament of Roses, 2027 Parade Lineup (parade order 45, Explore Louisiana float and performers), read Dec. 23, 2026 | https://tournamentofroses.com/2027-parade-lineup/
