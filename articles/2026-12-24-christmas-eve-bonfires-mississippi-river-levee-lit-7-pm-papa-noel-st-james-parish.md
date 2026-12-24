@@ -13,6 +13,7 @@ sources:
 - Louisiana's River Parishes (the region's tourism office), "Bonfire Country," read Dec. 24, 2026 | https://lariverparishes.com/bonfirecountry/
 - Louisiana's River Parishes, event listing, "Christmas Eve Bonfires on the Levee," Dec. 24, 2026 | https://lariverparishes.com/event/christmas-eve-bonfires-on-the-levee-2026/
 - National Weather Service, New Orleans/Baton Rouge office, forecast for Lutcher, read Dec. 24, 2026 | https://forecast.weather.gov/MapClick.php?lat=30.0405&lon=-90.699
+- National Weather Service, New Orleans/Baton Rouge office, freeze warning issued 11:34 a.m. Dec. 24, 2026 | https://api.weather.gov/alerts/active?zone=LAC093
 - John Messina for the Environmental Protection Agency's DOCUMERICA project, photograph and caption, December 1972, National Archives identifier 546017, as posted on Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Christmas_Eve_Bonfire_on_River_Road_Louisiana_1972.png
 ---
 At 7 o'clock tonight, families along the Mississippi River will set fire to the towers of logs they have spent weeks building on the levee.
@@ -51,6 +52,8 @@ The custom was already an old one half a century ago. In December 1972 a photogr
 ## Dress for it
 
 It will be cold on the levee. The National Weather Service forecast for Lutcher calls for a clear night, a light west wind and a low around 28, with frost after 9 p.m.
+
+At 11:34 a.m. Thursday the Weather Service put St. James and St. John the Baptist parishes under a freeze warning. It runs from 10 p.m. tonight to 8 a.m. Christmas morning, for temperatures as low as 28.
 
 Back home, Vermilion Parish is in for the same kind of night. Tonight's lows here are [27 in Abbeville, 28 in Kaplan and 30 in Gueydan](/news/christmas-eve-freeze-tonight-abbeville-27-kaplan-28-gueydan-30-no-freeze-warning-vermilion-parish/).
 
