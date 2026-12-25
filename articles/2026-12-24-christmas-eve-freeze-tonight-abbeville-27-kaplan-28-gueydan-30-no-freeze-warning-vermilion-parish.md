@@ -1,5 +1,5 @@
 ---
-title: "Christmas Eve Freeze Tonight: Abbeville 27, Kaplan 28, Gueydan 30. No Freeze Warning Covers Vermilion Parish"
+title: "Christmas Eve Freeze Tonight: Abbeville 26, Kaplan 27, Gueydan 29. No Freeze Warning Covers Vermilion Parish"
 deck: "The forecast dropped again overnight. Abbeville is expected to sit at or below freezing from about 2 a.m. to 7 a.m. Christmas morning. The alert next door in Cameron Parish, a freeze watch that became a freeze warning at 10:30 a.m. Thursday, went to places that have not frozen yet this season, the forecasters wrote."
 section: local
 date: 2026-12-24
@@ -17,11 +17,14 @@ sources:
 - National Weather Service, active alerts for Abbeville and for Louisiana, including the freeze watch issued 9:08 p.m. CST Dec. 23, 2026, checked 5:45 a.m. Dec. 24 | https://api.weather.gov/alerts/active?area=LA
 - National Weather Service Lake Charles, freeze warning issued 10:30 a.m. CST Dec. 24, 2026, for East and West Cameron, southern Calcasieu and southern Jefferson Davis parishes; active alerts for Vermilion Parish checked at noon Dec. 24 | https://api.weather.gov/alerts/active?zone=LAC113
 - National Weather Service Lake Charles, forecasts for Abbeville, Kaplan and Gueydan, updated 11:20 a.m. CST Dec. 24, 2026 | https://api.weather.gov/gridpoints/LCH/95,85/forecast
+- National Weather Service Lake Charles, forecasts for Abbeville, Kaplan and Gueydan, updated 6:46 p.m. CST Dec. 24, 2026, and the Abbeville airport station reading at 8:55 p.m. | https://api.weather.gov/gridpoints/LCH/101,84/forecast
 - National Weather Service, active alerts for Vermilion Bay (low water advisory issued 9:39 p.m. CST Dec. 23, 2026) | https://api.weather.gov/alerts/active/zone/GMZ435
 - National Weather Service, observations at Abbeville Chris Crusta Memorial Airport (KIYA), Dec. 24, 2026 | https://api.weather.gov/stations/KIYA/observations
 - The Vermilion Times, "Abbeville Hit 29.7 Before Dawn," Dec. 16, 2026 | https://thevermiliontimes.com/news/abbeville-airport-low-29-7-freeze-warning-verified-below-freezing-nearly-five-hours-thursday-night-32/
 - The Vermilion Times, "One More Line of Storms This Morning, Then a Freeze for Christmas," Dec. 23, 2026 | https://thevermiliontimes.com/news/storms-this-morning-then-freeze-christmas-eve-night-abbeville-29-kaplan-30-gueydan-31-christmas-day-sunny-57/
 ---
+**Update, 9:45 p.m. Thursday:** The lows came down one more degree. The forecast issued at 6:46 p.m. reads **26 for Abbeville, 27 for Kaplan and 29 for Gueydan**, with widespread frost. The weather station at Abbeville's airport read 36 degrees at 8:55 p.m. No watch, warning or advisory covered Vermilion Parish at 9:45 p.m.
+
 **Update, noon Thursday:** The lows have not moved. The forecast issued at 11:20 a.m. still reads 27 for Abbeville, 28 for Kaplan and 30 for Gueydan. What changed is next door: at 10:30 a.m. the Weather Service turned the freeze watch for East and West Cameron, southern Calcasieu and southern Jefferson Davis parishes into a freeze warning. It runs from 11 p.m. tonight to 9 a.m. Friday, for temperatures "as low as 31." It does not include Vermilion Parish. No watch, warning or advisory covered the parish at noon. The low water advisory for Vermilion Bay ended at noon.
 
 Tonight is the cold one. The National Weather Service lowered its numbers again before dawn Thursday, and every inland town in Vermilion Parish is now forecast to wake up below freezing on Christmas morning.
