@@ -37,7 +37,7 @@ Ask the people who read this newspaper what they want for Christmas and one answ
 
 That is their list, not ours. So the Times spent Christmas week on the question behind it: what would it take? One idea is for the parish to buy its own paving machines and put its own crew on the road. We priced that idea line by line.
 
-**How to read this.** Each section says whether its numbers come from public records or from the Times' own estimates. The records are listed at the end. No one at the Police Jury has proposed this plan. It is Christmas week, and the Times has not yet asked the jury about it. Those questions go out when parish offices reopen.
+**How to read this.** Each section says whether its numbers come from public records or from the Times' own estimates. The records are listed at the end. No one at the Police Jury has proposed this plan, and the Times has not asked the jury about it.
 
 **Parish roads only.** Everything here is about the roads the parish owns. State highways such as LA 14, LA 82, LA 35 and U.S. 167, roughly 350 miles in all, belong to the state. Paving them is the state's job and comes out of the state's budget.
 
@@ -282,6 +282,6 @@ At about $239,000 a mile, $15 million is about 63 plain miles.
 - The roads and lengths in the 2023 and 2024 contracts.
 - The adopted 2026 and 2027 budgets for the road funds.
 
-The Times will ask the Police Jury for those records, and for its view of these numbers, when parish offices reopen. We will report what it says.
+The Police Jury and its staff are welcome to answer or correct any figure here at news@thevermiliontimes.com. The Times will report what they say.
 
 It is a long list for one Christmas. It is also the one readers keep asking for.
