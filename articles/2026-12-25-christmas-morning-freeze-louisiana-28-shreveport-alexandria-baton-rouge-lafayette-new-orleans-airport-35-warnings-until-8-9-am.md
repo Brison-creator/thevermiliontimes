@@ -13,6 +13,7 @@ sources:
 - National Weather Service, airport station observations for Shreveport (KSHV), Monroe (KMLU), Alexandria (KAEX), Lake Charles (KLCH), Lafayette (KLFT), Abbeville (KIYA), New Iberia (KARA), Baton Rouge (KBTR), Patterson (KPTN) and New Orleans (KMSY and KNEW), 6 p.m. Dec. 24 through 11:15 a.m. Dec. 25, 2026, read about noon | https://api.weather.gov/stations/KBTR/observations
 - National Weather Service, active alerts for Louisiana, read about 5:50 a.m. and again about noon Dec. 25, 2026 | https://api.weather.gov/alerts/active?area=LA
 - The Vermilion Times, "How Rare Is a Christmas Morning in the 20s?," Dec. 24, 2026, from NOAA Regional Climate Centers station records | https://thevermiliontimes.com/news/how-rare-christmas-morning-in-the-20s-one-year-in-nine-lafayette-records-coldest-12-in-1983-abbeville-27/
+- National Weather Service Lake Charles, daily climate reports for Lafayette, Lake Charles, New Iberia and Alexandria, issued 4:07 p.m. CST Dec. 25, 2026 | https://api.weather.gov/products/types/CLI/locations/LFT
 ---
 **Update, noon Friday:** The morning's lows are in. The coldest reading among the airports the Times checked was **26 degrees at Abbeville, at 7:15 a.m.** Five airports bottomed out at 27 and three at 28. New Orleans' Armstrong airport, still at 35 when this report first ran, touched 32 at 6 a.m. Every station was back above freezing by 9 a.m. This report first ran at 5:57 a.m. with readings through about 4 a.m. It now covers the whole night.
 
@@ -38,7 +39,7 @@ The lowest reading at each airport since 6 p.m. Thursday, rounded to the nearest
 
 Abbeville's 26 was the lowest of the group by one degree. The stations do not all report to the same precision, so a gap of one degree is within what the instruments can tell apart.
 
-**Gaps in the record.** Seven of the stations show no readings for an hour or more before dawn, most of them between 3:53 and 5:45 a.m. Shreveport's feed carries only one reading an hour. A colder moment could have fallen in one of those gaps. The day's official lows come later, in the Weather Service's daily climate summaries.
+**Gaps in the record.** Seven of the stations show no readings for an hour or more before dawn, most of them between 3:53 and 5:45 a.m. Shreveport's feed carries only one reading an hour. A colder moment could have fallen in one of those gaps. The Weather Service's afternoon climate reports for four of the cities, issued at 4:07 p.m. Friday, match the lows above: 28 at Lafayette and Lake Charles, 27 at New Iberia and Alexandria. The reports for the other cities were not out when the Times checked at 4:20 p.m.
 
 ## The warnings
 
