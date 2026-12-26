@@ -4,7 +4,7 @@ deck: "SpaceX's internet company ties the discount to the spaceport it plans her
 section: starbase
 date: 2026-12-25
 time: 11:57
-updated: 2026-12-25
+updated: 2026-12-26
 image: /img/docs/starlink-vermilion-parish-area-discount-help-center-dec-2026.jpg
 image_alt: "A page from Starlink's Help Center titled Vermilion Parish Area Discount, with text describing a 50 percent discount on Residential service plans and a map of the Louisiana coast with Vermilion Parish shaded in light blue"
 image_caption: "Starlink's Help Center article on the discount, with its map of the eligible area, as it appeared on Dec. 25, 2026."
@@ -16,7 +16,12 @@ sources:
 - The Vermilion Times, "State Will Pay for Starlink Dishes at About 10,500 Louisiana Homes, Including a Couple Hundred in Vermilion Parish," Nov. 18, 2026 | https://thevermiliontimes.com/news/state-pay-starlink-dishes-10500-homes-vermilion/
 - Emails to The Vermilion Times on Dec. 25, 2026 from the reader who sent the tip, one of them from a SpaceX email address
 - The reader's personal guide to Starlink's area discounts, read Dec. 25, 2026 | https://mitchx.co/areas
+- Starlink Help Center, "Holiday Residential Service Promotion," read again at 11:45 a.m. CST Dec. 26, 2026 | https://starlink.com/us/support/article/dc3df3ec-0dd8-070f-5671-94d88e8bbf9e
 ---
+**Update, noon Saturday:** Starlink's separate holiday offer ends tonight. Its Help Center still said at 11:45 a.m. Saturday that the Holiday Residential Service Promotion "runs through December 26, 2026 at 11:59 PM PT," which is 1:59 a.m. Sunday in Louisiana. That offer is 50% off monthly service for the first six months, for new customers in "selected areas."
+
+The Vermilion Parish Area Discount this story is about is a different offer. Its page was still posted Saturday and still lists no end date.
+
 Starlink, the satellite internet service owned by SpaceX, has posted a "Vermilion Parish Area Discount" on its website. It is half off the company's home internet plans for service addresses in a zone that the company's map shades as Vermilion Parish.
 
 The company ties the offer to the spaceport it plans in the parish.
