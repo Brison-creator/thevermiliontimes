@@ -4,6 +4,7 @@ deck: "SpaceX's internet company ties the discount to the spaceport it plans her
 section: starbase
 date: 2026-12-25
 time: 11:57
+updated: 2026-12-25
 image: /img/docs/starlink-vermilion-parish-area-discount-help-center-dec-2026.jpg
 image_alt: "A page from Starlink's Help Center titled Vermilion Parish Area Discount, with text describing a 50 percent discount on Residential service plans and a map of the Louisiana coast with Vermilion Parish shaded in light blue"
 image_caption: "Starlink's Help Center article on the discount, with its map of the eligible area, as it appeared on Dec. 25, 2026."
@@ -13,6 +14,8 @@ sources:
 - Starlink Help Center, "Vermilion Parish Area Discount," read Dec. 25, 2026 | https://starlink.com/us/support/article/5a00b427-520c-faa3-2de2-f74c1ddaa6cc
 - Starlink, Residential service page, read Dec. 25, 2026 | https://starlink.com/us/residential
 - The Vermilion Times, "State Will Pay for Starlink Dishes at About 10,500 Louisiana Homes, Including a Couple Hundred in Vermilion Parish," Nov. 18, 2026 | https://thevermiliontimes.com/news/state-pay-starlink-dishes-10500-homes-vermilion/
+- Emails to The Vermilion Times on Dec. 25, 2026 from the reader who sent the tip, one of them from a SpaceX email address
+- The reader's personal guide to Starlink's area discounts, read Dec. 25, 2026 | https://mitchx.co/areas
 ---
 Starlink, the satellite internet service owned by SpaceX, has posted a "Vermilion Parish Area Discount" on its website. It is half off the company's home internet plans for service addresses in a zone that the company's map shades as Vermilion Parish.
 
@@ -59,3 +62,9 @@ This is not the state's broadband program. In November the Times reported that [
 ## How the Times learned of it
 
 A reader pointed the Times to the page through the paper's tip form. The Times confirmed every term above on Starlink's own website.
+
+That reader works for SpaceX. He confirmed it Friday night with a message from a SpaceX email address, and said he is a software engineer there. He asked that his full name not be used. He said he was writing for himself and does not speak for SpaceX or Starlink.
+
+He runs a personal guide to the discount, with [a page for Vermilion Parish](https://mitchx.co/areas#vermilion). **It carries his referral link.** He told the Times he can earn a referral reward, and may qualify for an employee prize, when a new customer orders through it. The area discount does not depend on a referral. Starlink says it is applied automatically, by service address.
+
+The Times has no part in the referral and receives nothing from it.
