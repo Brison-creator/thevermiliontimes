@@ -15,7 +15,6 @@ sources:
 - Starlink, Residential service page, read Dec. 25, 2026 | https://starlink.com/us/residential
 - The Vermilion Times, "State Will Pay for Starlink Dishes at About 10,500 Louisiana Homes, Including a Couple Hundred in Vermilion Parish," Nov. 18, 2026 | https://thevermiliontimes.com/news/state-pay-starlink-dishes-10500-homes-vermilion/
 - Emails to The Vermilion Times on Dec. 25, 2026 from the reader who sent the tip, one of them from a SpaceX email address
-- The reader's personal guide to Starlink's area discounts, read Dec. 25, 2026 | https://mitchx.co/areas
 - Starlink Help Center, "Holiday Residential Service Promotion," read again at 11:45 a.m. CST Dec. 26, 2026 | https://starlink.com/us/support/article/dc3df3ec-0dd8-070f-5671-94d88e8bbf9e
 ---
 **Update, noon Saturday:** Starlink's separate holiday offer ends tonight. Its Help Center still said at 11:45 a.m. Saturday that the Holiday Residential Service Promotion "runs through December 26, 2026 at 11:59 PM PT," which is 1:59 a.m. Sunday in Louisiana. That offer is 50% off monthly service for the first six months, for new customers in "selected areas."
@@ -69,7 +68,3 @@ This is not the state's broadband program. In November the Times reported that [
 A reader pointed the Times to the page through the paper's tip form. The Times confirmed every term above on Starlink's own website.
 
 That reader works for SpaceX. He confirmed it Friday night with a message from a SpaceX email address, and said he is a software engineer there. He asked that his full name not be used. He said he was writing for himself and does not speak for SpaceX or Starlink.
-
-He runs a personal guide to the discount, with [a page for Vermilion Parish](https://mitchx.co/areas#vermilion). **It carries his referral link.** He told the Times he can earn a referral reward, and may qualify for an employee prize, when a new customer orders through it. The area discount does not depend on a referral. Starlink says it is applied automatically, by service address.
-
-The Times has no part in the referral and receives nothing from it.
