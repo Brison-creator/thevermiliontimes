@@ -4,6 +4,7 @@ deck: "The Times could not confirm the reader's report. Starlink's Help Center s
 section: starbase
 date: 2026-12-25
 time: 15:57
+updated: 2026-12-25
 image: /img/docs/starlink-availability-map-south-louisiana-available-now-dec-25-2026.jpg
 image_alt: "A map from Starlink showing south Louisiana and southeast Texas in light blue, with a legend that reads Available and Coming soon and a pop-up label reading Available Now over the Abbeville area"
 image_caption: "Starlink's public availability map at 3:56 p.m. Friday, with the pointer on the Abbeville area. The legend labels the lighter shade \"Available.\""
@@ -11,6 +12,7 @@ image_credit: "Record: Starlink availability map"
 image_source: https://starlink.com/map
 sources:
 - The Vermilion Times Facebook Page, a reader's comment on the Dec. 25 Starlink post, read Dec. 25, 2026
+- A screenshot of a post dated Oct. 21 in a local Facebook group, with a picture of a Starlink order page, sent to the Times by a reader on Dec. 25, 2026. The Times has not verified it
 - Starlink, availability map, read at 3:56 p.m. CST Dec. 25, 2026 | https://starlink.com/map
 - Starlink Help Center, "My region is at capacity or shows as 'sold out' on the availability map. What does that mean?" read Dec. 25, 2026 | https://starlink.com/us/support/article/240ac933-68ce-00dd-d8ec-0d5bf5816f3d
 - Starlink Help Center, "Vermilion Parish Area Discount," read Dec. 25, 2026 | https://starlink.com/us/support/article/5a00b427-520c-faa3-2de2-f74c1ddaa6cc
@@ -18,6 +20,12 @@ sources:
 - Starlink Help Center, "How does the monthly service billing cycle work?" read Dec. 25, 2026 | https://starlink.com/us/support/article/6f4bf543-476c-c0c2-166c-485756acea90
 - The Vermilion Times, "Starlink Posts a 'Vermilion Parish Area Discount,'" Dec. 25, 2026 | https://thevermiliontimes.com/news/starlink-vermilion-parish-area-discount-half-off-home-internet-no-upfront-hardware-cost-new-customers-eligible-zone/
 ---
+**Update, 7:15 p.m. Friday:** The reader who made the report has sent the Times what it was based on: a screenshot of a post dated Oct. 21 in a local Facebook group. In it, a resident on the west side of Abbeville asks whether Starlink has stopped offering the half-off, free-equipment plan there. The resident writes that the order page "says area at capacity," with an option to put down a deposit.
+
+A picture of a Starlink order page is attached to that post. It lists Residential Max at $130 a month, a $349 charge for the equipment, $20 for shipping and $40.60 in tax. No discount shows on it. It also carries the line that the first month is charged on activation or seven days after delivery.
+
+The Times has not verified the screenshot. It is two months old, and the Times does not know what that address would be told today. It does fit two other things in this story. Half of $130 is the $65 a month the reader reports paying. And "at capacity" with a deposit is how Starlink's Help Center describes an area that is sold out. The post also shows the discount was being talked about in the parish by Oct. 21. Starlink's page gives no start date.
+
 Soon after the Times reported Starlink's half-price offer for Vermilion Parish addresses, a reader who says the household already has the service left a warning for anyone about to sign up.
 
 "New customers of Vermilion Parish beware," the reader wrote under the Times' Facebook post on Friday. "There have been residents lately who have tried and the service says it's now 'full.'"
