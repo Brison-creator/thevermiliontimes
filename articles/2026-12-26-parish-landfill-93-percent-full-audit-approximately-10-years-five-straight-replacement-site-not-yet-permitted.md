@@ -21,6 +21,8 @@ sources:
 - Vermilion Parish Police Jury, audit for 2018, report dated June 14, 2019, landfill note, printed p. 66 | https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72182011DZAT-BDWTAE
 - Vermilion Parish Solid Waste Department, "Separating Your Debris" flyer with roadside pickup zone map dated October 2019, as posted on the Police Jury's website | https://vppj.org/PDFforms/Separating%20Your%20Debris%20-%20Flyer%202.pdf
 ---
+**Update, 9:15 p.m. Saturday:** The audit shows the jury holds a $7.2 million certificate of deposit to cover the landfill's closing costs. That is added under "The closing bill." An earlier version said the records did not show whether money had been set aside.
+
 **Update, 8:30 p.m. Saturday:** A flyer on the Police Jury's website describes what the landfill takes. It is added below under "What goes to the landfill."
 
 The Vermilion Parish landfill has used 93.44% of the space its permit allows, the Police Jury's latest audit says. The same audit says the jury expects to close the landfill "in approximately 10 years."
@@ -89,6 +91,8 @@ The audits call it the "estimated closure and post closure cost to be recognized
 
 That is nearly three times the 2018 figure. The audit adds: "Actual costs may be higher due to inflation, changes in technology or changes in regulations."
 
+The jury has put up money against that bill. Note 7 of the 2025 audit says it holds a $7,210,112 certificate of deposit that backs a letter of credit "to cover closure and post closure care costs and to cover liability insurance related to the landfill as required by the Department of Environmental Quality."
+
 ## What goes to the landfill
 
 A flyer from the Vermilion Parish Solid Waste Department, posted on the Police Jury's website, gives the landfill's address as 8500 Birch Road, off Highway 696 near Abbeville, and says it is open to the public Monday through Saturday.
@@ -107,7 +111,6 @@ The flyer does not say where the contract collector takes household garbage. Its
 - **How the 10-year estimate is made,** or who makes it.
 - **Why the space used fell in 2023.**
 - **Where the replacement site stands** with state regulators.
-- **How the jury plans to pay the closing bill.** The note does not say whether money has been set aside.
 - **That anything is wrong with the landfill today.** The audits report no finding about it.
 
 The Times has not yet asked the Police Jury about the landfill. It will publish the jury's response when it does.
