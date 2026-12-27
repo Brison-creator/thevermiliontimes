@@ -3,6 +3,7 @@ title: "The Parish Landfill Is 93% Full, Its Audit Says. The Replacement Site Ha
 deck: "The Police Jury's audit for 2025 puts the landfill at 93.44% of its permitted space and says closing it is about 10 years away, the same estimate it has printed for five years. The audit's own numbers leave 292,514 cubic yards. The bill to close the site has nearly tripled since 2018, to $6.7 million."
 section: government
 date: 2026-12-26
+updated: 2026-12-26
 time: 19:47
 image: /img/docs/police-jury-audit-2025-landfill-note-93-percent-not-yet-permitted.jpg
 image_alt: "Two paragraphs from an audit. They say the Vermilion Parish Police Jury landfill began operations in 1978, that the estimated closure and post closure cost is 6,737,051 dollars, that adjacent property approved for relocating the landfill is not yet permitted, that capacity used was 4,165,806 of 4,458,320 cubic yards or about 93.44 percent, and that the Police Jury expects to close the landfill in approximately 10 years"
@@ -18,7 +19,10 @@ sources:
 - Vermilion Parish Police Jury, audit for 2020, report dated June 17, 2021, landfill note, printed p. 60 | https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72201999APPP-C48SN5
 - Vermilion Parish Police Jury, audit for 2019, report dated June 26, 2020, landfill note, PDF p. 74 | https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72191999APPP-BR4RPJ
 - Vermilion Parish Police Jury, audit for 2018, report dated June 14, 2019, landfill note, printed p. 66 | https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72182011DZAT-BDWTAE
+- Vermilion Parish Solid Waste Department, "Separating Your Debris" flyer with roadside pickup zone map dated October 2019, as posted on the Police Jury's website | https://vppj.org/PDFforms/Separating%20Your%20Debris%20-%20Flyer%202.pdf
 ---
+**Update, 8:30 p.m. Saturday:** A flyer on the Police Jury's website describes what the landfill takes. It is added below under "What goes to the landfill."
+
 The Vermilion Parish landfill has used 93.44% of the space its permit allows, the Police Jury's latest audit says. The same audit says the jury expects to close the landfill "in approximately 10 years."
 
 The audit has printed that 10-year estimate five years in a row. Over those five years, by the audits' own figures, the landfill went from 89% full to 93.44% full.
@@ -85,9 +89,21 @@ The audits call it the "estimated closure and post closure cost to be recognized
 
 That is nearly three times the 2018 figure. The audit adds: "Actual costs may be higher due to inflation, changes in technology or changes in regulations."
 
+## What goes to the landfill
+
+A flyer from the Vermilion Parish Solid Waste Department, posted on the Police Jury's website, gives the landfill's address as 8500 Birch Road, off Highway 696 near Abbeville, and says it is open to the public Monday through Saturday.
+
+The flyer sorts the parish's waste three ways:
+
+- **Roadside debris,** "removed by VPPJ with separate grab trucks monthly." That covers construction and demolition debris from home repairs, wood and yard waste, and bulky items such as mattresses, carpet, furniture and appliances.
+- **Household garbage,** in the 96-gallon cart, with "pick up by contract waste collector weekly."
+- **Items owners must bring to the landfill themselves,** with some fees: waste tires, whole large trees, and demolished homes, mobile homes and business buildings.
+
+The flyer does not say where the contract collector takes household garbage. Its pickup map is dated October 2019.
+
 ## What the records do not show
 
-- **What goes into the landfill.** The audits do not say whether household garbage is buried there or hauled somewhere else.
+- **Where household garbage ends up.** The parish's flyer says a contract collector picks it up weekly. Neither the flyer nor the audits say where that collector takes it.
 - **How the 10-year estimate is made,** or who makes it.
 - **Why the space used fell in 2023.**
 - **Where the replacement site stands** with state regulators.
