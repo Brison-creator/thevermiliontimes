@@ -303,3 +303,4 @@ https://thevermiliontimes.com/news/reader-says-new-starlink-customers-told-servi
 https://thevermiliontimes.com/news/parish-landfill-93-percent-full-audit-approximately-10-years-five-straight-replacement-site-not-yet-permitted/ | 2026-12-26 | post 1453168794545861_122126617425540041
 https://thevermiliontimes.com/news/opinion-time-to-get-the-parish-out-of-the-landfill-business/ | 2026-12-26 | post 1453168794545861_122126618571540041
 # 2026-12-26: "Coming up" teaser posted as text (five stories ahead), post id 1453168794545861_122126621787540041
+# 2026-12-27: "Parish Positive News" humor card posted (img/social/parish-positive-news-landfill-vacancy.png), post id 1453168794545861_122126825769540041
