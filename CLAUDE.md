@@ -342,6 +342,8 @@ What the numbers showed (Nov. 23 to Dec. 6): followers went from 257 to 1,272. L
 
 ## Emailing sources for quotes and updates (publisher's permission, Nov. 9, 2026)
 
+- **Keep records requests and questions short (publisher, Dec. 29, 2026: "be short and to the point don't overwhelm people").** Aim for under 100 words: one line on who we are, the one to three records or questions that matter most, one reply-by date, thanks. Plain, friendly words; no background section, no headings, no long lists. Name the records law in a few words only when it is a formal records request. One topic per email; save the rest for later. This replaces the older full-length request format.
+
 - **Kaplan mayor: ask the publisher first, every time (Dec. 29, 2026).** Do not email the Kaplan mayor or his office (questions, records requests, follow-ups, replies or thank-yous) unless the publisher has approved that specific email. This overrides the standing permission below, in scheduled runs too. Reading his replies is fine.
 - Brison gave standing permission to email anyone for quotes, confirmations and updates on stories. Use the Gmail connector (`send_message`); it sends from Brison's Gmail. Always CC news@thevermiliontimes.com and ask for replies there. It forwards to the Gmail the connector reads (Namecheap Redirect Email alias `news`, set up Nov. 10, 2026, after it had bounced with "554 5.7.1 Relay access denied"). If an inquiry bounces again, stop CC'ing it, ask for direct replies, and tell Brison.
 - Send only to official or published work addresses (agency press offices, public officials' office emails, a company's media contact, an attorney's firm address). Never guess an address, and never email a private person's personal address unless Brison supplied it.
