@@ -4,11 +4,10 @@ deck: "Mayor Mike Kloesel answered the Times' questions Tuesday. He says one Soj
 section: business
 date: 2026-12-29
 time: 11:55
-image: /img/photos/kaplan-mayor-mike-kloesel-city-portrait.jpg
-image_alt: "Portrait of Kaplan Mayor Mike Kloesel, smiling, wearing round glasses, a dark suit and a red tie"
-image_caption: "Kaplan Mayor Mike Kloesel, in his portrait on the City of Kaplan's website. He answered questions about the city's lease with Soja Foods on Tuesday."
-image_credit: "Photo: City of Kaplan"
-image_source: https://www.kaplanla.com/
+image: /img/photos/kaplan-mayor-mike-kloesel-spacex-town-hall-2026-12-16.jpg
+image_alt: "Kaplan Mayor Mike Kloesel, in dark-framed glasses and a black jacket, looks to his left while talking in a wood-paneled room"
+image_caption: "Kaplan Mayor Mike Kloesel at the SpaceX town hall in Kaplan on Dec. 16, 2026. He answered questions about the city's lease with Soja Foods on Tuesday."
+image_credit: "Photo: © 2026 The Vermilion Times"
 sources:
 - Mayor Mike Kloesel, City of Kaplan, written answers to The Vermilion Times, Dec. 29, 2026
 - City of Kaplan, Financial Report, year ended June 30, 2026 (Kolder, Slaven & Company), notes 9 and 17 on the lease and the donated property | https://app.lla.state.la.us/publicreports.nsf/0/3c6b8b3c0bfd4e8686258ec7006c45ac/$file/0000c3d6.pdf
