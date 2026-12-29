@@ -4,10 +4,10 @@ deck: "Trump says 'Phase 1 is not the end.' Gov. Landry praised the president, S
 section: world
 date: 2026-12-28
 time: 18:33
-image: /img/social/cuba-go-boom-map-card-dec-28-2026.png
-image_alt: "A card with a map of the Gulf showing a dashed line of about 770 miles from Vermilion Parish to Havana, Cuba, under the headline Cuba Go Boom"
-image_caption: "Havana is about 770 miles in a straight line from Abbeville, by our measurement."
-image_credit: "Graphic: The Vermilion Times. Map data: Natural Earth and U.S. Census Bureau"
+image: /img/social/cuba-go-boom-three-photos-dec-28-2026.png
+image_alt: "Three photos under the headline Cuba Go Boom: an orange drone on a stand, an F-35 fighter jet at night, and two uniformed men standing in the rubble of a building in Havana"
+image_caption: "Top left: a drone the U.S. says is Cuban, from pictures President Trump posted. Top right: an Air Force F-35 in Puerto Rico in January, a file photo, not from this strike. Bottom: damage in Havana on Monday."
+image_credit: "Drone: posted by President Trump, via Wikimedia Commons. F-35: Staff Sgt. Nathan Call, U.S. Air Force, public domain. Rubble: TeleSUR English, via Wikimedia Commons"
 sources:
 - CBS News, live updates and report on the strikes, read Dec. 28, 2026 | https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/
 - NBC News, live updates, read Dec. 28, 2026 | https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709
