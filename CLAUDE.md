@@ -341,6 +341,8 @@ What the numbers showed (Nov. 23 to Dec. 6): followers went from 257 to 1,272. L
 - Never post to Rocket Farm, NOHM or Jet Heat and Air pages from the newsroom.
 
 ## Emailing sources for quotes and updates (publisher's permission, Nov. 9, 2026)
+
+- **Kaplan mayor: ask the publisher first, every time (Dec. 29, 2026).** Do not email the Kaplan mayor or his office (questions, records requests, follow-ups, replies or thank-yous) unless the publisher has approved that specific email. This overrides the standing permission below, in scheduled runs too. Reading his replies is fine.
 - Brison gave standing permission to email anyone for quotes, confirmations and updates on stories. Use the Gmail connector (`send_message`); it sends from Brison's Gmail. Always CC news@thevermiliontimes.com and ask for replies there. It forwards to the Gmail the connector reads (Namecheap Redirect Email alias `news`, set up Nov. 10, 2026, after it had bounced with "554 5.7.1 Relay access denied"). If an inquiry bounces again, stop CC'ing it, ask for direct replies, and tell Brison.
 - Send only to official or published work addresses (agency press offices, public officials' office emails, a company's media contact, an attorney's firm address). Never guess an address, and never email a private person's personal address unless Brison supplied it.
 - Identify the paper plainly: "I'm writing for The Vermilion Times, a local news site in Vermilion Parish." Say what we reported, ask specific numbered questions, give a reply-by date, and ask how to attribute the answer. Sign "Brison McPhail, Publisher, The Vermilion Times, https://thevermiliontimes.com, news@thevermiliontimes.com".
