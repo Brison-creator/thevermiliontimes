@@ -7,7 +7,7 @@ time: 08:31
 image: /img/photos/la-3147-freshwater-city-road-sign.jpg
 image_alt: "A black and white Louisiana highway marker for LA 3147 on a post beside a field of dry marsh grass and scrub trees under a gray sky"
 image_caption: "LA 3147, Freshwater City Road, near Pecan Island, inside the coastal tract One Acadiana recommended for the Opportunity Zone list."
-image_credit: "Photo: Brison McPhail / © 2026 The Vermilion Times"
+image_credit: "Photo: © 2026 The Vermilion Times"
 image_source: https://thevermiliontimes.com/
 sources:
 - One Acadiana, "Opportunity Zones 2.0 – Regional Recommendations," submitted May 14, 2026 | https://thevermiliontimes.com/docs/2026-05-14-one-acadiana-opportunity-zone-recommendations-memo.pdf

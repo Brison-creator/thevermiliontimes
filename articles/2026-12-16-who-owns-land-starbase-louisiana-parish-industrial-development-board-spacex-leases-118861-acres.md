@@ -7,7 +7,7 @@ time: 18:40
 image: /img/photos/spacex-town-hall-kaplan-room-2026-12-16.jpg
 image_alt: "Rows of people in wooden chairs face a stage with two white armchairs and a huge screen showing the SpaceX logo over a marsh at sunrise, under crystal chandeliers and a wood-plank ceiling"
 image_caption: "The room in Kaplan on Wednesday, Dec. 16, 2026, before Gov. Jeff Landry and SpaceX President Gwynne Shotwell took the stage."
-image_credit: "Photo: Brison McPhail / © 2026 The Vermilion Times"
+image_credit: "Photo: © 2026 The Vermilion Times"
 image_source: https://thevermiliontimes.com/
 sources:
 - Vermilion Parish Sheriff's Office, "How the 2026 SpaceX PILOT and Infrastructure Payment Are Distributed," updated Dec. 11, 2026 | https://vermilionsheriff.gov/transparency/spacex-pilot
@@ -26,7 +26,7 @@ On Wednesday in Kaplan, Gov. Jeff Landry described it differently.
 
 "You own it," the governor said again.
 
-[[img: /img/photos/shotwell-landry-land-exchange-frames-kaplan-2026-12-16.jpg | Two video frames side by side: a woman with long blond hair speaks into a microphone and gestures with her other hand; a man in a dark jacket holds a microphone and waves his hand across his body | Two frames from the Times' video in Kaplan on Dec. 16, 2026. Left, SpaceX President Gwynne Shotwell as she says the agreement is a lease. Right, Gov. Jeff Landry raises his hand as he tells her, “You own it.” Photos: Brison McPhail / © 2026 The Vermilion Times]]
+[[img: /img/photos/shotwell-landry-land-exchange-frames-kaplan-2026-12-16.jpg | Two video frames side by side: a woman with long blond hair speaks into a microphone and gestures with her other hand; a man in a dark jacket holds a microphone and waves his hand across his body | Two frames from the Times' video in Kaplan on Dec. 16, 2026. Left, SpaceX President Gwynne Shotwell as she says the agreement is a lease. Right, Gov. Jeff Landry raises his hand as he tells her, “You own it.” Photos: © 2026 The Vermilion Times]]
 
 ## What the records show
 

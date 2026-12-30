@@ -8,7 +8,7 @@ updated: 2026-12-01
 image: /img/photos/gueydan-city-hall.jpg
 image_alt: Gueydan City Hall, a cream-colored building with a red tile roof and 1936 on its front, with flags flying on the front lawn under live oaks
 image_caption: "Gueydan City Hall on Main Street."
-image_credit: "Photo: Brison McPhail / The Vermilion Times"
+image_credit: "Photo: The Vermilion Times"
 sources:
 - Town of Gueydan, proceedings of the special meeting of the Board of Aldermen, Nov. 24, 2026 (two pages) | https://thevermiliontimes.com/docs/2026-11-24-gueydan-special-meeting-minutes.pdf
 - Town of Gueydan, agenda for the Dec. 1, 2026 public hearing and regular meeting | https://thevermiliontimes.com/docs/2026-12-01-gueydan-agenda.pdf

@@ -7,7 +7,7 @@ time: 06:30
 image: /img/photos/la-3147-freshwater-city-road-sign.jpg
 image_alt: A bullet-pocked Louisiana state highway sign for LA 3147 stands in front of coastal brush and dry marsh grass under a gray sky
 image_caption: "File photo: LA 3147, Freshwater City Road, near Pecan Island. Tropical Storm Bertha came ashore on this stretch of the Vermilion Parish coast on July 23."
-image_credit: "Photo: Brison McPhail / The Vermilion Times"
+image_credit: "Photo: The Vermilion Times"
 image_source: https://thevermiliontimes.com/
 sources:
 - National Hurricane Center, Tropical Cyclone Report, Tropical Storm Bertha (AL022026), Brad J. Reinhart, Oct. 30, 2026 | https://www.nhc.noaa.gov/data/tcr/AL022026_Bertha.pdf

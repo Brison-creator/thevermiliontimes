@@ -7,7 +7,7 @@ time: 06:01
 image: /img/photos/gueydan-city-hall.jpg
 image_alt: Gueydan City Hall, a cream-colored building with a red tile roof and 1936 on its front, with flags flying on the front lawn under live oaks
 image_caption: "Gueydan City Hall on Main Street. The winner of Saturday's runoff takes office here Jan. 1."
-image_credit: "Photo: Brison McPhail / The Vermilion Times"
+image_credit: "Photo: The Vermilion Times"
 sources:
 - Louisiana Revised Statutes 33:404, duties of the mayor | https://legis.la.gov/Legis/Law.aspx?d=90475
 - Louisiana Revised Statutes 33:405, meetings of the board of aldermen | https://legis.la.gov/Legis/Law.aspx?d=90486

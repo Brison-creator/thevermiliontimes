@@ -8,7 +8,7 @@ time: 21:55
 image: /img/photos/gueydan-mayor-elect-livingston-city-hall.jpg
 image_alt: "Two photos side by side. On the left, a portrait of Efrem “Zim” Livingston. On the right, Gueydan City Hall, a cream-colored 1936 building with a red tile roof and flags on the lawn."
 image_caption: "Efrem “Zim” Livingston, left, and Gueydan City Hall, where the new mayor takes office Jan. 1."
-image_credit: "Portrait: from his campaign. City Hall: Brison McPhail / The Vermilion Times"
+image_credit: "Portrait: from his campaign. City Hall: The Vermilion Times"
 sources:
 - Jason Suire, text message to The Vermilion Times, Dec. 12, 2026, and statement to the Times, Dec. 14, 2026
 - Louisiana Secretary of State, election results portal (count not complete at publication) | https://voterportal.sos.la.gov

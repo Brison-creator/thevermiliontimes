@@ -8,7 +8,7 @@ updated: 2026-12-01
 image: /img/photos/gueydan-city-hall.jpg
 image_alt: Gueydan City Hall, a cream-colored building with a red tile roof and 1936 on its front, with flags flying on the front lawn under live oaks
 image_caption: "Gueydan City Hall on Main Street."
-image_credit: "Photo: Brison McPhail / The Vermilion Times"
+image_credit: "Photo: The Vermilion Times"
 sources:
 - Town of Gueydan, notice of special meeting of the Mayor and Board of Aldermen for Nov. 24, 2026, dated Nov. 23, 2026, signed by Mayor Jude Reese | http://gueydan.org/wp-content/uploads/2026/11/SPECIAL-MEETING-11242026.pdf
 - Louisiana Secretary of State, candidate inquiry, Vermilion Parish, Nov. 3, 2026 election, Aldermen, Town of Gueydan | https://voterportal.sos.la.gov/candidateinquiry

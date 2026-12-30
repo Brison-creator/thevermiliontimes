@@ -7,7 +7,7 @@ time: 18:30
 image: /img/photos/governor-landry-shotwell-kaplan-town-hall-100-percent-coast.jpg
 image_alt: "Gov. Jeff Landry, seated on the right with a microphone, gestures while speaking to SpaceX President Gwynne Shotwell, seated on the left, on a stage in front of a large screen showing a launch tower at sunset"
 image_caption: "Gov. Jeff Landry, right, speaks with SpaceX President Gwynne Shotwell at SpaceX's town hall near Kaplan on Dec. 16, 2026. Frame from video recorded by The Vermilion Times."
-image_credit: "Photo: Brison McPhail / © 2026 The Vermilion Times"
+image_credit: "Photo: © 2026 The Vermilion Times"
 sources:
 - Vermilion Parish Clerk of Court, Act of Cash Sale, State of Louisiana to Space Exploration Technologies Corp., recorded Aug. 25, 2026
 - La. R.S. 36:104(A)(17), as amended by Act 432 of 2025 (Senate Bill 161)

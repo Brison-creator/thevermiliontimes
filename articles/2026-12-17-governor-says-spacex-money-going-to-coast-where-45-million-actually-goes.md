@@ -7,7 +7,7 @@ time: 01:11
 image: /img/photos/spacex-town-hall-kaplan-spacex-bar-chapel-2026-12-16.jpg
 image_alt: "A white bar with the SpaceX logo and wine bottles on it stands on a patio beside wine barrels, with a white chapel behind it"
 image_caption: "A bar with the SpaceX logo outside the company's invitation-only event in Kaplan on Dec. 16, 2026. The Times blurred a worker's face."
-image_credit: "Photo: Brison McPhail / © 2026 The Vermilion Times"
+image_credit: "Photo: © 2026 The Vermilion Times"
 image_source: https://thevermiliontimes.com/
 sources:
 - Vermilion Parish Sheriff's Office, "How the 2026 SpaceX PILOT and Infrastructure Payment Are Distributed," updated Dec. 11, 2026 | https://vermilionsheriff.gov/transparency/spacex-pilot

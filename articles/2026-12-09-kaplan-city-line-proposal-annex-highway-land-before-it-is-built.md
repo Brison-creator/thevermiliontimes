@@ -7,7 +7,7 @@ time: 09:00
 image: /img/photos/kaplan-city-line-proposal-map-2026.jpg
 image_alt: A map of Kaplan, Louisiana. The city limits today are shown in red. Tan land around them, along LA 14 and LA 35 and between the two highways, is enclosed by an orange line labeled proposed city line, 8.0 square miles
 image_caption: "The city limits today, in red, and a proposed line around the highway land. It is an illustration, not a survey."
-image_credit: "Map: Brison McPhail, from U.S. Census Bureau boundary, block and road files"
+image_credit: "Map: The Vermilion Times, from U.S. Census Bureau boundary, block and road files"
 sources:
 - Louisiana Revised Statutes 33:172, petition to annex territory | https://www.legis.la.gov/legis/law.aspx?d=89389
 - U.S. Census Bureau, TIGERweb boundary, road and 2020 Census block files | https://tigerweb.geo.census.gov
@@ -68,7 +68,7 @@ Then draw the [sales tax district](/news/a-plan-for-kaplans-streets-that-does-no
 
 A line is only useful if people can find it. This version prints the latitude and longitude at every corner.
 
-[[img: /img/photos/kaplan-city-line-proposal-coordinates-2026.jpg | The same map of Kaplan with 36 numbered points around the proposed city line, each tagged with its latitude and longitude | The proposed line with the coordinates of its 36 corners. Map: Brison McPhail, from U.S. Census Bureau files.]]
+[[img: /img/photos/kaplan-city-line-proposal-coordinates-2026.jpg | The same map of Kaplan with 36 numbered points around the proposed city line, each tagged with its latitude and longitude | The proposed line with the coordinates of its 36 corners. Map: The Vermilion Times, from U.S. Census Bureau files.]]
 
 Download it: [the three-page proposal](/docs/2026-12-09-kaplan-city-line-proposal.pdf), [the coordinates as a spreadsheet](/docs/2026-12-09-kaplan-city-line-coordinates.csv), and [the line for Google Earth](/docs/2026-12-09-kaplan-city-line.kml).
 

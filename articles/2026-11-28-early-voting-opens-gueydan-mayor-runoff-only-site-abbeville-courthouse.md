@@ -7,7 +7,7 @@ time: 06:05
 image: /img/photos/gueydan-city-hall.jpg
 image_alt: Gueydan City Hall, a cream-colored building with a red tile roof and 1936 on its front, with flags flying on the front lawn under live oaks
 image_caption: "Gueydan City Hall on Main Street."
-image_credit: "Photo: Brison McPhail / The Vermilion Times"
+image_credit: "Photo: The Vermilion Times"
 sources:
 - Louisiana Secretary of State, early voting locations by parish, checked Nov. 28, 2026 | https://voterportal.sos.la.gov/EarlyVoting
 - Louisiana Secretary of State, candidate inquiry, Vermilion Parish, Dec. 12, 2026, checked Nov. 28, 2026 | https://voterportal.sos.la.gov/CandidateInquiry/ParishCandidate/Print?electionDate=12%2F12%2F2026&electionId=345&parishId=58&parishName=VERMILION

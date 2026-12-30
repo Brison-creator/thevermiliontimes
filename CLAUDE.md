@@ -157,8 +157,8 @@ Brison wants the Times to do its own research, not rewrite other outlets.
 - Check the license on the file's own page before using it. Never use AP, Getty, Reuters, TV station or newspaper photos, and never pull a random image from a Google search.
 - The photo must show the story's real subject: the right place, agency, event or person. A Texas photo never goes on a Pecan Island story. Name the place and year in the caption, and say "file photo" or "a past year" when it is not from the news event itself.
 - Commons rate-limits its API: wait a few seconds between calls and download from upload.wikimedia.org thumbnails (`/thumb/<a>/<ab>/<File>/<width>px-<File>`, where `ab` is the first two hex characters of md5(filename)).
-- Gueydan: `pool.json` key `gueydan` = Gueydan City Hall, taken by Brison (credit "Photo: Brison McPhail / The Vermilion Times"). Use it on Gueydan government and town stories (set `illustration: gueydan`, no `image:` line).
-- Roads near the SpaceX site: `pool.json` key `roads-pecan-island` = LA 3147 (Freshwater City Road) sign near Pecan Island, taken by Brison (credit "Photo: Brison McPhail / The Vermilion Times"). Use it on stories about LA 82 / Pecan Island-area roads, DOTD work for SpaceX and coastal access. Not for crashes elsewhere in the parish.
+- Gueydan: `pool.json` key `gueydan` = Gueydan City Hall, taken by Brison (credit "Photo: The Vermilion Times"). Use it on Gueydan government and town stories (set `illustration: gueydan`, no `image:` line).
+- Roads near the SpaceX site: `pool.json` key `roads-pecan-island` = LA 3147 (Freshwater City Road) sign near Pecan Island, taken by Brison (credit "Photo: The Vermilion Times"). Use it on stories about LA 82 / Pecan Island-area roads, DOTD work for SpaceX and coastal access. Not for crashes elsewhere in the parish.
 - Gueydan High School's mascot is the **Bears** (corrected by Jason Suire, Nov. 9, 2026; an early Facebook post wrongly said Bobcats). Check any school mascot against the school's own site or the LHSAA before using it.
 - Construction photo library: `pool.json` key `starbase-texas-construction` holds real, licensed photos of SpaceX building Starbase TEXAS (tower, catch arms, launch mount, 2021). Use them only where the story is about Texas or about how SpaceX builds a launch site, with the Texas caption kept. There are no Pecan Island construction photos yet: construction is expected in 2027. When it starts, get Brison's ground-level photos (no aerials as lead images since Nov. 21, 2026).
 - Save photos to `img/photos/<slug>.jpg` (1600 wide) plus `-1280.webp` and `-640.webp`, and set `image`, `image_alt`, `image_caption`, `image_credit` and `image_source` in the front matter.
@@ -233,7 +233,7 @@ slow day; zero if nothing can be verified).
 
 ## Copyright notice on the Times' own photos (publisher, Dec. 16, 2026: "All of our image need copyright notice for us")
 
-- Every photo the Times itself took (Brison or staff, e.g. the Dec. 16, 2026 SpaceX event in Kaplan) carries a notice in two places: stamped on the image with `tools/copyright_mark.py img/photos/<file>.jpg` (bottom-right, "© <year> The Vermilion Times"), and in the credit: `Photo: Brison McPhail / © <year> The Vermilion Times`. Use the same credit on the Facebook card.
+- Every photo the Times itself took (Brison or staff, e.g. the Dec. 16, 2026 SpaceX event in Kaplan) carries a notice in two places: stamped on the image with `tools/copyright_mark.py img/photos/<file>.jpg` (bottom-right, "© <year> The Vermilion Times"), and in the credit: `Photo: © <year> The Vermilion Times`. Use the same credit on the Facebook card.
 - Style (Brison, Dec. 16, 2026: didn't like the first font, "Just pick a Tesla style"): thin, wide-spaced white capitals, no box. The tool does this and rewrites the `-1280.webp` and `-640.webp` copies itself. Run it once, on an unstamped file.
 - NEVER stamp or claim copyright on a photo the Times does not own: government, NASA, SpaceX, Wikimedia Commons, an organization's own photo, or a "Submitted photo." Those keep their own credit and license exactly as before.
 
@@ -254,7 +254,7 @@ slow day; zero if nothing can be verified).
 - Brison asked for a "Stone Age joke" image on the story about Open Meetings complaints being taken only by fax or mail. It runs an original cartoon drawn in-house (`img/photos/open-meetings-complaint-stone-age-fax-illustration.jpg`), captioned "A cartoon, not a photo" and credited "Illustration: The Vermilion Times, made with AI", with the Attorney General's FAQ entry kept in the body as the record. This is a one-story exception at his direction, not a change to the no-AI-images rule for news. Never draw a real person as a cartoon.
 
 ## Rice mill photos (publisher, Dec. 2, 2026)
-- Brison sent two photos and said he took both: `abbeville-rice-mill-no-3-louisiana-state-rice-milling-mcphail.jpg` (the brick building painted "Louisiana State Rice Milling Co., Mill No. 3" at the old Riviana mill in Abbeville; credit "Photo: Brison McPhail / The Vermilion Times"; date taken not given, so caption it "File photo") and a second of a concrete elevator with a row of silos, which is NOT in the repo: he has not confirmed that it shows the same mill or when it was taken. Both files arrived at phone-screenshot size. If anyone claims either photo, take it down the same day and tell him.
+- Brison sent two photos and said he took both: `abbeville-rice-mill-no-3-louisiana-state-rice-milling-mcphail.jpg` (the brick building painted "Louisiana State Rice Milling Co., Mill No. 3" at the old Riviana mill in Abbeville; credit "Photo: The Vermilion Times"; date taken not given, so caption it "File photo") and a second of a concrete elevator with a row of silos, which is NOT in the repo: he has not confirmed that it shows the same mill or when it was taken. Both files arrived at phone-screenshot size. If anyone claims either photo, take it down the same day and tell him.
 
 ## Links in emails sent through the Gmail connector (found Dec. 2, 2026)
 - The connector rewrites every web address in an outgoing email, with or without `https://`, into a long `google.com/url?q=...&source=gmail&ust=...` redirect. Tested Dec. 2 with a message to our own inbox: plain-text and HTML bodies are both rewritten. The link still reaches the page, but it looks sloppy and the publisher flagged it. Until there is a fix: put at most one link in an email, never put a link in the signature, and for anything important (officials, employers, the governor's office) give the publisher the text to send from his own mail app.
@@ -339,6 +339,10 @@ What the numbers showed (Nov. 23 to Dec. 6): followers went from 257 to 1,272. L
 - Post only after the story is live on thevermiliontimes.com (so Facebook shows the preview), and only once: check `data/facebook_posted.txt` first, then append the URL and commit it with the story.
 - Updates to an existing story are not reposted, except a major development (for example, a race called or a death toll confirmed), posted as a new message with the same link.
 - Never post to Rocket Farm, NOHM or Jet Heat and Air pages from the newsroom.
+
+## Names on news pages (publisher, Dec. 29, 2026)
+
+- News stories run as "By The Vermilion Times": no publisher name, photo or "Published by" line, and the paper's own photos are credited "Photo: © <year> The Vermilion Times." Signed opinion columns, the About page and required disclosures keep the publisher's name. Sign newsroom email "The Vermilion Times." This replaces older notes that say otherwise.
 
 ## Emailing sources for quotes and updates (publisher's permission, Nov. 9, 2026)
 

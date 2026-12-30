@@ -8,7 +8,7 @@ updated: 2026-12-08
 image: /img/photos/humble-canal-pontoon-bridge-la-3147-roadway-mcphail.jpg
 image_alt: A concrete roadway with gray barriers on both sides runs onto a low floating steel bridge span, with steel towers at each end, a white bridge tender's house on stilts and marsh beyond, under a partly cloudy sky
 image_caption: "The pontoon bridge that carries LA 3147 over the Humble Canal near Pecan Island, photographed in fall 2026. The dark section in the middle is the floating steel span."
-image_credit: "Photo: Brison McPhail / The Vermilion Times"
+image_credit: "Photo: The Vermilion Times"
 sources:
 - Law Office of Shane E. Romero, news release, "Court Blocks Closure of Pecan Island Pontoon Bridge Through January 18, 2027," Dec. 7, 2026, emailed to news outlets including The Vermilion Times
 - Joint Stipulation of Facts, Romero et al. v. State of Louisiana et al., 15th Judicial District Court, Vermilion Parish, Docket No. C-118292 (unsigned copy provided by the plaintiffs' attorney, Dec. 7, 2026) | https://thevermiliontimes.com/docs/2026-12-07-romero-v-state-joint-stipulation-of-facts.pdf
@@ -24,7 +24,7 @@ Shane Romero, a New Iberia attorney who is also one of the five plaintiffs, said
 
 The Times has not seen a written order. The account of what the judge said comes from the hunters' side. We asked DOTD and SpaceX on Tuesday morning for their response and will add it when it comes.
 
-[[img: /img/photos/humble-canal-pontoon-bridge-la-3147-side-mcphail.jpg | A low floating bridge span seen from the side, with a steel tower holding cables, a wooden fender lined with dark water birds, a shrimp boat with green nets tied up in the canal and marsh behind | The bridge from the side in fall 2026. The wooden fender in the canal guides boats past the floating span. Photo: Brison McPhail / The Vermilion Times.]]
+[[img: /img/photos/humble-canal-pontoon-bridge-la-3147-side-mcphail.jpg | A low floating bridge span seen from the side, with a steel tower holding cables, a wooden fender lined with dark water birds, a shrimp boat with green nets tied up in the canal and marsh behind | The bridge from the side in fall 2026. The wooden fender in the canal guides boats past the floating span. Photo: The Vermilion Times.]]
 
 What the Times can report from the court file is this: the state itself agreed, in writing, that the closure date was chosen with SpaceX's construction schedule in mind.
 

@@ -7,7 +7,7 @@ time: 12:05
 image: /img/photos/humble-canal-pontoon-bridge-la-3147-full-span-mcphail-2026.jpg
 image_alt: "A two-lane concrete roadway between gray barriers runs onto a low steel pontoon bridge, with steel lift towers on both sides, a white bridge tender's house on stilts and marsh beyond, under a cloudy blue sky"
 image_caption: "File photo: the LA 3147 pontoon bridge over the Humble Canal near Pecan Island, photographed in fall 2026."
-image_credit: "Photo: Brison McPhail / © 2026 The Vermilion Times"
+image_credit: "Photo: © 2026 The Vermilion Times"
 sources:
 - Louisiana Department of Transportation and Development, announcement, "DOTD announces $1.5 million project at Humble Canal Bridge on LA 3147: bridge to be closed for 6 weeks, beginning Jan. 4, 2027 -- Vermilion Parish," posted Dec. 22, 2026, 9:06 a.m. | https://wwwapps.dotd.la.gov/administration/announcements/announcement.aspx?key=53484
 - Louisiana Department of Conservation and Energy, Joint Permit Application Tracker, coastal use permit application P20260831, "Southwest Louisiana Coastal Infrastructure Improvement Project," checked midday Dec. 22, 2026 | https://sonlite.dnr.state.la.us/ords/f?p=129:301:::::P301_CUP_NUM:P20260831

@@ -8,7 +8,7 @@ updated: 2026-11-12
 image: /img/photos/la-3147-freshwater-city-road-sign.jpg
 image_alt: A bullet-pocked Louisiana state highway sign for LA 3147 stands in front of coastal brush and dry marsh grass under a gray sky
 image_caption: LA 3147, Freshwater City Road, near Pecan Island. SpaceX's proposed Gulf wharf would sit at the end of this road.
-image_credit: "Photo: Brison McPhail / The Vermilion Times"
+image_credit: "Photo: The Vermilion Times"
 image_source: https://thevermiliontimes.com/
 sources:
 - Louisiana Department of Conservation and Energy and U.S. Army Corps of Engineers, New Orleans District, Joint Permit Application No. 36343 (permit no. P20260831), Space Exploration Technologies Corp., received Sept. 25, 2026, SONRIS report generated Nov. 12, 2026 | https://sonlite.dnr.state.la.us/run/reports/rwservlet?CRMR0257_p=&p_cup_number=&p_application_number=36343&p_line_id=1

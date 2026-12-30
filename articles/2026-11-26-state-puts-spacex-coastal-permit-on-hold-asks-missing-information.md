@@ -7,7 +7,7 @@ time: 07:05
 image: /img/photos/la-3147-freshwater-city-road-sign.jpg
 image_alt: A black and white Louisiana highway marker for LA 3147 on a post beside a field of dry marsh grass and scrub trees under a gray sky
 image_caption: "LA 3147, Freshwater City Road, in southern Vermilion Parish near Pecan Island, the area covered by the permit application."
-image_credit: "Photo: Brison McPhail / The Vermilion Times"
+image_credit: "Photo: The Vermilion Times"
 sources:
 - Louisiana Department of Conservation and Energy, Joint Permit Application Tracker, coastal use permit application P20260831, "Southwest Louisiana Coastal Infrastructure Improvement Project," checked Nov. 26, 2026 | https://sonlite.dnr.state.la.us/ords/f?p=129:301:::::P301_CUP_NUM:P20260831
 - WBRZ, "State requests additional info to process SpaceX's coastal development permit review in Vermilion Parish," Nov. 26, 2026 (contents of the state's letter; the secretary's remarks) | https://www.wbrz.com/news/state-requests-additional-info-to-process-spacex-s-coastal-development-permit-review-in-vermilion-parish

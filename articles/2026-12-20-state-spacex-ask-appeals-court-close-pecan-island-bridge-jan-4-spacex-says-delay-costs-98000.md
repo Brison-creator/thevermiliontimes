@@ -7,7 +7,7 @@ time: 05:55
 image: /img/photos/humble-canal-pontoon-bridge-la-3147-fender-tender-house-mcphail-2026.jpg
 image_alt: "A two-lane concrete roadway with gray barriers leads onto a low steel bridge span, with a steel lift tower, a white bridge tender's house on stilts, a wooden fender lined with dark birds and a shrimp boat in the canal at left, under a cloudy sky"
 image_caption: "The LA 3147 pontoon bridge over the Humble Canal near Pecan Island, photographed in fall 2026. The bridge tender's house is at right; the wooden fender in the canal at left guides boats past the floating span."
-image_credit: "Photo: Brison McPhail / © 2026 The Vermilion Times"
+image_credit: "Photo: © 2026 The Vermilion Times"
 sources:
 - Louisiana Department of Transportation and Development and Secretary Glenn Ledet, Application for Supervisory Writs, Louisiana Third Circuit Court of Appeal No. CW 26-789, e-filed Dec. 14, 2026 (copy provided by the plaintiffs' attorney, Dec. 18, 2026)
 - Space Exploration Technologies Corp., Application for Supervisory Writs and Appeal From the Grant of Preliminary Injunctive Relief, Louisiana Third Circuit Court of Appeal, e-filed Dec. 15, 2026 (copy provided by the plaintiffs' attorney, Dec. 18, 2026)

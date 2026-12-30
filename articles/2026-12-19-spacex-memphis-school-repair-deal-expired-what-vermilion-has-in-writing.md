@@ -7,7 +7,7 @@ time: 16:20
 image: /img/photos/spacex-town-hall-kaplan-room-2026-12-16.jpg
 image_alt: "Rows of people in wooden chairs face a stage and a huge screen showing the SpaceX logo over a marsh at sunrise, under crystal chandeliers and a wood-plank ceiling"
 image_caption: "SpaceX's town hall in Kaplan on Dec. 16, 2026, where company President Gwynne Shotwell and Gov. Jeff Landry talked about what the project will bring the parish."
-image_credit: "Photo: Brison McPhail / © 2026 The Vermilion Times"
+image_credit: "Photo: © 2026 The Vermilion Times"
 image_source: https://thevermiliontimes.com/
 sources:
 - Chalkbeat Tennessee, "Last year, xAI promised to upgrade 4 Memphis schools. Major repairs remain unfinished," by Bri Hatch, Dec. 16, 2026 | https://www.chalkbeat.org/tennessee/2026/12/16/elon-musks-xai-never-finished-promised-upgrades-to-memphis-schools/

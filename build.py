@@ -215,6 +215,13 @@ def ad_after(body,n=3):
     idx+=4
     return body[:idx]+'\n<div class="ad-slot ad-wide ad-inline" data-ad-slot="in-article" aria-label="Advertisement"></div>'+body[idx:]
 
+def byline_html(a,upd):
+    """News runs under the paper's name only; signed columns keep the writer's name and photo (publisher, Dec. 29, 2026)."""
+    b=a.get("byline") or "The Vermilion Times"
+    if "McPhail" in b:
+        return f'<p class="byline with-photo"><img class="pub-photo" src="/img/publisher.png" width="44" height="44" alt=""><span>By <a class="pub-name" href="/about/#publisher">{html.escape(b)}</a><br>{stamp(a,True)}{upd}</span></p>'
+    return f'<p class="byline">By {html.escape(b)}<br>{stamp(a,True)}{upd}</p>'
+
 def article_body(a):
     def src_item(n,u):
         if not u: return f'<li>{html.escape(n)}</li>'
@@ -229,7 +236,7 @@ def article_body(a):
   <p class="kicker"><a href="/news/#{a["section"]}">{SECTION_NAME[a["section"]]}</a></p>
   <h1>{html.escape(a["title"])}</h1>
   <p class="deck">{inline(a["deck"])}</p>
-  <p class="byline with-photo"><img class="pub-photo" src="/img/publisher.png" width="44" height="44" alt=""><span>{("By "+html.escape(a["byline"])) if a.get("byline") else "By The Vermilion Times"} &middot; Published by <a class="pub-name" href="/about/#publisher">Brison McPhail</a><br>{stamp(a,True)}{upd}</span></p>
+  {byline_html(a,upd)}
   {figure(a,lazy=False)}
   <div class="ad-slot ad-side" data-ad-slot="article-sidebar" aria-label="Advertisement"></div>
   <div class="article-body">
@@ -293,7 +300,7 @@ def page(path,title,desc,body,h1_is_plate=False,ld=None,image='/img/og-nameplate
 <link rel="canonical" href="{SITE}{path}">
 <meta name="theme-color" content="#000000">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-{('<meta property="og:type" content="article">'+f'<meta property="article:published_time" content="{art["pub"].isoformat()}"><meta property="article:section" content="{SECTION_NAME[art["section"]]}"><meta property="article:author" content="Brison McPhail">') if art else '<meta property="og:type" content="website">'}
+{('<meta property="og:type" content="article">'+f'<meta property="article:published_time" content="{art["pub"].isoformat()}"><meta property="article:section" content="{SECTION_NAME[art["section"]]}"><meta property="article:author" content="{html.escape(art.get("byline") or "The Vermilion Times")}">') if art else '<meta property="og:type" content="website">'}
 <meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="The Vermilion Times">
 <meta property="og:title" content="{title}">
@@ -338,7 +345,7 @@ def page(path,title,desc,body,h1_is_plate=False,ld=None,image='/img/og-nameplate
   </div>
   <div class="foot-bar"><div class="wrap foot-bar-in">
     <img class="foot-mark" src="/img/brand/icon-192.png" width="40" height="40" alt="" loading="lazy">
-    <p>The Vermilion Times is an independent newsroom serving Vermilion Parish and the communities around Starbase Louisiana. Published by Brison McPhail &middot; <a href="mailto:{EMAIL}">{EMAIL}</a></p>
+    <p>The Vermilion Times is an independent newsroom serving Vermilion Parish and the communities around Starbase Louisiana. <a href="mailto:{EMAIL}">{EMAIL}</a></p>
     <nav class="foot-links" aria-label="Legal"><a class="foot-fb" href="{FACEBOOK}" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg> Facebook</a><a class="foot-fb" href="{TIKTOK}" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48z"/></svg> TikTok</a><a href="/about/#standards">Standards</a><a href="/about/#corrections">Corrections</a><a href="/privacy/">Privacy</a><span>&copy; <span id="year">2026</span> The Vermilion Times</span></nav>
   </div></div>
 </footer>
@@ -597,7 +604,7 @@ def home_body_html():
       <p class="label">Latest</p>
       <h2 id="feat-h" class="h-lead"><a href="{feat["url"]}">{html.escape(feat["title"])}</a></h2>
       <p class="deck">{inline(feat["deck"])}</p>
-      <p class="byline">Published by Brison McPhail <span class="sep">|</span> {stamp(feat,True)}</p>
+      <p class="byline">By {html.escape(feat.get("byline") or "The Vermilion Times")} <span class="sep">|</span> {stamp(feat,True)}</p>
       <a class="more-link" href="{feat["url"]}">Read Full Story <span aria-hidden="true">&rarr;</span></a>
     </div>
     <a class="feat-img art-link" href="{feat["url"]}" tabindex="-1" aria-hidden="true">{figure(feat,'lead-art',lazy=False,caption=False)}</a>

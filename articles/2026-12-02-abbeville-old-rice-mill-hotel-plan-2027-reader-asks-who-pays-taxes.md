@@ -8,7 +8,7 @@ updated: 2026-12-04
 image: /img/photos/abbeville-rice-mill-no-3-louisiana-state-rice-milling-mcphail.jpg
 image_alt: A four-story brick mill building with broken window panes and vines growing up one side. Painted across it in white are the words Mill No. 3 and Louisiana State Rice Milling Co. A rusted rail line runs in front.
 image_caption: "File photo: The four-story brick building at the old rice mill in Abbeville, still marked Louisiana State Rice Milling Co., Mill No. 3."
-image_credit: "Photo: Brison McPhail / The Vermilion Times"
+image_credit: "Photo: The Vermilion Times"
 disclosure: "Disclosure: Brison McPhail, publisher of The Vermilion Times, also owns Rocket Farm, an RV park in development in Kaplan."
 sources:
 - Internal Revenue Service, Notice 2018-48, list of designated Qualified Opportunity Zones, including Vermilion Parish census tract 22113950700 (tract 9507), 2018 | https://www.irs.gov/pub/irs-drop/n-18-48.pdf

@@ -8,7 +8,7 @@ updated: 2026-12-04
 image: /img/photos/la-3147-freshwater-city-road-sign.jpg
 image_alt: A black and white Louisiana highway marker for LA 3147 on a post beside a field of dry marsh grass and scrub trees under a gray sky
 image_caption: "LA 3147, Freshwater City Road, in southern Vermilion Parish near Pecan Island. The area is inside one of the parish's two new Opportunity Zones."
-image_credit: "Photo: Brison McPhail / The Vermilion Times"
+image_credit: "Photo: The Vermilion Times"
 sources:
 - Internal Revenue Service, Notice 2018-48, list of designated Qualified Opportunity Zones, including Vermilion Parish census tract 22113950700 (tract 9507), 2018 | https://www.irs.gov/pub/irs-drop/n-18-48.pdf
 - Louisiana Economic Development, "Louisiana Secures 156 New Opportunity Zones Across All Eight Regions," Nov. 13, 2026 | https://www.opportunitylouisiana.gov/news/louisiana-secures-156-new-opportunity-zones-across-all-eight-regions
