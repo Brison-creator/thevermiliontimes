@@ -1,6 +1,6 @@
 ---
-title: "Same Parish, Different Water Bill: 5,000 Gallons Runs From $24.50 in Erath to $42.90 in a Rural District"
-deck: "We compared the home water rates printed in five local systems' latest audits. The biggest system, with 8,139 customers, works out to $34.20."
+title: "Same Parish, Different Water Bill: 5,000 Gallons Costs $32.50 in Delcambre and $42.90 in a Rural District"
+deck: "We compared the home water rates printed in local systems' latest audits. Erath has raised its rates since its audit. The biggest system, with 8,139 customers, works out to $34.20."
 section: government
 date: 2026-12-28
 time: 12:02
@@ -13,24 +13,33 @@ sources:
 - Vermilion Parish Waterworks District No. 1, audit for 2025 (rates on page 35) | https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251159APPP-DVKJPX
 - Southeast Waterworks District Number 2, audit for 2025 (rates on page 22) | https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251158APPP-DUGLAT
 - Town of Erath, audit for the year ended June 30, 2025 (rates on page 62) | https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251714APPP-DQRT8E
+- Town of Erath, council minutes, June 9, 2025 | https://townoferath.com/wp-content/uploads/2025/07/June92025mins.pdf
+- Vermilion Today, "Water, sewer rates may rise in Erath," June 4, 2025 | https://vermiliontoday.com/news/water-sewer-rates-may-rise-erath
 - Town of Maurice, audit for the year ended June 30, 2025 (note 2) | https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251636APPP-DSPS2A
 - Town of Delcambre, audit for the year ended April 30, 2026 | https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72262583APPP-DY6M3U
 ---
-What a family in Vermilion Parish pays for water depends on whose pipe runs to the house. By the rates in five local systems' latest audits, a home using 5,000 gallons a month would pay as little as $24.50 or as much as $42.90, a difference of $18.40 a month, or about $221 a year.
+**Correction, Dec. 29:** An earlier version of this story, its headline and its chart gave $24.50 as the price of 5,000 gallons in Erath. That was the rate in the town's June 30, 2025, audit. The Town Council had already voted to raise it. A reader pointed out the change.
+
+What a family in Vermilion Parish pays for water depends on whose pipe runs to the house. By the rates in four local systems' latest audits, a home using 5,000 gallons a month would pay as little as $32.50 or as much as $42.90, a difference of $10.40 a month, or about $125 a year.
 
 The Vermilion Times worked out each bill from the residential rates printed in the audits. The figures cover water only, not sewer, fees or late charges.
 
 ## The bill for 5,000 gallons
 
-- **Town of Erath: $24.50.** The rate is $11 for the first 2,000 gallons, then $4.50 per 1,000.
 - **Town of Delcambre: $32.50.** The rate is $22.50 for the first 3,000 gallons, then $5 per 1,000.
 - **Vermilion Parish Waterworks District No. 1: $34.20.** The rate is $21 for the first 2,000 gallons, then $4.40 per 1,000.
 - **Town of Maurice: $37.05.** The rate is $21 for the first 2,000 gallons, then $5.35 per 1,000.
 - **Southeast Waterworks District No. 2: $42.90.** The rate is $20.25 for the first 2,000 gallons, then $7.55 per 1,000.
 
-A home that uses very little sees a different order. At 2,000 gallons, Southeast's $20.25 is lower than every system here except Erath's $11. Its price climbs faster after that.
+A home that uses very little sees a different order. At 2,000 gallons, Southeast's $20.25 is the lowest of the four. Its price climbs faster after that.
 
-**Check the date.** Erath's and Maurice's rates are as of June 30, 2025; the two districts' are as of Dec. 31, 2025; and Delcambre's come from its audit for the year ended April 30, 2026. Any of them may have changed since. Your bill or your water office has the current rate.
+## Erath's rate went up
+
+Erath's audit lists $11 for the first 2,000 gallons and $4.50 per 1,000 after that, as of June 30, 2025. On June 9, 2025, the council adopted an ordinance to "adjust the water user fees," the meeting minutes show.
+
+The minutes do not list the new prices. Vermilion Today reported that month that the $11 charge would rise in steps, starting that July, to $22 by 2030. The Times does not have the current rate and will add it.
+
+**Check the date.** Maurice's rate is as of June 30, 2025; the two districts' are as of Dec. 31, 2025; and Delcambre's come from its audit for the year ended April 30, 2026. Any of them may have changed since. Your bill or your water office has the current rate.
 
 ## Where the money goes at the two districts
 
