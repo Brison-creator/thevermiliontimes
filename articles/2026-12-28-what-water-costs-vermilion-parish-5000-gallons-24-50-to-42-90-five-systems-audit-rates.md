@@ -20,18 +20,19 @@ sources:
 ---
 **Correction, Dec. 29:** An earlier version of this story, its headline and its chart gave $24.50 as the price of 5,000 gallons in Erath. That was the rate in the town's June 30, 2025, audit. The Town Council had already voted to raise it. A reader pointed out the change.
 
-What a family in Vermilion Parish pays for water depends on whose pipe runs to the house. By the rates in four local systems' latest audits, a home using 5,000 gallons a month would pay as little as $32.50 or as much as $42.90, a difference of $10.40 a month, or about $125 a year.
+What a family in Vermilion Parish pays for water depends on whose pipe runs to the house. Leaving out Erath, whose audit rate is outdated, a home using 5,000 gallons a month would pay as little as $32.50 or as much as $42.90, a difference of $10.40 a month, or about $125 a year.
 
 The Vermilion Times worked out each bill from the residential rates printed in the audits. The figures cover water only, not sewer, fees or late charges.
 
 ## The bill for 5,000 gallons
 
+- **Town of Erath: $24.50 (2025, outdated).** The rate was $11 for the first 2,000 gallons, then $4.50 per 1,000. The town has raised it since.
 - **Town of Delcambre: $32.50.** The rate is $22.50 for the first 3,000 gallons, then $5 per 1,000.
 - **Vermilion Parish Waterworks District No. 1: $34.20.** The rate is $21 for the first 2,000 gallons, then $4.40 per 1,000.
 - **Town of Maurice: $37.05.** The rate is $21 for the first 2,000 gallons, then $5.35 per 1,000.
 - **Southeast Waterworks District No. 2: $42.90.** The rate is $20.25 for the first 2,000 gallons, then $7.55 per 1,000.
 
-A home that uses very little sees a different order. At 2,000 gallons, Southeast's $20.25 is the lowest of the four. Its price climbs faster after that.
+A home that uses very little sees a different order. At 2,000 gallons, Southeast's $20.25 is the lowest of the other four. Its price climbs faster after that.
 
 ## Erath's rate went up
 
