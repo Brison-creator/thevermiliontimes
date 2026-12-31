@@ -1,6 +1,6 @@
 ---
 title: "Rose Parade Postponed for the First Time. Erath's Queen and Louisiana's Float Will Have to Wait."
-deck: "A storm pushed the New Year's Day parade off Friday. Organizers hope to roll Saturday, Jan. 2, but have not confirmed it. An update is due Thursday."
+deck: "A storm pushed the New Year's Day parade off Friday. Organizers hope to roll Saturday, Jan. 2, but have not confirmed it. An update is due Thursday at 2 p.m. Central."
 section: local
 date: 2026-12-30
 time: 20:55
@@ -10,10 +10,12 @@ image_caption: "A rendering of Louisiana's \"Bienvenue en Louisiane\" float for 
 image_credit: "Rendering: Pasadena Tournament of Roses / Explore Louisiana"
 image_source: https://tournamentofroses.com/about/2027-parade-lineup/
 sources:
-- Pasadena Tournament of Roses, weather update, Dec. 30, 2026, 3:30 p.m. Pacific | https://tournamentofroses.com/
+- Pasadena Tournament of Roses, weather update, Dec. 30, 2026, 3:30 p.m. Pacific | https://tournamentofroses.com/weather-updates/
 - The Associated Press, "Powerful storm forces unprecedented postponement of California's Rose Parade," Dec. 30, 2026 | https://apnews.com/article/rose-parade-2027-postponed-storm-a74049a406aa3464f0a234ccc2b1fb34
 - The Vermilion Times, Erath's Miss 4th of July Queen and the Louisiana float, Dec. 23, 2026 | https://thevermiliontimes.com/news/erath-miss-4th-of-july-queen-kathryn-grace-touchet-ride-louisiana-float-rose-parade-new-years-day/
 ---
+**Update, Dec. 31, noon:** The Tournament of Roses says it will give its next update at noon Pacific time today, which is 2 p.m. in Vermilion Parish. As of midday, its website still had not confirmed a Saturday parade.
+
 The Rose Parade will not roll on New Year's Day.
 
 Organizers in Pasadena, California, postponed it Wednesday because of a storm. That means Louisiana's float, and the Erath queen set to ride it, will have to wait.
@@ -22,7 +24,7 @@ Organizers in Pasadena, California, postponed it Wednesday because of a storm. T
 
 ## When it might roll
 
-The tournament said its goal is to hold the parade Saturday, Jan. 2, but it could not yet confirm that date, The Associated Press reported. An update is expected Thursday.
+The tournament said its goal is to hold the parade Saturday, Jan. 2, but it could not yet confirm that date, The Associated Press reported. The tournament set its next update for Thursday at 2 p.m. Central.
 
 No new start time has been announced. The parade had been set to air at 10 a.m. Central on Friday.
 
