@@ -1,6 +1,6 @@
 ---
-title: "It's Official: Rose Parade Will Roll Saturday With Erath's Queen Set for Louisiana's Float"
-deck: "Organizers confirmed the new date Thursday after a storm knocked out the New Year's Day parade. ABC will not carry it live, according to a report."
+title: "It's Official: Rose Parade Rolls Saturday at 10 a.m. With Erath's Queen Set for Louisiana's Float"
+deck: "Organizers set the new date after a storm knocked out the New Year's Day parade. NBC will carry it live, but ABC is moving it off its main channel."
 section: local
 date: 2026-12-30
 time: 20:55
@@ -10,27 +10,32 @@ image_caption: "A rendering of Louisiana's \"Bienvenue en Louisiane\" float for 
 image_credit: "Rendering: Pasadena Tournament of Roses / Explore Louisiana"
 image_source: https://tournamentofroses.com/about/2027-parade-lineup/
 sources:
-- Pasadena Tournament of Roses, weather update, Dec. 30, 2026, 3:30 p.m. Pacific | https://tournamentofroses.com/weather-updates/
+- Pasadena Tournament of Roses, weather updates, Dec. 30 and Dec. 31, 2026 | https://tournamentofroses.com/weather-updates/
 - The Associated Press, "Rose Parade will go ahead Saturday after historic delay, officials say," updated Dec. 31, 2026 | https://apnews.com/article/rose-parade-postponed-new-date-2027-8da10e78dab5c754391c545eeb92b7a8
 - WEHT, on where the postponed parade will air, Dec. 31, 2026 | https://yahoo.com/news/weather-news/articles/where-watch-postponed-2027-rose-171834401.html
 - The Associated Press, "Powerful storm forces unprecedented postponement of California's Rose Parade," Dec. 30, 2026 | https://apnews.com/article/rose-parade-2027-postponed-storm-a74049a406aa3464f0a234ccc2b1fb34
 - The Vermilion Times, Erath's Miss 4th of July Queen and the Louisiana float, Dec. 23, 2026 | https://thevermiliontimes.com/news/erath-miss-4th-of-july-queen-kathryn-grace-touchet-ride-louisiana-float-rose-parade-new-years-day/
 ---
-**Updated Dec. 31, 3:20 p.m.**
+**Updated Dec. 31, 4 p.m.**
 
-The Rose Parade is on for Saturday, Jan. 2.
+The Rose Parade is on for Saturday, Jan. 2, at 10 a.m. Central.
 
-Organizers confirmed it at a news conference Thursday in Pasadena, California, The Associated Press reported. That gives Louisiana's float, and the Erath queen picked to ride it, a new date.
+The Pasadena Tournament of Roses announced the new date and time Thursday afternoon. That gives Louisiana's float, and the Erath queen picked to ride it, a new day to roll.
 
-A storm forced the parade off its usual New Year's Day spot. The Pasadena Tournament of Roses made that call Wednesday.
+A storm forced the parade off its usual New Year's Day spot. Organizers in Pasadena, California, made that call Wednesday.
 
-## What time, what channel
+## Where to watch
 
-We have not yet seen a confirmed start time for Saturday. The parade had been set to air at 10 a.m. Central on Friday.
+The tournament listed these for Saturday, live from 10 a.m. to noon Central:
 
-Check your channel, because it may not be the usual one. ABC will not carry the parade live Saturday, WEHT, a TV station in Indiana and Kentucky, reported. It said viewers can find it on ESPNews and Disney+.
+- **NBC** and **Telemundo**
+- **CNN**
+- **C-SPAN**
+- **ESPNews**, plus ESPN+ and Disney+. This is ABC's coverage. Some ABC stations may also show it on an extra channel.
 
-If you see a Rose Parade on ABC at 10 a.m. Friday, it is last year's. The station said ABC is rerunning the 2026 parade in the open slot.
+Fox plans to show it on its secondary network, not its main one.
+
+If you see a Rose Parade on ABC at 10 a.m. Friday, it is last year's. WEHT, a TV station in Indiana and Kentucky, said ABC is rerunning the 2026 parade in the open slot.
 
 ## Why
 
@@ -49,5 +54,3 @@ The Vermilion Times has not confirmed how the delay changes travel plans for Lou
 ## The game is still on
 
 The Rose Bowl game is still set for Friday at 7 p.m. Central, the AP reported. Texas plays Wake Forest in a College Football Playoff quarterfinal.
-
-We will update this story when we confirm the start time.
