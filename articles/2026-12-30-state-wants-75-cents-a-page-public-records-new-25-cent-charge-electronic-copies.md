@@ -17,7 +17,7 @@ State agencies would charge 75 cents a page for paper copies of public records, 
 
 The rule would also add a charge of 25 cents a page for records sent in digital form, such as a PDF by email. The current rule sets no price for electronic copies.
 
-The division says the rule is expected to become final no earlier than Feb. 20, 2027.
+The division says Feb. 20, 2027, is the soonest the rule could take effect.
 
 ## What would change
 
