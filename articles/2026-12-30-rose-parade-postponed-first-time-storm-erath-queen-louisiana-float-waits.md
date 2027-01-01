@@ -10,13 +10,13 @@ image_caption: "A rendering of Louisiana's \"Bienvenue en Louisiane\" float for 
 image_credit: "Rendering: Pasadena Tournament of Roses / Explore Louisiana"
 image_source: https://tournamentofroses.com/about/2027-parade-lineup/
 sources:
-- Pasadena Tournament of Roses, weather updates, Dec. 30 and Dec. 31, 2026 | https://tournamentofroses.com/weather-updates/
+- Pasadena Tournament of Roses, weather updates, Dec. 30, Dec. 31 and Jan. 1 | https://tournamentofroses.com/weather-updates/
 - The Associated Press, "Rose Parade will go ahead Saturday after historic delay, officials say," updated Dec. 31, 2026 | https://apnews.com/article/rose-parade-postponed-new-date-2027-8da10e78dab5c754391c545eeb92b7a8
 - WEHT, on where the postponed parade will air, Dec. 31, 2026 | https://yahoo.com/news/weather-news/articles/where-watch-postponed-2027-rose-171834401.html
 - The Associated Press, "Powerful storm forces unprecedented postponement of California's Rose Parade," Dec. 30, 2026 | https://apnews.com/article/rose-parade-2027-postponed-storm-a74049a406aa3464f0a234ccc2b1fb34
 - The Vermilion Times, Erath's Miss 4th of July Queen and the Louisiana float, Dec. 23, 2026 | https://thevermiliontimes.com/news/erath-miss-4th-of-july-queen-kathryn-grace-touchet-ride-louisiana-float-rose-parade-new-years-day/
 ---
-**Updated Dec. 31, 4 p.m.**
+**Updated Jan. 1, 4 p.m.:** The Rose Bowl game has also been moved to Saturday. The parade time has not changed.
 
 The Rose Parade is on for Saturday, Jan. 2, at 10 a.m. Central.
 
@@ -51,6 +51,8 @@ The float is 45th in the parade order. Three Louisiana musicians are also set to
 
 The Vermilion Times has not confirmed how the delay changes travel plans for Louisiana's riders.
 
-## The game is still on
+## The game moved too
 
-The Rose Bowl game is still set for Friday at 7 p.m. Central, the AP reported. Texas plays Wake Forest in a College Football Playoff quarterfinal.
+The Rose Bowl game is now Saturday at 3 p.m. Central on ABC. It had been set for Friday night. Organizers postponed it Friday, citing flooding overnight and another band of storms on the way. Texas plays Wake Forest in a College Football Playoff quarterfinal.
+
+That pushed back LSU's game on the same channel. The Liberty Bowl against Iowa State [now kicks off at 6:50 p.m.](/news/lsu-iowa-state-liberty-bowl-saturday-6-30-pm-abc-how-to-watch/), 20 minutes later than planned.

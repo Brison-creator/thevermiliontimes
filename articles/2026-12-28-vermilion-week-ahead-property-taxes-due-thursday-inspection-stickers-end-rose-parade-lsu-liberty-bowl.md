@@ -1,6 +1,6 @@
 ---
 title: "Vermilion's Week Ahead: Property Taxes Are Due Thursday, and the Inspection Sticker Ends Friday"
-deck: "SpaceX's $25 million payment is due the same day. An Erath queen rides in the Rose Parade on New Year's morning, and LSU plays Saturday night. The forecast is dry until the weekend is nearly over."
+deck: "SpaceX's $25 million payment is due the same day. An Erath queen rides in the Rose Parade, now moved to Saturday, and LSU plays Saturday night. The forecast is dry until the weekend is nearly over."
 section: government
 date: 2026-12-28
 time: 18:57
@@ -10,12 +10,16 @@ image_caption: "Record: The page of the Sheriff's audit that shows where the las
 image_credit: "Record: Vermilion Parish Sheriff's audit, filed with the Louisiana Legislative Auditor"
 image_source: https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251886APPP-DQASW3
 sources:
+- NOLA.com, on the new Liberty Bowl kickoff time, Jan. 1, 2027 | https://www.nola.com/sports/lsu/football/lsu-liberty-bowl-iowa-state-abc-rose-bowl-texas-wake-forest/article_3e348f7f-6e79-4f50-aa27-b05ec732c48e.html
+- Pasadena Tournament of Roses, weather updates, Jan. 1, 2027 | https://tournamentofroses.com/weather-updates/
 - Louisiana Revised Statutes 47:2127, time for payment, interest and penalty | https://legis.la.gov/legis/LawPrint.aspx?d=631514
 - Vermilion Parish Sheriff's Office, Tax Information page, read Dec. 20, 2026 | https://www.vermilionsheriff.gov/taxes
 - National Weather Service, Lake Charles, forecast for Abbeville, read Dec. 28, 2026, 7 p.m. | https://forecast.weather.gov/MapClick.php?lat=29.9747&lon=-92.1343
 - LSU Athletics, 2026 football schedule, read Dec. 28, 2026 | https://lsusports.net/sports/fb/schedule/
 - The Vermilion Times, earlier reports linked in the story | https://thevermiliontimes.com/
 ---
+
+**Updated Jan. 1:** The Rose Parade moved to Saturday, and LSU's kickoff moved to 6:50 p.m.
 
 The biggest deadline of the week falls on New Year's Eve. Here is what is coming up in Vermilion Parish, day by day.
 
@@ -38,13 +42,13 @@ The Times reported Dec. 20 on [where the last $33.8 million went](/news/vermilio
 - **Homes certified to the FORTIFIED storm standard** get a minimum insurance discount. In this part of the state it is at least 29% off the hurricane share of the premium for a FORTIFIED roof. [More on the new laws.](/news/louisiana-new-laws-jan-1-2027-fortified-roof-discount-vermilion-29-percent-plate-frame-fine-250-click-to-cancel/)
 - **Medicaid's work rule begins** for members of its "Adult Group": 80 hours a month of work or other approved activity, with exceptions. [What to know.](/news/medicaid-work-requirements-start-jan-1-louisiana-80-hours-state-auditor-job-programs-la-works/)
 
-## Friday morning: an Erath queen in the Rose Parade
+## Saturday morning: an Erath queen in the Rose Parade
 
-Kathryn Grace Touchet, Erath's Miss 4th of July Queen, [rides on Louisiana's float](/news/erath-miss-4th-of-july-queen-kathryn-grace-touchet-ride-louisiana-float-rose-parade-new-years-day/) in Pasadena, California. The broadcast starts at **10 a.m. Central.** ABC, NBC and FOX are among the networks carrying it. Louisiana is 45th in line.
+Kathryn Grace Touchet, Erath's Miss 4th of July Queen, [rides on Louisiana's float](/news/erath-miss-4th-of-july-queen-kathryn-grace-touchet-ride-louisiana-float-rose-parade-new-years-day/) in Pasadena, California. A storm moved the parade from Friday to Saturday, Jan. 2, at **10 a.m. Central.** NBC and CNN are among the networks carrying it. [Where to watch.](/news/rose-parade-postponed-first-time-storm-erath-queen-louisiana-float-waits/) Louisiana is 45th in line.
 
 ## Saturday, Jan. 2: LSU
 
-LSU plays Iowa State in the Liberty Bowl in Memphis at **6:30 p.m.** on ABC.
+LSU plays Iowa State in the Liberty Bowl in Memphis at **6:50 p.m.** on ABC.
 
 ## Next Monday: the Pecan Island bridge
 
