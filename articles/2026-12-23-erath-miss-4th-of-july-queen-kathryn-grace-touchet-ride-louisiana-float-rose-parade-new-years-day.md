@@ -15,6 +15,8 @@ sources:
 - Pasadena Tournament of Roses, Broadcast Partners (air time and networks), read Dec. 23, 2026 | https://tournamentofroses.com/broadcast-partners/
 - Pasadena Tournament of Roses, 138th Rose Parade event page, read Dec. 23, 2026 | https://tournamentofroses.com/rose-parade/
 ---
+**Updated Jan. 1:** A storm moved the parade to Saturday, Jan. 2, at 10 a.m. Central. [New date and where to watch.](/news/rose-parade-postponed-first-time-storm-erath-queen-louisiana-float-waits/) The story below was written before the change.
+
 When Louisiana's float rolls down Colorado Boulevard in Pasadena, California, on New Year's morning, a young woman from Erath will be on it.
 
 Kathryn Grace Touchet, Erath's Miss 4th of July Queen, has a seat on the state's float for the Jan. 1 Rose Parade, the University of Louisiana at Lafayette announced. The parade is held each New Year's in Pasadena, the home of the Rose Bowl. Touchet is a sophomore at UL Lafayette, studying to become a teacher.
